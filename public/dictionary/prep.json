@@ -1,0 +1,626 @@
+[
+  {
+    "fr": "après",
+    "pt": [
+      "após",
+      "atrás de",
+      "depois",
+      "depois de",
+      "por trás de"
+    ]
+  },
+  {
+    "fr": "au cours de",
+    "pt": [
+      "no correr de",
+      "no correr dos",
+      "no decurso de"
+    ]
+  },
+  {
+    "fr": "au fil de",
+    "pt": [
+      "ao longo de"
+    ]
+  },
+  {
+    "fr": "au lieu de",
+    "pt": [
+      "em vez de",
+      "por"
+    ]
+  },
+  {
+    "fr": "au moyen de",
+    "pt": [
+      "por meio de"
+    ]
+  },
+  {
+    "fr": "au profit de",
+    "pt": [
+      "em prol de"
+    ]
+  },
+  {
+    "fr": "auprès de",
+    "pt": [
+      "em comparação ao",
+      "perante a",
+      "perto de"
+    ]
+  },
+  {
+    "fr": "aux dépens de",
+    "pt": [
+      "por conta de",
+      "à custa de",
+      "às custas de"
+    ]
+  },
+  {
+    "fr": "avant",
+    "pt": [
+      "antes de",
+      "diante de",
+      "em frente de",
+      "em presença de",
+      "perante"
+    ]
+  },
+  {
+    "fr": "avec",
+    "pt": [
+      "com"
+    ]
+  },
+  {
+    "fr": "chez",
+    "pt": [
+      "em casa de"
+    ]
+  },
+  {
+    "fr": "compte tenu de",
+    "pt": [
+      "levando-se em conta",
+      "por causa de",
+      "tendo em vista"
+    ]
+  },
+  {
+    "fr": "conformément à",
+    "pt": [
+      "conformemente a",
+      "em conformidade com"
+    ]
+  },
+  {
+    "fr": "contre",
+    "pt": [
+      "contra"
+    ]
+  },
+  {
+    "fr": "dans",
+    "pt": [
+      "com",
+      "de",
+      "dentro de",
+      "em",
+      "na",
+      "no"
+    ]
+  },
+  {
+    "fr": "de",
+    "pt": [
+      "de"
+    ]
+  },
+  {
+    "fr": "de la part de",
+    "pt": [
+      "da parte de"
+    ]
+  },
+  {
+    "fr": "de mon côté",
+    "pt": [
+      "por meu lado",
+      "por meu turno"
+    ]
+  },
+  {
+    "fr": "de par",
+    "pt": [
+      "devido a",
+      "por causa de"
+    ]
+  },
+  {
+    "fr": "depuis",
+    "pt": [
+      "a partir de",
+      "de",
+      "desde"
+    ]
+  },
+  {
+    "fr": "derrière",
+    "pt": [
+      "após",
+      "atrás de",
+      "depois de",
+      "detrás de",
+      "por trás de"
+    ]
+  },
+  {
+    "fr": "dessous",
+    "pt": [
+      "sob"
+    ]
+  },
+  {
+    "fr": "devant",
+    "pt": [
+      "diante",
+      "frente"
+    ]
+  },
+  {
+    "fr": "durant",
+    "pt": [
+      "durante"
+    ]
+  },
+  {
+    "fr": "dès",
+    "pt": [
+      "desde"
+    ]
+  },
+  {
+    "fr": "d’après",
+    "pt": [
+      "conforme",
+      "de acordo com",
+      "segundo"
+    ]
+  },
+  {
+    "fr": "en",
+    "pt": [
+      "a",
+      "a respeito de",
+      "acerca de",
+      "ao",
+      "com",
+      "dentro de",
+      "em",
+      "para",
+      "quanto a"
+    ]
+  },
+  {
+    "fr": "en ce qui concerne",
+    "pt": [
+      "no que concerne a",
+      "no que diz respeito a",
+      "no que tange a"
+    ]
+  },
+  {
+    "fr": "en dépit de",
+    "pt": [
+      "a despeito de",
+      "apesar de",
+      "no que pese(m)"
+    ]
+  },
+  {
+    "fr": "en forme de",
+    "pt": [
+      "em forma de"
+    ]
+  },
+  {
+    "fr": "en raison de",
+    "pt": [
+      "em razão de"
+    ]
+  },
+  {
+    "fr": "en termes de",
+    "pt": [
+      "em matéria de",
+      "em termos de"
+    ]
+  },
+  {
+    "fr": "en vertu de",
+    "pt": [
+      "em virtude de"
+    ]
+  },
+  {
+    "fr": "en vue de",
+    "pt": [
+      "à vista de"
+    ]
+  },
+  {
+    "fr": "envers",
+    "pt": [
+      "a",
+      "para"
+    ]
+  },
+  {
+    "fr": "eu égard à",
+    "pt": [
+      "considerando-se",
+      "haja vista"
+    ]
+  },
+  {
+    "fr": "faute de",
+    "pt": [
+      "por falta de"
+    ]
+  },
+  {
+    "fr": "grâce à",
+    "pt": [
+      "graças a"
+    ]
+  },
+  {
+    "fr": "histoire de",
+    "pt": [
+      "com a finalidade de"
+    ]
+  },
+  {
+    "fr": "hormis",
+    "pt": [
+      "exceto",
+      "fora",
+      "salvo"
+    ]
+  },
+  {
+    "fr": "hors",
+    "pt": [
+      "fora"
+    ]
+  },
+  {
+    "fr": "il y a",
+    "pt": [
+      "atrás",
+      "faz",
+      "há"
+    ]
+  },
+  {
+    "fr": "jusque",
+    "pt": [
+      "até"
+    ]
+  },
+  {
+    "fr": "jusqu’à",
+    "pt": [
+      "até"
+    ]
+  },
+  {
+    "fr": "le long de",
+    "pt": [
+      "ao longo de",
+      "no decorrer de"
+    ]
+  },
+  {
+    "fr": "lors de",
+    "pt": [
+      "durante"
+    ]
+  },
+  {
+    "fr": "malgré",
+    "pt": [
+      "a despeito de",
+      "apesar de",
+      "malgrado",
+      "não obstante"
+    ]
+  },
+  {
+    "fr": "nonobstant",
+    "pt": [
+      "não obstante"
+    ]
+  },
+  {
+    "fr": "outre",
+    "pt": [
+      "além de"
+    ]
+  },
+  {
+    "fr": "par",
+    "pt": [
+      "a por",
+      "através de",
+      "por",
+      "por entre",
+      "por intermédio de",
+      "por meio de",
+      "à razão de"
+    ]
+  },
+  {
+    "fr": "par rapport à",
+    "pt": [
+      "em comparação a",
+      "por causa de",
+      "relativo a"
+    ]
+  },
+  {
+    "fr": "par-delà",
+    "pt": [
+      "além"
+    ]
+  },
+  {
+    "fr": "par-dessus",
+    "pt": [
+      "por cima"
+    ]
+  },
+  {
+    "fr": "parmi",
+    "pt": [
+      "dentro de"
+    ]
+  },
+  {
+    "fr": "pendant",
+    "pt": [
+      "durante",
+      "enquanto"
+    ]
+  },
+  {
+    "fr": "pour",
+    "pt": [
+      "a",
+      "para",
+      "para que",
+      "por"
+    ]
+  },
+  {
+    "fr": "pour ma part",
+    "pt": [
+      "de minha parte",
+      "por minha parte"
+    ]
+  },
+  {
+    "fr": "près de",
+    "pt": [
+      "junto de",
+      "perto de",
+      "próximo de"
+    ]
+  },
+  {
+    "fr": "quant à",
+    "pt": [
+      "quanto a"
+    ]
+  },
+  {
+    "fr": "quitte à",
+    "pt": [
+      "com a consequência possível de",
+      "sob o risco de"
+    ]
+  },
+  {
+    "fr": "sans",
+    "pt": [
+      "sem"
+    ]
+  },
+  {
+    "fr": "selon",
+    "pt": [
+      "conforme",
+      "de acordo com",
+      "segundo"
+    ]
+  },
+  {
+    "fr": "sous",
+    "pt": [
+      "abaixo de",
+      "debaixo de",
+      "por baixo de",
+      "sob"
+    ]
+  },
+  {
+    "fr": "sous la houlette de",
+    "pt": [
+      "sob a batuta de"
+    ]
+  },
+  {
+    "fr": "suite à",
+    "pt": [
+      "após",
+      "como consequência de",
+      "depois de"
+    ]
+  },
+  {
+    "fr": "sur",
+    "pt": [
+      "sobre"
+    ]
+  },
+  {
+    "fr": "sur le point de",
+    "pt": [
+      "ao ponto de",
+      "prestes a"
+    ]
+  },
+  {
+    "fr": "vers",
+    "pt": [
+      "ao redor de",
+      "cerca de",
+      "do lado",
+      "na direção de",
+      "perto de",
+      "próximo de",
+      "próximo à",
+      "rumo a"
+    ]
+  },
+  {
+    "fr": "via",
+    "pt": [
+      "via"
+    ]
+  },
+  {
+    "fr": "y compris",
+    "pt": [
+      "incluindo"
+    ]
+  },
+  {
+    "fr": "à",
+    "pt": [
+      "a",
+      "a fim de",
+      "a por",
+      "ao pé de",
+      "com",
+      "dentro de",
+      "em",
+      "em cima de",
+      "em companhia de",
+      "junto a",
+      "junto de",
+      "na superfície de",
+      "para",
+      "para que",
+      "perto de",
+      "por cima de",
+      "próximo a",
+      "sobre",
+      "à razão de"
+    ]
+  },
+  {
+    "fr": "à cause de",
+    "pt": [
+      "em troca de",
+      "por causa de"
+    ]
+  },
+  {
+    "fr": "à côté de",
+    "pt": [
+      "do lado de"
+    ]
+  },
+  {
+    "fr": "à la merci de",
+    "pt": [
+      "à mercê"
+    ]
+  },
+  {
+    "fr": "à la mémoire de",
+    "pt": [
+      "em memória de"
+    ]
+  },
+  {
+    "fr": "à la réserve de",
+    "pt": [
+      "com exceção de"
+    ]
+  },
+  {
+    "fr": "à la suite de",
+    "pt": [
+      "acompanhado de",
+      "em seguida de"
+    ]
+  },
+  {
+    "fr": "à l’encontre",
+    "pt": [
+      "ir de encontro"
+    ]
+  },
+  {
+    "fr": "à l’insu de",
+    "pt": [
+      "sem o conhecimento de"
+    ]
+  },
+  {
+    "fr": "à l’égal de",
+    "pt": [
+      "em pé de igualdade com"
+    ]
+  },
+  {
+    "fr": "à l’égard de",
+    "pt": [
+      "em relação a",
+      "face a",
+      "no que diz respeito a",
+      "relativamente a"
+    ]
+  },
+  {
+    "fr": "à partir de",
+    "pt": [
+      "a partir de"
+    ]
+  },
+  {
+    "fr": "à raison de",
+    "pt": [
+      "a razão de"
+    ]
+  },
+  {
+    "fr": "à travers",
+    "pt": [
+      "através de"
+    ]
+  },
+  {
+    "fr": "étant donné",
+    "pt": [
+      "dada",
+      "dadas",
+      "dado",
+      "dados"
+    ]
+  }
+]

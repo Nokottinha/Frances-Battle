@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Trophy, Sparkles, CheckCircle2, XCircle, ArrowRight, RefreshCw, Lightbulb, Plus, X, Star, Volume2, VolumeX, Lock, Unlock, ArrowLeft, Save, BookOpen, Pencil, Trash2, Download, Clock } from 'lucide-react';
+import DictionaryMode from './DictionaryMode';
 
 // COLOQUE AQUI A URL DO SEU WORKER CLOUDFLARE
 const API_URL = 'https://bataille-api.myqueiaswin.workers.dev'; 
@@ -127,8 +128,9 @@ function topScoreInGame(teams) {
 const CreditsFooter = () => (
   <div className="mt-8 text-center text-sm font-medium text-gray-700/80 z-10 relative animate-bounce-in pb-4">
     <p>
-      Desenvolvido com 🥐 por <span className="font-bold text-gray-900">Myqueias</span>, 
+      Desenvolvido por <span className="font-bold text-gray-900">Myqueias Costa</span>, 
       apoiado por <span className="font-bold text-indigo-700">Gemini</span> & <span className="font-bold text-orange-700">Claude</span>.
+      Modo dicionario enriquecio por <span className="font-bold text-indigo-700">kaikki.org</span>.
     </p>
     <p className="mt-1">
       Supervisão e aulas incríveis de francês: {' '}
@@ -714,6 +716,18 @@ export default function App() {
       </div>
     );
   }
+  if (phase === 'dictionary') {
+    return (
+      <DictionaryMode
+        onBack={() => setPhase('setup')}
+        initialTeamInputs={teamInputs}
+        isMuted={isMuted}
+        setIsMuted={setIsMuted}
+        playSound={playSound}
+        bgm={bgm}
+      />
+    );
+  }
 
 
   if (phase === 'setup') {
@@ -843,6 +857,15 @@ export default function App() {
                 Começar a partida <Sparkles className="w-6 h-6" />
               </button>
             </div>
+                          <button
+  type="button"
+  onClick={() => setPhase('dictionary')}
+  className="mt-3 w-full bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-400 hover:to-emerald-400 text-white font-bold py-3.5 rounded-3xl shadow-md transform transition hover:scale-105 active:scale-95 flex items-center justify-center gap-2 text-lg"
+>
+  <BookOpen className="w-5 h-5" /> Modo Dicionário
+</button>
+
+
             <CreditsFooter />
           </div>
         </div>

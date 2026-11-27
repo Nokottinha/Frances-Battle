@@ -1,0 +1,429 @@
+[
+  {
+    "fr": "afin",
+    "pt": [
+      "a fim de",
+      "de modo a"
+    ]
+  },
+  {
+    "fr": "ainsi que",
+    "pt": [
+      "assim como",
+      "bem como"
+    ]
+  },
+  {
+    "fr": "au fur et à mesure que",
+    "pt": [
+      "à medida que"
+    ]
+  },
+  {
+    "fr": "au même titre que",
+    "pt": [
+      "da mesma forma",
+      "do mesmo jeito"
+    ]
+  },
+  {
+    "fr": "aussi",
+    "pt": [
+      "também"
+    ]
+  },
+  {
+    "fr": "aussitôt que",
+    "pt": [
+      "assim que"
+    ]
+  },
+  {
+    "fr": "autant que",
+    "pt": [
+      "assim como",
+      "na mesma medida que",
+      "tanto quanto"
+    ]
+  },
+  {
+    "fr": "bien que",
+    "pt": [
+      "conquanto",
+      "embora",
+      "se bem que"
+    ]
+  },
+  {
+    "fr": "car",
+    "pt": [
+      "pois que",
+      "porque",
+      "visto que"
+    ]
+  },
+  {
+    "fr": "comme",
+    "pt": [
+      "pois que",
+      "porque",
+      "visto que"
+    ]
+  },
+  {
+    "fr": "comme pour",
+    "pt": [
+      "como se"
+    ]
+  },
+  {
+    "fr": "comme si",
+    "pt": [
+      "como se"
+    ]
+  },
+  {
+    "fr": "c’est pourquoi",
+    "pt": [
+      "por isso",
+      "é por isso que"
+    ]
+  },
+  {
+    "fr": "c’est-à-dire",
+    "pt": [
+      "a saber",
+      "e daí?",
+      "isto é",
+      "ou melhor",
+      "ou seja",
+      "quer dizer"
+    ]
+  },
+  {
+    "fr": "dans la mesure où",
+    "pt": [
+      "na medida em que"
+    ]
+  },
+  {
+    "fr": "de façon que",
+    "pt": [
+      "de modo que"
+    ]
+  },
+  {
+    "fr": "de même que",
+    "pt": [
+      "assim como",
+      "da mesma forma que",
+      "tal como",
+      "tal qual"
+    ]
+  },
+  {
+    "fr": "de peur que",
+    "pt": [
+      "de medo que",
+      "para evitar que"
+    ]
+  },
+  {
+    "fr": "de telle façon que",
+    "pt": [
+      "de tal forma que",
+      "de tal maneira que",
+      "de tal modo que"
+    ]
+  },
+  {
+    "fr": "dès lors que",
+    "pt": [
+      "dado que",
+      "desde que",
+      "posto que",
+      "uma vez que",
+      "visto que"
+    ]
+  },
+  {
+    "fr": "dès que",
+    "pt": [
+      "assim que",
+      "desde que"
+    ]
+  },
+  {
+    "fr": "d’autant que",
+    "pt": [
+      "ainda mais tendo em vista que"
+    ]
+  },
+  {
+    "fr": "d’où",
+    "pt": [
+      "daí",
+      "donde"
+    ]
+  },
+  {
+    "fr": "encore que",
+    "pt": [
+      "ainda que"
+    ]
+  },
+  {
+    "fr": "et",
+    "pt": [
+      "e",
+      "mais"
+    ]
+  },
+  {
+    "fr": "et/ou",
+    "pt": [
+      "e/ou"
+    ]
+  },
+  {
+    "fr": "il n’en reste pas moins que",
+    "pt": [
+      "além disso",
+      "além do mais",
+      "em todo caso",
+      "não deixa de ser verdade que",
+      "não muda o fato",
+      "seja como for"
+    ]
+  },
+  {
+    "fr": "jusqu’à ce que",
+    "pt": [
+      "até que"
+    ]
+  },
+  {
+    "fr": "lorsque",
+    "pt": [
+      "depois que",
+      "quando"
+    ]
+  },
+  {
+    "fr": "mais",
+    "pt": [
+      "mas"
+    ]
+  },
+  {
+    "fr": "malgré que",
+    "pt": [
+      "embora"
+    ]
+  },
+  {
+    "fr": "même si",
+    "pt": [
+      "mesmo que",
+      "mesmo se"
+    ]
+  },
+  {
+    "fr": "ni",
+    "pt": [
+      "nem"
+    ]
+  },
+  {
+    "fr": "or",
+    "pt": [
+      "agora",
+      "entretanto",
+      "já que",
+      "mas"
+    ]
+  },
+  {
+    "fr": "ou",
+    "pt": [
+      "ou"
+    ]
+  },
+  {
+    "fr": "parce que",
+    "pt": [
+      "por que",
+      "porque"
+    ]
+  },
+  {
+    "fr": "partant",
+    "pt": [
+      "portanto"
+    ]
+  },
+  {
+    "fr": "pendant que",
+    "pt": [
+      "ao mesmo tempo que",
+      "ao passo que",
+      "enquanto"
+    ]
+  },
+  {
+    "fr": "pour autant que",
+    "pt": [
+      "contanto que",
+      "desde que"
+    ]
+  },
+  {
+    "fr": "pour ne pas dire",
+    "pt": [
+      "para não dizer"
+    ]
+  },
+  {
+    "fr": "pour peu que",
+    "pt": [
+      "contanto que"
+    ]
+  },
+  {
+    "fr": "pour que",
+    "pt": [
+      "para que"
+    ]
+  },
+  {
+    "fr": "pourvu que",
+    "pt": [
+      "desde que",
+      "oxalá",
+      "tomara que"
+    ]
+  },
+  {
+    "fr": "puisque",
+    "pt": [
+      "já que",
+      "pois que",
+      "porque",
+      "uma vez que"
+    ]
+  },
+  {
+    "fr": "quand",
+    "pt": [
+      "quando"
+    ]
+  },
+  {
+    "fr": "quand bien même",
+    "pt": [
+      "ainda que"
+    ]
+  },
+  {
+    "fr": "que",
+    "pt": [
+      "do que",
+      "que"
+    ]
+  },
+  {
+    "fr": "quoique",
+    "pt": [
+      "embora"
+    ]
+  },
+  {
+    "fr": "sans que",
+    "pt": [
+      "sem que"
+    ]
+  },
+  {
+    "fr": "si",
+    "pt": [
+      "na suposição de",
+      "no caso de",
+      "se",
+      "ão de"
+    ]
+  },
+  {
+    "fr": "si bien que",
+    "pt": [
+      "tanto que"
+    ]
+  },
+  {
+    "fr": "si jamais",
+    "pt": [
+      "se por acaso",
+      "se por ventura"
+    ]
+  },
+  {
+    "fr": "soit",
+    "pt": [
+      "seja"
+    ]
+  },
+  {
+    "fr": "tandis que",
+    "pt": [
+      "enquanto"
+    ]
+  },
+  {
+    "fr": "tant que",
+    "pt": [
+      "enquanto que"
+    ]
+  },
+  {
+    "fr": "vu que",
+    "pt": [
+      "visto que"
+    ]
+  },
+  {
+    "fr": "à condition que",
+    "pt": [
+      "desde que"
+    ]
+  },
+  {
+    "fr": "à mesure que",
+    "pt": [
+      "à medida que"
+    ]
+  },
+  {
+    "fr": "à moins que",
+    "pt": [
+      "a menos que",
+      "a não ser que"
+    ]
+  },
+  {
+    "fr": "à propos",
+    "pt": [
+      "a propósito"
+    ]
+  },
+  {
+    "fr": "à savoir",
+    "pt": [
+      "a saber"
+    ]
+  },
+  {
+    "fr": "à telle enseigne que",
+    "pt": [
+      "tanto assim que"
+    ]
+  }
+]

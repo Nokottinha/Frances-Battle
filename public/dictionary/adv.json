@@ -1,0 +1,6518 @@
+[
+  {
+    "fr": "Dieu soit loué",
+    "pt": [
+      "Deus seja louvado"
+    ]
+  },
+  {
+    "fr": "Gros-Jean comme devant",
+    "pt": [
+      "voltar a estaca zero"
+    ]
+  },
+  {
+    "fr": "a divinis",
+    "pt": [
+      "a divinis",
+      "afastado das coisas sagradas"
+    ]
+  },
+  {
+    "fr": "a fortiori",
+    "pt": [
+      "a fortiori",
+      "evidentemente"
+    ]
+  },
+  {
+    "fr": "a posteriori",
+    "pt": [
+      "a posteriori"
+    ]
+  },
+  {
+    "fr": "abondamment",
+    "pt": [
+      "abundantemente"
+    ]
+  },
+  {
+    "fr": "absolument",
+    "pt": [
+      "absolutamente",
+      "impreterivelmente",
+      "infalivelmente",
+      "sem falta"
+    ]
+  },
+  {
+    "fr": "abusivement",
+    "pt": [
+      "abusivamente"
+    ]
+  },
+  {
+    "fr": "accidentellement",
+    "pt": [
+      "ao acaso",
+      "por acaso",
+      "à toa"
+    ]
+  },
+  {
+    "fr": "actuellement",
+    "pt": [
+      "actualmente",
+      "atualmente",
+      "presentemente"
+    ]
+  },
+  {
+    "fr": "ad libitum",
+    "pt": [
+      "ad libitum"
+    ]
+  },
+  {
+    "fr": "additionnellement",
+    "pt": [
+      "adicionalmente"
+    ]
+  },
+  {
+    "fr": "admirablement",
+    "pt": [
+      "miravelmente"
+    ]
+  },
+  {
+    "fr": "adultèrement",
+    "pt": [
+      "adulteramente"
+    ]
+  },
+  {
+    "fr": "adéquatement",
+    "pt": [
+      "adequadamente"
+    ]
+  },
+  {
+    "fr": "affirmativement",
+    "pt": [
+      "afirmativamente"
+    ]
+  },
+  {
+    "fr": "agréablement",
+    "pt": [
+      "agradavelmente",
+      "de maneira agradável"
+    ]
+  },
+  {
+    "fr": "ailleurs",
+    "pt": [
+      "alhures",
+      "em outro lugar",
+      "noutro lugar"
+    ]
+  },
+  {
+    "fr": "ainsi",
+    "pt": [
+      "assim",
+      "consequentemente",
+      "desse modo",
+      "desta maneira",
+      "deste modo",
+      "por exemplo",
+      "portanto",
+      "que"
+    ]
+  },
+  {
+    "fr": "alentour",
+    "pt": [
+      "arredor"
+    ]
+  },
+  {
+    "fr": "algébriquement",
+    "pt": [
+      "algebricamente"
+    ]
+  },
+  {
+    "fr": "alors",
+    "pt": [
+      "então",
+      "portanto"
+    ]
+  },
+  {
+    "fr": "amen",
+    "pt": [
+      "amem"
+    ]
+  },
+  {
+    "fr": "amèrement",
+    "pt": [
+      "amargamente"
+    ]
+  },
+  {
+    "fr": "anecdotiquement",
+    "pt": [
+      "anedoticamente"
+    ]
+  },
+  {
+    "fr": "animalement",
+    "pt": [
+      "animalmente"
+    ]
+  },
+  {
+    "fr": "annuellement",
+    "pt": [
+      "anualmente"
+    ]
+  },
+  {
+    "fr": "anticonstitutionnellement",
+    "pt": [
+      "anticonstitucionalmente"
+    ]
+  },
+  {
+    "fr": "antidémocratiquement",
+    "pt": [
+      "antidemocraticamente"
+    ]
+  },
+  {
+    "fr": "antonomastiquement",
+    "pt": [
+      "antonomasicamente",
+      "antonomasticamente"
+    ]
+  },
+  {
+    "fr": "anxieusement",
+    "pt": [
+      "ansiosamente"
+    ]
+  },
+  {
+    "fr": "apparemment",
+    "pt": [
+      "aparentemente"
+    ]
+  },
+  {
+    "fr": "appréciativement",
+    "pt": [
+      "apreciativamente"
+    ]
+  },
+  {
+    "fr": "apr. J.-C.",
+    "pt": [
+      "d.C"
+    ]
+  },
+  {
+    "fr": "après coup",
+    "pt": [
+      "afinal",
+      "depois"
+    ]
+  },
+  {
+    "fr": "après tout",
+    "pt": [
+      "afinal",
+      "afinal de contas"
+    ]
+  },
+  {
+    "fr": "après-demain",
+    "pt": [
+      "depois de amanhã"
+    ]
+  },
+  {
+    "fr": "archaïquement",
+    "pt": [
+      "arcaicamente"
+    ]
+  },
+  {
+    "fr": "archéologiquement",
+    "pt": [
+      "arqueologicamente"
+    ]
+  },
+  {
+    "fr": "ardûment",
+    "pt": [
+      "arduamente"
+    ]
+  },
+  {
+    "fr": "artificiellement",
+    "pt": [
+      "artificialmente"
+    ]
+  },
+  {
+    "fr": "assez",
+    "pt": [
+      "assaz",
+      "basta",
+      "bastante",
+      "chega"
+    ]
+  },
+  {
+    "fr": "assurément",
+    "pt": [
+      "certamente",
+      "na verdade"
+    ]
+  },
+  {
+    "fr": "astrologiquement",
+    "pt": [
+      "astrologicamente"
+    ]
+  },
+  {
+    "fr": "attentivement",
+    "pt": [
+      "atenciosamente",
+      "atentamente"
+    ]
+  },
+  {
+    "fr": "au besoin",
+    "pt": [
+      "pelo menos",
+      "se necessário"
+    ]
+  },
+  {
+    "fr": "au cas où",
+    "pt": [
+      "caso",
+      "por precaução"
+    ]
+  },
+  {
+    "fr": "au compte-gouttes",
+    "pt": [
+      "a conta-gotas"
+    ]
+  },
+  {
+    "fr": "au contraire",
+    "pt": [
+      "ao contrário"
+    ]
+  },
+  {
+    "fr": "au dernier moment",
+    "pt": [
+      "em cima da hora"
+    ]
+  },
+  {
+    "fr": "au détail",
+    "pt": [
+      "a retalho",
+      "a varejo"
+    ]
+  },
+  {
+    "fr": "au fait",
+    "pt": [
+      "a propósito",
+      "aliás"
+    ]
+  },
+  {
+    "fr": "au fur et à mesure",
+    "pt": [
+      "a medida que",
+      "progressivamente"
+    ]
+  },
+  {
+    "fr": "au grand jour",
+    "pt": [
+      "publicamente",
+      "à luz do dia",
+      "à luz do sol"
+    ]
+  },
+  {
+    "fr": "au hasard",
+    "pt": [
+      "ao acaso"
+    ]
+  },
+  {
+    "fr": "au jour d’aujourd’hui",
+    "pt": [
+      "nos dias de hoje"
+    ]
+  },
+  {
+    "fr": "au moins",
+    "pt": [
+      "ao menos",
+      "pelo menos",
+      "sequer"
+    ]
+  },
+  {
+    "fr": "au pas",
+    "pt": [
+      "a passo",
+      "devagar"
+    ]
+  },
+  {
+    "fr": "au passage",
+    "pt": [
+      "aliás",
+      "inclusive"
+    ]
+  },
+  {
+    "fr": "au pied levé",
+    "pt": [
+      "de surpresa",
+      "sem avisar"
+    ]
+  },
+  {
+    "fr": "au pis aller",
+    "pt": [
+      "o pior que pode acontecer"
+    ]
+  },
+  {
+    "fr": "au plus",
+    "pt": [
+      "ao mais"
+    ]
+  },
+  {
+    "fr": "au premier coup d’œil",
+    "pt": [
+      "à primeira vista"
+    ]
+  },
+  {
+    "fr": "au préalable",
+    "pt": [
+      "anterior"
+    ]
+  },
+  {
+    "fr": "au quotidien",
+    "pt": [
+      "cotidianamente",
+      "diariamente"
+    ]
+  },
+  {
+    "fr": "au sens figuré",
+    "pt": [
+      "em sentido figurado",
+      "metaforicamente"
+    ]
+  },
+  {
+    "fr": "au sens large",
+    "pt": [
+      "em sentido amplo",
+      "em sentido lato"
+    ]
+  },
+  {
+    "fr": "au sens propre",
+    "pt": [
+      "no sentido literal"
+    ]
+  },
+  {
+    "fr": "au suprême degré",
+    "pt": [
+      "extremamente"
+    ]
+  },
+  {
+    "fr": "au surplus",
+    "pt": [
+      "de resto",
+      "quanto ao mais"
+    ]
+  },
+  {
+    "fr": "au total",
+    "pt": [
+      "ao todo",
+      "no total"
+    ]
+  },
+  {
+    "fr": "au trot",
+    "pt": [
+      "a trote"
+    ]
+  },
+  {
+    "fr": "au violon",
+    "pt": [
+      "atrás das grades"
+    ]
+  },
+  {
+    "fr": "au vol",
+    "pt": [
+      "apanhar no ar"
+    ]
+  },
+  {
+    "fr": "au vu de tout le monde",
+    "pt": [
+      "à vista de todos"
+    ]
+  },
+  {
+    "fr": "au-dedans",
+    "pt": [
+      "dentro"
+    ]
+  },
+  {
+    "fr": "au-dehors",
+    "pt": [
+      "fora"
+    ]
+  },
+  {
+    "fr": "au-delà",
+    "pt": [
+      "além"
+    ]
+  },
+  {
+    "fr": "au-dessous",
+    "pt": [
+      "abaixo",
+      "embaixo"
+    ]
+  },
+  {
+    "fr": "au-dessus",
+    "pt": [
+      "acima"
+    ]
+  },
+  {
+    "fr": "au-devant",
+    "pt": [
+      "em frente"
+    ]
+  },
+  {
+    "fr": "aujourd’hui",
+    "pt": [
+      "hoje",
+      "hoje em dia"
+    ]
+  },
+  {
+    "fr": "auparavant",
+    "pt": [
+      "anteriormente",
+      "antes",
+      "em lugar anterior"
+    ]
+  },
+  {
+    "fr": "auprès",
+    "pt": [
+      "perto",
+      "próximo"
+    ]
+  },
+  {
+    "fr": "aussi",
+    "pt": [
+      "ademais",
+      "além disso",
+      "como",
+      "desse modo",
+      "desta forma",
+      "igualmente",
+      "por isso",
+      "portanto",
+      "tal",
+      "também",
+      "tão",
+      "é por isso"
+    ]
+  },
+  {
+    "fr": "aussi bien",
+    "pt": [
+      "assim como",
+      "tanto quanto"
+    ]
+  },
+  {
+    "fr": "aussi bien que mon cul",
+    "pt": [
+      "igual o cu"
+    ]
+  },
+  {
+    "fr": "aussitôt",
+    "pt": [
+      "imediatamente",
+      "logo"
+    ]
+  },
+  {
+    "fr": "autant",
+    "pt": [
+      "tanto"
+    ]
+  },
+  {
+    "fr": "autant que possible",
+    "pt": [
+      "tanto quanto possível"
+    ]
+  },
+  {
+    "fr": "autant vaut",
+    "pt": [
+      "quase"
+    ]
+  },
+  {
+    "fr": "authentiquement",
+    "pt": [
+      "autenticamente"
+    ]
+  },
+  {
+    "fr": "automatiquement",
+    "pt": [
+      "automaticamente"
+    ]
+  },
+  {
+    "fr": "autour",
+    "pt": [
+      "ao rededor"
+    ]
+  },
+  {
+    "fr": "autrefois",
+    "pt": [
+      "antigamente",
+      "outrora"
+    ]
+  },
+  {
+    "fr": "autrement",
+    "pt": [
+      "de outro modo"
+    ]
+  },
+  {
+    "fr": "autrement dit",
+    "pt": [
+      "em outras palavras"
+    ]
+  },
+  {
+    "fr": "aux aguets",
+    "pt": [
+      "à espreita"
+    ]
+  },
+  {
+    "fr": "aux frais de la maison",
+    "pt": [
+      "por conta da casa"
+    ]
+  },
+  {
+    "fr": "avant",
+    "pt": [
+      "antes"
+    ]
+  },
+  {
+    "fr": "avant-avant-hier",
+    "pt": [
+      "trasanteontem",
+      "trasantontem",
+      "tresantontem",
+      "trás-anteontem"
+    ]
+  },
+  {
+    "fr": "avant-hier",
+    "pt": [
+      "anteontem"
+    ]
+  },
+  {
+    "fr": "avec brio",
+    "pt": [
+      "com vivacidade",
+      "con brio"
+    ]
+  },
+  {
+    "fr": "aveuglément",
+    "pt": [
+      "às cegas"
+    ]
+  },
+  {
+    "fr": "avidement",
+    "pt": [
+      "avidamente"
+    ]
+  },
+  {
+    "fr": "basiquement",
+    "pt": [
+      "basicamente"
+    ]
+  },
+  {
+    "fr": "beaucoup",
+    "pt": [
+      "amiúde",
+      "frequentemente",
+      "freqüentemente",
+      "muitas vezes",
+      "muito"
+    ]
+  },
+  {
+    "fr": "beaucoup de bruit pour rien",
+    "pt": [
+      "muito barulho por nada",
+      "muito peido pra pouca merda"
+    ]
+  },
+  {
+    "fr": "bel et bien",
+    "pt": [
+      "de fato",
+      "realmente"
+    ]
+  },
+  {
+    "fr": "belle lurette",
+    "pt": [
+      "faz tempo"
+    ]
+  },
+  {
+    "fr": "bien",
+    "pt": [
+      "bem",
+      "muito"
+    ]
+  },
+  {
+    "fr": "bien entendu",
+    "pt": [
+      "compreensivelmente",
+      "de certo"
+    ]
+  },
+  {
+    "fr": "bien fait",
+    "pt": [
+      "bem feito (1)"
+    ]
+  },
+  {
+    "fr": "bien sûr",
+    "pt": [
+      "claro",
+      "com certeza",
+      "obviamente",
+      "sem dúvida"
+    ]
+  },
+  {
+    "fr": "bientôt",
+    "pt": [
+      "brevemente",
+      "cedo",
+      "depressa",
+      "logo"
+    ]
+  },
+  {
+    "fr": "biologiquement",
+    "pt": [
+      "biologicamente"
+    ]
+  },
+  {
+    "fr": "bizarrement",
+    "pt": [
+      "esquisitamente"
+    ]
+  },
+  {
+    "fr": "bon gré mal gré",
+    "pt": [
+      "querendo ou não"
+    ]
+  },
+  {
+    "fr": "bref",
+    "pt": [
+      "em suma"
+    ]
+  },
+  {
+    "fr": "brièvement",
+    "pt": [
+      "brevemente"
+    ]
+  },
+  {
+    "fr": "bruyamment",
+    "pt": [
+      "alto",
+      "barulhentamente"
+    ]
+  },
+  {
+    "fr": "bureaucratiquement",
+    "pt": [
+      "burocraticamente"
+    ]
+  },
+  {
+    "fr": "carrément",
+    "pt": [
+      "decidamente",
+      "decididamente",
+      "definitivamente"
+    ]
+  },
+  {
+    "fr": "caustiquement",
+    "pt": [
+      "causticamente"
+    ]
+  },
+  {
+    "fr": "cent pour cent",
+    "pt": [
+      "cem por cento"
+    ]
+  },
+  {
+    "fr": "cependant",
+    "pt": [
+      "contudo",
+      "enquanto isso",
+      "entretanto",
+      "nesse meio tempo",
+      "no entanto",
+      "todavia"
+    ]
+  },
+  {
+    "fr": "certainement",
+    "pt": [
+      "certamente",
+      "na verdade"
+    ]
+  },
+  {
+    "fr": "certes",
+    "pt": [
+      "com efeito",
+      "de facto",
+      "de fato",
+      "na verdade",
+      "sem dúvida"
+    ]
+  },
+  {
+    "fr": "chacun pour soi",
+    "pt": [
+      "cada um por si"
+    ]
+  },
+  {
+    "fr": "chastement",
+    "pt": [
+      "castamente"
+    ]
+  },
+  {
+    "fr": "chaudement",
+    "pt": [
+      "calorosamente"
+    ]
+  },
+  {
+    "fr": "cher",
+    "pt": [
+      "caro"
+    ]
+  },
+  {
+    "fr": "chromatiquement",
+    "pt": [
+      "cromaticamente"
+    ]
+  },
+  {
+    "fr": "ci-dessous",
+    "pt": [
+      "abaixo"
+    ]
+  },
+  {
+    "fr": "ci-dessus",
+    "pt": [
+      "acima"
+    ]
+  },
+  {
+    "fr": "civilement",
+    "pt": [
+      "civilmente"
+    ]
+  },
+  {
+    "fr": "clandestinement",
+    "pt": [
+      "clandestinamente"
+    ]
+  },
+  {
+    "fr": "classiquement",
+    "pt": [
+      "classicamente"
+    ]
+  },
+  {
+    "fr": "collaborativement",
+    "pt": [
+      "colaborativamente"
+    ]
+  },
+  {
+    "fr": "combien",
+    "pt": [
+      "quanto"
+    ]
+  },
+  {
+    "fr": "comme",
+    "pt": [
+      "assim",
+      "daquela maneira",
+      "desta maneira",
+      "deste modo"
+    ]
+  },
+  {
+    "fr": "comme ci comme ça",
+    "pt": [
+      "mais ou menos"
+    ]
+  },
+  {
+    "fr": "comme des mouches",
+    "pt": [
+      "cair que nem tordos"
+    ]
+  },
+  {
+    "fr": "comme des sardines",
+    "pt": [
+      "como sardinhas em lata"
+    ]
+  },
+  {
+    "fr": "comme d’habitude",
+    "pt": [
+      "como de costume",
+      "como sempre"
+    ]
+  },
+  {
+    "fr": "comme il faut",
+    "pt": [
+      "como deve ser",
+      "correto",
+      "decente"
+    ]
+  },
+  {
+    "fr": "comme le jour et la nuit",
+    "pt": [
+      "como a noite e o dia",
+      "como o dia e a noite"
+    ]
+  },
+  {
+    "fr": "comme ses pieds",
+    "pt": [
+      "como a cara dele"
+    ]
+  },
+  {
+    "fr": "comme si de rien n’était",
+    "pt": [
+      "como se nada estivesse acontecendo"
+    ]
+  },
+  {
+    "fr": "comme sur des roulettes",
+    "pt": [
+      "correr sobre rodas",
+      "correr às mil maravilhas",
+      "ir de vento em popa"
+    ]
+  },
+  {
+    "fr": "comme ça",
+    "pt": [
+      "assim"
+    ]
+  },
+  {
+    "fr": "comment",
+    "pt": [
+      "como"
+    ]
+  },
+  {
+    "fr": "commercialement",
+    "pt": [
+      "comercialmente"
+    ]
+  },
+  {
+    "fr": "comparablement",
+    "pt": [
+      "comparavelmente"
+    ]
+  },
+  {
+    "fr": "conclusivement",
+    "pt": [
+      "conclusivamente"
+    ]
+  },
+  {
+    "fr": "concomitamment",
+    "pt": [
+      "concomitantemente"
+    ]
+  },
+  {
+    "fr": "concrètement",
+    "pt": [
+      "concretamente"
+    ]
+  },
+  {
+    "fr": "condignement",
+    "pt": [
+      "condignamente"
+    ]
+  },
+  {
+    "fr": "conditionnellement",
+    "pt": [
+      "condicionalmente"
+    ]
+  },
+  {
+    "fr": "conformément",
+    "pt": [
+      "conformemente"
+    ]
+  },
+  {
+    "fr": "confortablement",
+    "pt": [
+      "confortavelmente"
+    ]
+  },
+  {
+    "fr": "conjointement",
+    "pt": [
+      "conjuntamente"
+    ]
+  },
+  {
+    "fr": "consciemment",
+    "pt": [
+      "conscientemente"
+    ]
+  },
+  {
+    "fr": "constamment",
+    "pt": [
+      "constantemente"
+    ]
+  },
+  {
+    "fr": "constitutionnellement",
+    "pt": [
+      "constitucionalmente"
+    ]
+  },
+  {
+    "fr": "contemplativement",
+    "pt": [
+      "contemplativamente"
+    ]
+  },
+  {
+    "fr": "continuellement",
+    "pt": [
+      "continuamente"
+    ]
+  },
+  {
+    "fr": "convenablement",
+    "pt": [
+      "como se deve",
+      "como é justo",
+      "decentemente"
+    ]
+  },
+  {
+    "fr": "copieusement",
+    "pt": [
+      "copiosamente"
+    ]
+  },
+  {
+    "fr": "cordialement",
+    "pt": [
+      "cordialmente"
+    ]
+  },
+  {
+    "fr": "coude à coude",
+    "pt": [
+      "ombro a ombro"
+    ]
+  },
+  {
+    "fr": "couramment",
+    "pt": [
+      "fluentemente"
+    ]
+  },
+  {
+    "fr": "coûte que coûte",
+    "pt": [
+      "custasse o que custasse"
+    ]
+  },
+  {
+    "fr": "croyez-le ou non",
+    "pt": [
+      "acredite ou não"
+    ]
+  },
+  {
+    "fr": "crûment",
+    "pt": [
+      "cruamente"
+    ]
+  },
+  {
+    "fr": "dans ce cas",
+    "pt": [
+      "nesse caso",
+      "neste caso"
+    ]
+  },
+  {
+    "fr": "dans la merde",
+    "pt": [
+      "estar fodido",
+      "estar na merda"
+    ]
+  },
+  {
+    "fr": "dans la mesure du possible",
+    "pt": [
+      "na medida do possível",
+      "se possível",
+      "sempre que possível"
+    ]
+  },
+  {
+    "fr": "dans les clous",
+    "pt": [
+      "dentro da norma",
+      "na faixa"
+    ]
+  },
+  {
+    "fr": "dans les faits",
+    "pt": [
+      "na prática",
+      "realmente"
+    ]
+  },
+  {
+    "fr": "dans un sens",
+    "pt": [
+      "algures"
+    ]
+  },
+  {
+    "fr": "dare-dare",
+    "pt": [
+      "rápido"
+    ]
+  },
+  {
+    "fr": "davantage",
+    "pt": [
+      "mais"
+    ]
+  },
+  {
+    "fr": "de A à Z",
+    "pt": [
+      "de A a Z"
+    ]
+  },
+  {
+    "fr": "de Charybde en Scylla",
+    "pt": [
+      "fugir do fogo, cair nas brasas",
+      "fugiu da chuva e caiu no molhado",
+      "fugiu de Cila, caiu em Caribde",
+      "ir de mal a pior"
+    ]
+  },
+  {
+    "fr": "de bonne foi",
+    "pt": [
+      "de boa fé"
+    ]
+  },
+  {
+    "fr": "de ce fait",
+    "pt": [
+      "como consequência"
+    ]
+  },
+  {
+    "fr": "de fait",
+    "pt": [
+      "de fato"
+    ]
+  },
+  {
+    "fr": "de grâce",
+    "pt": [
+      "por favor",
+      "por obséquio"
+    ]
+  },
+  {
+    "fr": "de guerre lasse",
+    "pt": [
+      "cansado de guerra",
+      "vencido pelo cansaço"
+    ]
+  },
+  {
+    "fr": "de jour en jour",
+    "pt": [
+      "a cada dia"
+    ]
+  },
+  {
+    "fr": "de justesse",
+    "pt": [
+      "por pouco"
+    ]
+  },
+  {
+    "fr": "de la tête aux pieds",
+    "pt": [
+      "da cabeça aos pés"
+    ]
+  },
+  {
+    "fr": "de loin",
+    "pt": [
+      "de longe",
+      "à distância"
+    ]
+  },
+  {
+    "fr": "de long en large",
+    "pt": [
+      "de um lado para outro",
+      "para cá e para lá"
+    ]
+  },
+  {
+    "fr": "de mal en pis",
+    "pt": [
+      "de mal a pior"
+    ]
+  },
+  {
+    "fr": "de mieux en mieux",
+    "pt": [
+      "cada vez melhor"
+    ]
+  },
+  {
+    "fr": "de moins en moins",
+    "pt": [
+      "cada vez menos"
+    ]
+  },
+  {
+    "fr": "de moment en moment",
+    "pt": [
+      "de quando em quando"
+    ]
+  },
+  {
+    "fr": "de même",
+    "pt": [
+      "igualmente",
+      "o mesmo"
+    ]
+  },
+  {
+    "fr": "de nos jours",
+    "pt": [
+      "hoje em dia"
+    ]
+  },
+  {
+    "fr": "de nouveau",
+    "pt": [
+      "de novo",
+      "novamente"
+    ]
+  },
+  {
+    "fr": "de part et d’autre",
+    "pt": [
+      "de ambos os lados"
+    ]
+  },
+  {
+    "fr": "de pied en cap",
+    "pt": [
+      "dos pés à cabeça"
+    ]
+  },
+  {
+    "fr": "de pire en pire",
+    "pt": [
+      "cada vez pior"
+    ]
+  },
+  {
+    "fr": "de pire en pis",
+    "pt": [
+      "cada vez pior"
+    ]
+  },
+  {
+    "fr": "de plus",
+    "pt": [
+      "a mais",
+      "ademais",
+      "além disso"
+    ]
+  },
+  {
+    "fr": "de plus en plus",
+    "pt": [
+      "cada vez mais"
+    ]
+  },
+  {
+    "fr": "de proche en proche",
+    "pt": [
+      "pouco a pouco"
+    ]
+  },
+  {
+    "fr": "de sang froid",
+    "pt": [
+      "a sangue frio"
+    ]
+  },
+  {
+    "fr": "de sang-froid",
+    "pt": [
+      "a sangue frio"
+    ]
+  },
+  {
+    "fr": "de ses blanches mains",
+    "pt": [
+      "de próprio punho"
+    ]
+  },
+  {
+    "fr": "de son propre chef",
+    "pt": [
+      "por iniciativa própria"
+    ]
+  },
+  {
+    "fr": "de taille",
+    "pt": [
+      "de monta",
+      "de peso"
+    ]
+  },
+  {
+    "fr": "de temps en temps",
+    "pt": [
+      "de tempos a tempos",
+      "de vez em quando"
+    ]
+  },
+  {
+    "fr": "de temps à autre",
+    "pt": [
+      "vez ou outra"
+    ]
+  },
+  {
+    "fr": "de toute façon",
+    "pt": [
+      "de qualquer forma",
+      "de qualquer maneira"
+    ]
+  },
+  {
+    "fr": "de toute manière",
+    "pt": [
+      "de qualquer maneira"
+    ]
+  },
+  {
+    "fr": "de tête",
+    "pt": [
+      "de cabeça"
+    ]
+  },
+  {
+    "fr": "debout",
+    "pt": [
+      "em pé",
+      "verticalmente"
+    ]
+  },
+  {
+    "fr": "dedans",
+    "pt": [
+      "ali dentro",
+      "aí dentro",
+      "lá dentro"
+    ]
+  },
+  {
+    "fr": "dehors",
+    "pt": [
+      "de fora",
+      "fora",
+      "lá fora"
+    ]
+  },
+  {
+    "fr": "delà",
+    "pt": [
+      "além"
+    ]
+  },
+  {
+    "fr": "demain",
+    "pt": [
+      "amanhã"
+    ]
+  },
+  {
+    "fr": "depuis",
+    "pt": [
+      "desde então"
+    ]
+  },
+  {
+    "fr": "depuis les pieds jusqu’à la tête",
+    "pt": [
+      "dos pés à cabeça"
+    ]
+  },
+  {
+    "fr": "derechef",
+    "pt": [
+      "de novo",
+      "novamente"
+    ]
+  },
+  {
+    "fr": "dernièrement",
+    "pt": [
+      "derradeiramente",
+      "recentemente",
+      "ultimamente"
+    ]
+  },
+  {
+    "fr": "derrière",
+    "pt": [
+      "detrás"
+    ]
+  },
+  {
+    "fr": "derrière les barreaux",
+    "pt": [
+      "atrás das grades"
+    ]
+  },
+  {
+    "fr": "des pieds à la tête",
+    "pt": [
+      "dos pés té à cabeça",
+      "dos pés à cabeça"
+    ]
+  },
+  {
+    "fr": "dessous",
+    "pt": [
+      "abaixo"
+    ]
+  },
+  {
+    "fr": "devant",
+    "pt": [
+      "anteriormente",
+      "antes",
+      "em lugar anterior",
+      "frente"
+    ]
+  },
+  {
+    "fr": "diamétralement",
+    "pt": [
+      "diametralmente"
+    ]
+  },
+  {
+    "fr": "dictatorialement",
+    "pt": [
+      "ditatorialmente"
+    ]
+  },
+  {
+    "fr": "difficilement",
+    "pt": [
+      "dificilmente"
+    ]
+  },
+  {
+    "fr": "différemment",
+    "pt": [
+      "diversamente"
+    ]
+  },
+  {
+    "fr": "dignement",
+    "pt": [
+      "dignamente"
+    ]
+  },
+  {
+    "fr": "diplomatiquement",
+    "pt": [
+      "diplomaticamente"
+    ]
+  },
+  {
+    "fr": "directement",
+    "pt": [
+      "directamente",
+      "diretamente"
+    ]
+  },
+  {
+    "fr": "discrétionnairement",
+    "pt": [
+      "discricionariamente"
+    ]
+  },
+  {
+    "fr": "distraitement",
+    "pt": [
+      "distraidamente"
+    ]
+  },
+  {
+    "fr": "donc",
+    "pt": [
+      "então",
+      "já",
+      "portanto",
+      "tão"
+    ]
+  },
+  {
+    "fr": "dorénavant",
+    "pt": [
+      "doravante"
+    ]
+  },
+  {
+    "fr": "doublement",
+    "pt": [
+      "dobradamente"
+    ]
+  },
+  {
+    "fr": "doucement",
+    "pt": [
+      "docemente"
+    ]
+  },
+  {
+    "fr": "douloureusement",
+    "pt": [
+      "dolorosamente"
+    ]
+  },
+  {
+    "fr": "douteusement",
+    "pt": [
+      "duvidosamente"
+    ]
+  },
+  {
+    "fr": "drastiquement",
+    "pt": [
+      "drasticamente"
+    ]
+  },
+  {
+    "fr": "droit",
+    "pt": [
+      "diretamente",
+      "direto",
+      "em linha reta",
+      "reto"
+    ]
+  },
+  {
+    "fr": "droitement",
+    "pt": [
+      "direitamente"
+    ]
+  },
+  {
+    "fr": "du coq à l’âne",
+    "pt": [
+      "saltar de um assunto para outro"
+    ]
+  },
+  {
+    "fr": "du coup",
+    "pt": [
+      "assim",
+      "com isso",
+      "deste modo",
+      "e aí",
+      "então",
+      "por conseguinte"
+    ]
+  },
+  {
+    "fr": "du diable Vauvert",
+    "pt": [
+      "do cafundó do Judas"
+    ]
+  },
+  {
+    "fr": "du fil à retordre",
+    "pt": [
+      "um trabalhão"
+    ]
+  },
+  {
+    "fr": "du fleuve à la mer",
+    "pt": [
+      "do rio ao mar"
+    ]
+  },
+  {
+    "fr": "du jour au lendemain",
+    "pt": [
+      "da noite para o dia"
+    ]
+  },
+  {
+    "fr": "du premier coup",
+    "pt": [
+      "de primeira"
+    ]
+  },
+  {
+    "fr": "du tout au tout",
+    "pt": [
+      "completamente"
+    ]
+  },
+  {
+    "fr": "ducoup",
+    "pt": [
+      "assim",
+      "com isso",
+      "deste modo",
+      "e aí",
+      "então",
+      "por conseguinte"
+    ]
+  },
+  {
+    "fr": "durablement",
+    "pt": [
+      "duradouramente",
+      "duravelmente"
+    ]
+  },
+  {
+    "fr": "durement",
+    "pt": [
+      "duramente"
+    ]
+  },
+  {
+    "fr": "dès lors",
+    "pt": [
+      "desde então",
+      "desde logo"
+    ]
+  },
+  {
+    "fr": "dès que possible",
+    "pt": [
+      "o mais rápido possível"
+    ]
+  },
+  {
+    "fr": "défavorablement",
+    "pt": [
+      "desfavoravelmente"
+    ]
+  },
+  {
+    "fr": "définitivement",
+    "pt": [
+      "definitivamente"
+    ]
+  },
+  {
+    "fr": "déjà",
+    "pt": [
+      "já",
+      "mesmo"
+    ]
+  },
+  {
+    "fr": "délibérément",
+    "pt": [
+      "deliberadamente",
+      "propositadamente"
+    ]
+  },
+  {
+    "fr": "délicatement",
+    "pt": [
+      "delicadamente"
+    ]
+  },
+  {
+    "fr": "délicieusement",
+    "pt": [
+      "deliciosamente"
+    ]
+  },
+  {
+    "fr": "démocratiquement",
+    "pt": [
+      "democraticamente"
+    ]
+  },
+  {
+    "fr": "désagréablement",
+    "pt": [
+      "desagradavelmente"
+    ]
+  },
+  {
+    "fr": "désormais",
+    "pt": [
+      "a partir de agora",
+      "daqui em diante",
+      "de agora em diante",
+      "doravante"
+    ]
+  },
+  {
+    "fr": "dûment",
+    "pt": [
+      "devidamente"
+    ]
+  },
+  {
+    "fr": "d’ailleurs",
+    "pt": [
+      "ademais",
+      "aliás",
+      "além disso"
+    ]
+  },
+  {
+    "fr": "d’arrache-pied",
+    "pt": [
+      "sem parar"
+    ]
+  },
+  {
+    "fr": "d’autant plus",
+    "pt": [
+      "ainda mais"
+    ]
+  },
+  {
+    "fr": "d’aventure",
+    "pt": [
+      "por acaso",
+      "porventura"
+    ]
+  },
+  {
+    "fr": "d’emblée",
+    "pt": [
+      "de cara",
+      "logo de saída"
+    ]
+  },
+  {
+    "fr": "d’entrée",
+    "pt": [
+      "de cara",
+      "logo de saída"
+    ]
+  },
+  {
+    "fr": "d’entrée de jeu",
+    "pt": [
+      "logo de cara",
+      "logo de saída"
+    ]
+  },
+  {
+    "fr": "d’habitude",
+    "pt": [
+      "de hábito",
+      "de ordinário",
+      "normalmente",
+      "usualmente"
+    ]
+  },
+  {
+    "fr": "d’homme à homme",
+    "pt": [
+      "de homem para homem"
+    ]
+  },
+  {
+    "fr": "d’ici là",
+    "pt": [
+      "até lá"
+    ]
+  },
+  {
+    "fr": "d’office",
+    "pt": [
+      "normalmente"
+    ]
+  },
+  {
+    "fr": "d’ores et déjà",
+    "pt": [
+      "a partir de agora",
+      "de agora em diante",
+      "de ora em adiante",
+      "desde já",
+      "doravante"
+    ]
+  },
+  {
+    "fr": "d’où",
+    "pt": [
+      "donde"
+    ]
+  },
+  {
+    "fr": "d’un autre côté",
+    "pt": [
+      "por outro lado"
+    ]
+  },
+  {
+    "fr": "d’un coup",
+    "pt": [
+      "de um golpe"
+    ]
+  },
+  {
+    "fr": "d’un seul tenant",
+    "pt": [
+      "de uma só vez"
+    ]
+  },
+  {
+    "fr": "d’une manière ou d’une autre",
+    "pt": [
+      "de um jeito ou de outro"
+    ]
+  },
+  {
+    "fr": "d’une traite",
+    "pt": [
+      "de uma vez só"
+    ]
+  },
+  {
+    "fr": "d’égal à égal",
+    "pt": [
+      "de igual pra igual"
+    ]
+  },
+  {
+    "fr": "effectivement",
+    "pt": [
+      "efectivamente"
+    ]
+  },
+  {
+    "fr": "efficacement",
+    "pt": [
+      "eficazmente"
+    ]
+  },
+  {
+    "fr": "emphatiquement",
+    "pt": [
+      "enfaticamente"
+    ]
+  },
+  {
+    "fr": "en amont",
+    "pt": [
+      "a montante",
+      "prévio",
+      "rio acima",
+      "água acima"
+    ]
+  },
+  {
+    "fr": "en arrière",
+    "pt": [
+      "atrás"
+    ]
+  },
+  {
+    "fr": "en aval",
+    "pt": [
+      "a jusante",
+      "rio abaixo",
+      "água abaixo"
+    ]
+  },
+  {
+    "fr": "en bandoulière",
+    "pt": [
+      "a tiracolo",
+      "à bandoleira"
+    ]
+  },
+  {
+    "fr": "en berne",
+    "pt": [
+      "a meio mastro",
+      "a meio-pau",
+      "à meia-haste"
+    ]
+  },
+  {
+    "fr": "en bloc",
+    "pt": [
+      "em bloco"
+    ]
+  },
+  {
+    "fr": "en boucle",
+    "pt": [
+      "em loop"
+    ]
+  },
+  {
+    "fr": "en bref",
+    "pt": [
+      "em resumo"
+    ]
+  },
+  {
+    "fr": "en cachette",
+    "pt": [
+      "às escondidas"
+    ]
+  },
+  {
+    "fr": "en ce temps-là",
+    "pt": [
+      "naquele tempo"
+    ]
+  },
+  {
+    "fr": "en cette occurrence",
+    "pt": [
+      "neste caso"
+    ]
+  },
+  {
+    "fr": "en chien de fusil",
+    "pt": [
+      "em posição fetal"
+    ]
+  },
+  {
+    "fr": "en chœur",
+    "pt": [
+      "em coro"
+    ]
+  },
+  {
+    "fr": "en connaissance de cause",
+    "pt": [
+      "com conhecimento de causa"
+    ]
+  },
+  {
+    "fr": "en conserve",
+    "pt": [
+      "enlatado"
+    ]
+  },
+  {
+    "fr": "en dehors des clous",
+    "pt": [
+      "fora da curva",
+      "fora da faixa",
+      "fora da norma",
+      "fora dos trilhos"
+    ]
+  },
+  {
+    "fr": "en dessous",
+    "pt": [
+      "embaixo"
+    ]
+  },
+  {
+    "fr": "en diligence",
+    "pt": [
+      "com diligência"
+    ]
+  },
+  {
+    "fr": "en direct",
+    "pt": [
+      "ao vivo"
+    ]
+  },
+  {
+    "fr": "en désespoir de cause",
+    "pt": [
+      "em desespero de causa"
+    ]
+  },
+  {
+    "fr": "en d’autres termes",
+    "pt": [
+      "em outras palavras"
+    ]
+  },
+  {
+    "fr": "en effet",
+    "pt": [
+      "de fato"
+    ]
+  },
+  {
+    "fr": "en fait",
+    "pt": [
+      "de facto",
+      "na verdade"
+    ]
+  },
+  {
+    "fr": "en faveur de",
+    "pt": [
+      "em prol de"
+    ]
+  },
+  {
+    "fr": "en fin de compte",
+    "pt": [
+      "no final das contas"
+    ]
+  },
+  {
+    "fr": "en force",
+    "pt": [
+      "à força"
+    ]
+  },
+  {
+    "fr": "en général",
+    "pt": [
+      "de forma geral",
+      "em geral"
+    ]
+  },
+  {
+    "fr": "en haut",
+    "pt": [
+      "em cima",
+      "no alto"
+    ]
+  },
+  {
+    "fr": "en jeu",
+    "pt": [
+      "em jogo"
+    ]
+  },
+  {
+    "fr": "en ligne",
+    "pt": [
+      "alinhado com",
+      "em fila",
+      "em linha com",
+      "na linha",
+      "on-line"
+    ]
+  },
+  {
+    "fr": "en l’air",
+    "pt": [
+      "no alto"
+    ]
+  },
+  {
+    "fr": "en l’occurrence",
+    "pt": [
+      "neste caso"
+    ]
+  },
+  {
+    "fr": "en masse",
+    "pt": [
+      "em massa"
+    ]
+  },
+  {
+    "fr": "en même temps",
+    "pt": [
+      "agora",
+      "ao mesmo tempo",
+      "por outro lado"
+    ]
+  },
+  {
+    "fr": "en nature",
+    "pt": [
+      "em natura"
+    ]
+  },
+  {
+    "fr": "en outre",
+    "pt": [
+      "ademais",
+      "além disso"
+    ]
+  },
+  {
+    "fr": "en personne",
+    "pt": [
+      "pessoalmente"
+    ]
+  },
+  {
+    "fr": "en pile",
+    "pt": [
+      "muito, bastante"
+    ]
+  },
+  {
+    "fr": "en plein air",
+    "pt": [
+      "ao ar livre"
+    ]
+  },
+  {
+    "fr": "en plein dans le mille",
+    "pt": [
+      "na mosca"
+    ]
+  },
+  {
+    "fr": "en plein jour",
+    "pt": [
+      "à luz do dia"
+    ]
+  },
+  {
+    "fr": "en pratique",
+    "pt": [
+      "na prática"
+    ]
+  },
+  {
+    "fr": "en présence",
+    "pt": [
+      "frente a frente",
+      "presencial",
+      "um diante do outro",
+      "uma diante da outra"
+    ]
+  },
+  {
+    "fr": "en public",
+    "pt": [
+      "em público"
+    ]
+  },
+  {
+    "fr": "en retard",
+    "pt": [
+      "atrasado"
+    ]
+  },
+  {
+    "fr": "en somme",
+    "pt": [
+      "em suma"
+    ]
+  },
+  {
+    "fr": "en son for intérieur",
+    "pt": [
+      "em seu íntimo",
+      "intimamente"
+    ]
+  },
+  {
+    "fr": "en tapinois",
+    "pt": [
+      "tapinochar"
+    ]
+  },
+  {
+    "fr": "en tous sens",
+    "pt": [
+      "de qualquer jeito"
+    ]
+  },
+  {
+    "fr": "en un rien de temps",
+    "pt": [
+      "enquanto a galinha lambe a orelha",
+      "enquanto o diabo esfrega um olho"
+    ]
+  },
+  {
+    "fr": "en vain",
+    "pt": [
+      "debalde",
+      "em vão"
+    ]
+  },
+  {
+    "fr": "en écharpe",
+    "pt": [
+      "de lado"
+    ]
+  },
+  {
+    "fr": "encore",
+    "pt": [
+      "ainda",
+      "de novo"
+    ]
+  },
+  {
+    "fr": "encore heureux",
+    "pt": [
+      "ainda bem",
+      "por sorte"
+    ]
+  },
+  {
+    "fr": "ennuyeusement",
+    "pt": [
+      "enfadonhamente"
+    ]
+  },
+  {
+    "fr": "ensemble",
+    "pt": [
+      "junto"
+    ]
+  },
+  {
+    "fr": "ensuit",
+    "pt": [
+      "em seguida"
+    ]
+  },
+  {
+    "fr": "ensuite",
+    "pt": [
+      "a seguir",
+      "depois",
+      "em seguida",
+      "logo"
+    ]
+  },
+  {
+    "fr": "entièrement",
+    "pt": [
+      "absolutamente",
+      "completamente",
+      "totalmente"
+    ]
+  },
+  {
+    "fr": "entre autres",
+    "pt": [
+      "entre outros"
+    ]
+  },
+  {
+    "fr": "entre guillemets",
+    "pt": [
+      "entre aspas"
+    ]
+  },
+  {
+    "fr": "entre la vie et la mort",
+    "pt": [
+      "entre a vida e a morte"
+    ]
+  },
+  {
+    "fr": "entre le cœur et la raison",
+    "pt": [
+      "entre o coração e a razão"
+    ]
+  },
+  {
+    "fr": "entre le marteau et l’enclume",
+    "pt": [
+      "entre a cruz e a espada",
+      "entre a espada e a parede"
+    ]
+  },
+  {
+    "fr": "entre parenthèses",
+    "pt": [
+      "incidentalmente"
+    ]
+  },
+  {
+    "fr": "entre quat’z’yeux",
+    "pt": [
+      "a sós",
+      "cara a cara",
+      "em particular"
+    ]
+  },
+  {
+    "fr": "entre-temps",
+    "pt": [
+      "entrementes"
+    ]
+  },
+  {
+    "fr": "envers et contre tout",
+    "pt": [
+      "contra tudo e contra todos"
+    ]
+  },
+  {
+    "fr": "environ",
+    "pt": [
+      "aproximadamente",
+      "cerca de",
+      "perto de"
+    ]
+  },
+  {
+    "fr": "erronément",
+    "pt": [
+      "erroneamente"
+    ]
+  },
+  {
+    "fr": "essentiellement",
+    "pt": [
+      "essencialmente"
+    ]
+  },
+  {
+    "fr": "esthétiquement",
+    "pt": [
+      "esteticamente"
+    ]
+  },
+  {
+    "fr": "et al.",
+    "pt": [
+      "et al."
+    ]
+  },
+  {
+    "fr": "et cetera",
+    "pt": [
+      "e assim por diante",
+      "e os outros",
+      "et cetera",
+      "etc."
+    ]
+  },
+  {
+    "fr": "et des poussières",
+    "pt": [
+      "e uns quebrados"
+    ]
+  },
+  {
+    "fr": "et encore moins",
+    "pt": [
+      "menos ainda",
+      "muito menos"
+    ]
+  },
+  {
+    "fr": "et plus si affinités",
+    "pt": [
+      "e talvez mais"
+    ]
+  },
+  {
+    "fr": "et pour cause",
+    "pt": [
+      "e com razão"
+    ]
+  },
+  {
+    "fr": "ethniquement",
+    "pt": [
+      "etnicamente"
+    ]
+  },
+  {
+    "fr": "euphoniquement",
+    "pt": [
+      "eufónicamente"
+    ]
+  },
+  {
+    "fr": "ex aequo",
+    "pt": [
+      "com igual mérito",
+      "em igualdade de direitos"
+    ]
+  },
+  {
+    "fr": "ex officio",
+    "pt": [
+      "por dever do cargo",
+      "por obrigação"
+    ]
+  },
+  {
+    "fr": "exactement",
+    "pt": [
+      "exatamente"
+    ]
+  },
+  {
+    "fr": "excellemment",
+    "pt": [
+      "excelentemente"
+    ]
+  },
+  {
+    "fr": "excessivement",
+    "pt": [
+      "excessivamente"
+    ]
+  },
+  {
+    "fr": "exclusivement",
+    "pt": [
+      "exclusivamente"
+    ]
+  },
+  {
+    "fr": "explosivement",
+    "pt": [
+      "explosivamente"
+    ]
+  },
+  {
+    "fr": "expressément",
+    "pt": [
+      "expressamente"
+    ]
+  },
+  {
+    "fr": "exprès",
+    "pt": [
+      "de propósito",
+      "propositalmente"
+    ]
+  },
+  {
+    "fr": "extraordinairement",
+    "pt": [
+      "extraordinariamente"
+    ]
+  },
+  {
+    "fr": "extrêmement",
+    "pt": [
+      "extremamente",
+      "mais"
+    ]
+  },
+  {
+    "fr": "fabuleusement",
+    "pt": [
+      "fabulosamente"
+    ]
+  },
+  {
+    "fr": "face à face",
+    "pt": [
+      "cara a cara"
+    ]
+  },
+  {
+    "fr": "facilement",
+    "pt": [
+      "facilmente"
+    ]
+  },
+  {
+    "fr": "facultativement",
+    "pt": [
+      "facultativamente"
+    ]
+  },
+  {
+    "fr": "facétieusement",
+    "pt": [
+      "facetamente"
+    ]
+  },
+  {
+    "fr": "familialement",
+    "pt": [
+      "familiarmente"
+    ]
+  },
+  {
+    "fr": "familièrement",
+    "pt": [
+      "familiarmente"
+    ]
+  },
+  {
+    "fr": "fanatiquement",
+    "pt": [
+      "fanaticamente"
+    ]
+  },
+  {
+    "fr": "farpaitement",
+    "pt": [
+      "ferpeitamente"
+    ]
+  },
+  {
+    "fr": "fastidieusement",
+    "pt": [
+      "fastidiosamente"
+    ]
+  },
+  {
+    "fr": "favorablement",
+    "pt": [
+      "favoravelmente"
+    ]
+  },
+  {
+    "fr": "fermement",
+    "pt": [
+      "firmemente"
+    ]
+  },
+  {
+    "fr": "fertilement",
+    "pt": [
+      "fertilmente"
+    ]
+  },
+  {
+    "fr": "fervemment",
+    "pt": [
+      "fervorosamente"
+    ]
+  },
+  {
+    "fr": "festivement",
+    "pt": [
+      "festivamente"
+    ]
+  },
+  {
+    "fr": "filialement",
+    "pt": [
+      "filialmente"
+    ]
+  },
+  {
+    "fr": "finalement",
+    "pt": [
+      "afinal",
+      "em fim",
+      "finalmente",
+      "por fim"
+    ]
+  },
+  {
+    "fr": "financièrement",
+    "pt": [
+      "financeiramente"
+    ]
+  },
+  {
+    "fr": "finement",
+    "pt": [
+      "finamente"
+    ]
+  },
+  {
+    "fr": "fiscalement",
+    "pt": [
+      "fiscalmente"
+    ]
+  },
+  {
+    "fr": "fixement",
+    "pt": [
+      "fixamente"
+    ]
+  },
+  {
+    "fr": "follement",
+    "pt": [
+      "enlouquecidamente"
+    ]
+  },
+  {
+    "fr": "fondamentalement",
+    "pt": [
+      "fundamentalmente"
+    ]
+  },
+  {
+    "fr": "formellement",
+    "pt": [
+      "formalmente"
+    ]
+  },
+  {
+    "fr": "fortement",
+    "pt": [
+      "fortemente"
+    ]
+  },
+  {
+    "fr": "foutu pour foutu",
+    "pt": [
+      "fodido por fodido, truco",
+      "o que é um peito quando se está cagado"
+    ]
+  },
+  {
+    "fr": "fragilement",
+    "pt": [
+      "fragilmente"
+    ]
+  },
+  {
+    "fr": "franc",
+    "pt": [
+      "francamente"
+    ]
+  },
+  {
+    "fr": "franc de port",
+    "pt": [
+      "postagem grátis"
+    ]
+  },
+  {
+    "fr": "franchement",
+    "pt": [
+      "abertamente",
+      "francamente",
+      "sinceramente"
+    ]
+  },
+  {
+    "fr": "franco",
+    "pt": [
+      "com porte pago",
+      "franqueado"
+    ]
+  },
+  {
+    "fr": "françaisement",
+    "pt": [
+      "francesamente"
+    ]
+  },
+  {
+    "fr": "fraîchement",
+    "pt": [
+      "frescamente",
+      "recentemente"
+    ]
+  },
+  {
+    "fr": "froid",
+    "pt": [
+      "frio"
+    ]
+  },
+  {
+    "fr": "frontalement",
+    "pt": [
+      "frontalmente"
+    ]
+  },
+  {
+    "fr": "fréquemment",
+    "pt": [
+      "amiúde",
+      "frequentemente",
+      "freqüentemente",
+      "muitas vezes"
+    ]
+  },
+  {
+    "fr": "funestement",
+    "pt": [
+      "funestamente"
+    ]
+  },
+  {
+    "fr": "furieusement",
+    "pt": [
+      "furiosamente"
+    ]
+  },
+  {
+    "fr": "futilement",
+    "pt": [
+      "futilmente"
+    ]
+  },
+  {
+    "fr": "fécondement",
+    "pt": [
+      "fecundamente"
+    ]
+  },
+  {
+    "fr": "félinement",
+    "pt": [
+      "felinamente"
+    ]
+  },
+  {
+    "fr": "fémininement",
+    "pt": [
+      "femininamente"
+    ]
+  },
+  {
+    "fr": "férocement",
+    "pt": [
+      "ferozmente"
+    ]
+  },
+  {
+    "fr": "galamment",
+    "pt": [
+      "galantemente"
+    ]
+  },
+  {
+    "fr": "gentiment",
+    "pt": [
+      "gentilmente"
+    ]
+  },
+  {
+    "fr": "gigantesquement",
+    "pt": [
+      "gigantescamente"
+    ]
+  },
+  {
+    "fr": "globalement",
+    "pt": [
+      "globalmente"
+    ]
+  },
+  {
+    "fr": "glorieusement",
+    "pt": [
+      "gloriosamente"
+    ]
+  },
+  {
+    "fr": "gloutonnement",
+    "pt": [
+      "glotonamente"
+    ]
+  },
+  {
+    "fr": "goutte à goutte",
+    "pt": [
+      "gota à gota"
+    ]
+  },
+  {
+    "fr": "gracieusement",
+    "pt": [
+      "graciosamente"
+    ]
+  },
+  {
+    "fr": "gracilement",
+    "pt": [
+      "gracilmente"
+    ]
+  },
+  {
+    "fr": "grammaticalement",
+    "pt": [
+      "gramaticalmente"
+    ]
+  },
+  {
+    "fr": "grandement",
+    "pt": [
+      "grandemente"
+    ]
+  },
+  {
+    "fr": "grandiosement",
+    "pt": [
+      "grandiosamente"
+    ]
+  },
+  {
+    "fr": "gravement",
+    "pt": [
+      "gravemente"
+    ]
+  },
+  {
+    "fr": "grièvement",
+    "pt": [
+      "gravemente"
+    ]
+  },
+  {
+    "fr": "grossièrement",
+    "pt": [
+      "grosseiramente"
+    ]
+  },
+  {
+    "fr": "grosso-modo",
+    "pt": [
+      "aproximadamente",
+      "grosso modo"
+    ]
+  },
+  {
+    "fr": "guère",
+    "pt": [
+      "dificilmente",
+      "nada",
+      "pouco",
+      "quase nada"
+    ]
+  },
+  {
+    "fr": "gyroscopiquement",
+    "pt": [
+      "giroscopicamente"
+    ]
+  },
+  {
+    "fr": "généralement",
+    "pt": [
+      "geralmente"
+    ]
+  },
+  {
+    "fr": "généreusement",
+    "pt": [
+      "generosamente"
+    ]
+  },
+  {
+    "fr": "génériquement",
+    "pt": [
+      "genericamente"
+    ]
+  },
+  {
+    "fr": "géologiquement",
+    "pt": [
+      "geologicamente"
+    ]
+  },
+  {
+    "fr": "géométriquement",
+    "pt": [
+      "geometricamente"
+    ]
+  },
+  {
+    "fr": "géophysiquement",
+    "pt": [
+      "geofísicamente"
+    ]
+  },
+  {
+    "fr": "habilement",
+    "pt": [
+      "habilmente"
+    ]
+  },
+  {
+    "fr": "habituellement",
+    "pt": [
+      "habitualmente"
+    ]
+  },
+  {
+    "fr": "harmonieusement",
+    "pt": [
+      "harmoniosamente"
+    ]
+  },
+  {
+    "fr": "hebdomadairement",
+    "pt": [
+      "semanalmente"
+    ]
+  },
+  {
+    "fr": "herméneutiquement",
+    "pt": [
+      "hermeneuticamente"
+    ]
+  },
+  {
+    "fr": "hermétiquement",
+    "pt": [
+      "hermeticamente"
+    ]
+  },
+  {
+    "fr": "heureusement",
+    "pt": [
+      "felizmente"
+    ]
+  },
+  {
+    "fr": "hier",
+    "pt": [
+      "ontem"
+    ]
+  },
+  {
+    "fr": "homosexuellement",
+    "pt": [
+      "homossexualmente"
+    ]
+  },
+  {
+    "fr": "honnêtement",
+    "pt": [
+      "honestamente"
+    ]
+  },
+  {
+    "fr": "honorablement",
+    "pt": [
+      "honradamente"
+    ]
+  },
+  {
+    "fr": "horizontalement",
+    "pt": [
+      "horizontalmente"
+    ]
+  },
+  {
+    "fr": "horresco referens",
+    "pt": [
+      "tremo só de mencionar"
+    ]
+  },
+  {
+    "fr": "horriblement",
+    "pt": [
+      "horrendamente"
+    ]
+  },
+  {
+    "fr": "hors de prix",
+    "pt": [
+      "caríssimo"
+    ]
+  },
+  {
+    "fr": "hors des clous",
+    "pt": [
+      "fora da curva",
+      "fora da faixa",
+      "fora da norma",
+      "fora dos trilhos"
+    ]
+  },
+  {
+    "fr": "humainement",
+    "pt": [
+      "humanamente"
+    ]
+  },
+  {
+    "fr": "humanitairement",
+    "pt": [
+      "humanitariamente"
+    ]
+  },
+  {
+    "fr": "humidement",
+    "pt": [
+      "humidamente"
+    ]
+  },
+  {
+    "fr": "hygiéniquement",
+    "pt": [
+      "higienicamente"
+    ]
+  },
+  {
+    "fr": "hypocritement",
+    "pt": [
+      "hipocritamente"
+    ]
+  },
+  {
+    "fr": "héroïquement",
+    "pt": [
+      "heroicamente"
+    ]
+  },
+  {
+    "fr": "hétérosexuellement",
+    "pt": [
+      "heterossexualmente"
+    ]
+  },
+  {
+    "fr": "ici",
+    "pt": [
+      "aqui",
+      "cá"
+    ]
+  },
+  {
+    "fr": "ici et là",
+    "pt": [
+      "aqui e alí"
+    ]
+  },
+  {
+    "fr": "identiquement",
+    "pt": [
+      "identicamente"
+    ]
+  },
+  {
+    "fr": "idiotement",
+    "pt": [
+      "idiotamente"
+    ]
+  },
+  {
+    "fr": "ignoramment",
+    "pt": [
+      "ignorantemente"
+    ]
+  },
+  {
+    "fr": "illico",
+    "pt": [
+      "depressa",
+      "directamente",
+      "imediatamente",
+      "logo",
+      "sem demora"
+    ]
+  },
+  {
+    "fr": "illusoirement",
+    "pt": [
+      "ilusoriamente"
+    ]
+  },
+  {
+    "fr": "immanquablement",
+    "pt": [
+      "inevitavelmente"
+    ]
+  },
+  {
+    "fr": "immensément",
+    "pt": [
+      "imensamente"
+    ]
+  },
+  {
+    "fr": "imminemment",
+    "pt": [
+      "iminentemente"
+    ]
+  },
+  {
+    "fr": "immortellement",
+    "pt": [
+      "imortalmente"
+    ]
+  },
+  {
+    "fr": "immédiatement",
+    "pt": [
+      "depressa",
+      "directamente",
+      "imediatamente",
+      "logo",
+      "sem demora"
+    ]
+  },
+  {
+    "fr": "imperméablement",
+    "pt": [
+      "impermeavelmente"
+    ]
+  },
+  {
+    "fr": "improprement",
+    "pt": [
+      "impropriamente"
+    ]
+  },
+  {
+    "fr": "imprécisément",
+    "pt": [
+      "imprecisamente"
+    ]
+  },
+  {
+    "fr": "imprévisiblement",
+    "pt": [
+      "imprevisivelmente"
+    ]
+  },
+  {
+    "fr": "impérialement",
+    "pt": [
+      "imperialmente"
+    ]
+  },
+  {
+    "fr": "incorrectement",
+    "pt": [
+      "incorrectamente"
+    ]
+  },
+  {
+    "fr": "indiscriminément",
+    "pt": [
+      "indiscriminadamente"
+    ]
+  },
+  {
+    "fr": "industriellement",
+    "pt": [
+      "industrialmente"
+    ]
+  },
+  {
+    "fr": "inespérément",
+    "pt": [
+      "inesperadamente"
+    ]
+  },
+  {
+    "fr": "inexactement",
+    "pt": [
+      "inexactamente",
+      "inexatamente"
+    ]
+  },
+  {
+    "fr": "infatigablement",
+    "pt": [
+      "infatigavelmente"
+    ]
+  },
+  {
+    "fr": "infiniment",
+    "pt": [
+      "infinitamente"
+    ]
+  },
+  {
+    "fr": "inflexiblement",
+    "pt": [
+      "inflexivelmente"
+    ]
+  },
+  {
+    "fr": "inhabituellement",
+    "pt": [
+      "inabitualmente"
+    ]
+  },
+  {
+    "fr": "inintentionnellement",
+    "pt": [
+      "involuntariamente"
+    ]
+  },
+  {
+    "fr": "inquiètement",
+    "pt": [
+      "inquietamente"
+    ]
+  },
+  {
+    "fr": "insuffisamment",
+    "pt": [
+      "insuficientemente"
+    ]
+  },
+  {
+    "fr": "intentionnellement",
+    "pt": [
+      "intencionalmente"
+    ]
+  },
+  {
+    "fr": "interminablement",
+    "pt": [
+      "interminavelmente"
+    ]
+  },
+  {
+    "fr": "internationalement",
+    "pt": [
+      "internacionalmente"
+    ]
+  },
+  {
+    "fr": "intrinsèquement",
+    "pt": [
+      "intrinsecamente"
+    ]
+  },
+  {
+    "fr": "inutilement",
+    "pt": [
+      "desnecessariamente"
+    ]
+  },
+  {
+    "fr": "inégalement",
+    "pt": [
+      "desigualmente"
+    ]
+  },
+  {
+    "fr": "inévitablement",
+    "pt": [
+      "inevitavelmente"
+    ]
+  },
+  {
+    "fr": "islamiquement",
+    "pt": [
+      "islamicamente"
+    ]
+  },
+  {
+    "fr": "itou",
+    "pt": [
+      "igualmente",
+      "também"
+    ]
+  },
+  {
+    "fr": "itérativement",
+    "pt": [
+      "iterativamente"
+    ]
+  },
+  {
+    "fr": "jadis",
+    "pt": [
+      "há muito tempo",
+      "outrora",
+      "um dia",
+      "uma vez"
+    ]
+  },
+  {
+    "fr": "jamais",
+    "pt": [
+      "em tempo algum",
+      "jamais",
+      "nunca"
+    ]
+  },
+  {
+    "fr": "jamais de la vie",
+    "pt": [
+      "nunca na minha vida"
+    ]
+  },
+  {
+    "fr": "jambes par-dessus tête",
+    "pt": [
+      "de pernas para o ar"
+    ]
+  },
+  {
+    "fr": "joliment",
+    "pt": [
+      "linda mesma"
+    ]
+  },
+  {
+    "fr": "journellement",
+    "pt": [
+      "dia a dia",
+      "diáriamente"
+    ]
+  },
+  {
+    "fr": "jusque-là",
+    "pt": [
+      "até então"
+    ]
+  },
+  {
+    "fr": "jusqu’alors",
+    "pt": [
+      "até então"
+    ]
+  },
+  {
+    "fr": "jusqu’aux larmes",
+    "pt": [
+      "até as lágrimas"
+    ]
+  },
+  {
+    "fr": "jusqu’ici",
+    "pt": [
+      "até aqui"
+    ]
+  },
+  {
+    "fr": "jusqu’à",
+    "pt": [
+      "até mesmo"
+    ]
+  },
+  {
+    "fr": "jusqu’à nouvel ordre",
+    "pt": [
+      "até nova ordem"
+    ]
+  },
+  {
+    "fr": "jusqu’à preuve du contraire",
+    "pt": [
+      "até prova em contrário"
+    ]
+  },
+  {
+    "fr": "jusqu’à présent",
+    "pt": [
+      "até agora",
+      "até este momento"
+    ]
+  },
+  {
+    "fr": "justement",
+    "pt": [
+      "agora mesmo",
+      "justamente",
+      "neste instante",
+      "precisamente"
+    ]
+  },
+  {
+    "fr": "la plupart du temps",
+    "pt": [
+      "na maioria das vezes"
+    ]
+  },
+  {
+    "fr": "la queue entre les jambes",
+    "pt": [
+      "meter o rabo entre as pernas"
+    ]
+  },
+  {
+    "fr": "la tête basse",
+    "pt": [
+      "cabisbaixo",
+      "de cabeça baixa"
+    ]
+  },
+  {
+    "fr": "la tête en bas",
+    "pt": [
+      "de cabeça para baixo"
+    ]
+  },
+  {
+    "fr": "la tête haute",
+    "pt": [
+      "de cabeça erguida"
+    ]
+  },
+  {
+    "fr": "la tête la première",
+    "pt": [
+      "de cabeça"
+    ]
+  },
+  {
+    "fr": "lato sensu",
+    "pt": [
+      "em sentido amplo"
+    ]
+  },
+  {
+    "fr": "le bec dans l’eau",
+    "pt": [
+      "a ver navios"
+    ]
+  },
+  {
+    "fr": "lentement",
+    "pt": [
+      "devagar"
+    ]
+  },
+  {
+    "fr": "les bras ballants",
+    "pt": [
+      "de mãos abanando"
+    ]
+  },
+  {
+    "fr": "les doigts dans le nez",
+    "pt": [
+      "com uma mão nas costas"
+    ]
+  },
+  {
+    "fr": "les mains vides",
+    "pt": [
+      "de mãos abanando",
+      "de mãos vazias"
+    ]
+  },
+  {
+    "fr": "librement",
+    "pt": [
+      "livremente"
+    ]
+  },
+  {
+    "fr": "littéralement",
+    "pt": [
+      "literalmente",
+      "palavra por palavra"
+    ]
+  },
+  {
+    "fr": "loin",
+    "pt": [
+      "fora",
+      "longe"
+    ]
+  },
+  {
+    "fr": "loin de là",
+    "pt": [
+      "longe disso",
+      "nem de perto",
+      "nem um pouco"
+    ]
+  },
+  {
+    "fr": "longtemps",
+    "pt": [
+      "por muito tempo"
+    ]
+  },
+  {
+    "fr": "longuement",
+    "pt": [
+      "longamente"
+    ]
+  },
+  {
+    "fr": "lourdement",
+    "pt": [
+      "dificilmente"
+    ]
+  },
+  {
+    "fr": "lucrativement",
+    "pt": [
+      "lucrativamente"
+    ]
+  },
+  {
+    "fr": "ludiquement",
+    "pt": [
+      "ludicamente"
+    ]
+  },
+  {
+    "fr": "lumineusement",
+    "pt": [
+      "luminosamente"
+    ]
+  },
+  {
+    "fr": "là",
+    "pt": [
+      "acolá",
+      "ali",
+      "além",
+      "aí",
+      "lugar",
+      "lugares",
+      "lá",
+      "naquele",
+      "nesse",
+      "nesses"
+    ]
+  },
+  {
+    "fr": "là-bas",
+    "pt": [
+      "ali",
+      "lá",
+      "lá embaixo",
+      "lá fora",
+      "lá longe"
+    ]
+  },
+  {
+    "fr": "là-dedans",
+    "pt": [
+      "aí dentro",
+      "lá dentro"
+    ]
+  },
+  {
+    "fr": "là-dessus",
+    "pt": [
+      "disso",
+      "nisso",
+      "nisto",
+      "sobre isso",
+      "sobre isto"
+    ]
+  },
+  {
+    "fr": "l’air de rien",
+    "pt": [
+      "com quem não quer nada"
+    ]
+  },
+  {
+    "fr": "l’année où les figues mûriront en janvier",
+    "pt": [
+      "no dia de são Nunca"
+    ]
+  },
+  {
+    "fr": "l’un l’autre",
+    "pt": [
+      "um ao outro"
+    ]
+  },
+  {
+    "fr": "maintenant",
+    "pt": [
+      "agora",
+      "atualmente",
+      "doravante"
+    ]
+  },
+  {
+    "fr": "maladivement",
+    "pt": [
+      "doentiamente"
+    ]
+  },
+  {
+    "fr": "malgré tout",
+    "pt": [
+      "apesar de tudo"
+    ]
+  },
+  {
+    "fr": "malheureusement",
+    "pt": [
+      "desgraçadamente",
+      "infelizmente",
+      "lamentavelmente"
+    ]
+  },
+  {
+    "fr": "manifestement",
+    "pt": [
+      "manifestamente"
+    ]
+  },
+  {
+    "fr": "marre",
+    "pt": [
+      "basta"
+    ]
+  },
+  {
+    "fr": "mensuellement",
+    "pt": [
+      "mensalmente"
+    ]
+  },
+  {
+    "fr": "mine de rien",
+    "pt": [
+      "pois"
+    ]
+  },
+  {
+    "fr": "misanthropiquement",
+    "pt": [
+      "misantropicamente"
+    ]
+  },
+  {
+    "fr": "moins",
+    "pt": [
+      "menos"
+    ]
+  },
+  {
+    "fr": "mondialement",
+    "pt": [
+      "mundialmente"
+    ]
+  },
+  {
+    "fr": "moralement",
+    "pt": [
+      "moralmente"
+    ]
+  },
+  {
+    "fr": "mordicus",
+    "pt": [
+      "obstinadamente"
+    ]
+  },
+  {
+    "fr": "mortellement",
+    "pt": [
+      "mortalmente"
+    ]
+  },
+  {
+    "fr": "moult",
+    "pt": [
+      "muito"
+    ]
+  },
+  {
+    "fr": "mutuellement",
+    "pt": [
+      "mutuamente"
+    ]
+  },
+  {
+    "fr": "mythologiquement",
+    "pt": [
+      "mitologicamente"
+    ]
+  },
+  {
+    "fr": "météorologiquement",
+    "pt": [
+      "meteorologicamente"
+    ]
+  },
+  {
+    "fr": "même",
+    "pt": [
+      "mesmo"
+    ]
+  },
+  {
+    "fr": "mûrement",
+    "pt": [
+      "maduramente"
+    ]
+  },
+  {
+    "fr": "nasalement",
+    "pt": [
+      "nasalmente"
+    ]
+  },
+  {
+    "fr": "naturellement",
+    "pt": [
+      "compreensivelmente",
+      "de certo",
+      "naturalmente"
+    ]
+  },
+  {
+    "fr": "neutrement",
+    "pt": [
+      "neutralmente"
+    ]
+  },
+  {
+    "fr": "ni peu ni prou",
+    "pt": [
+      "nem nem menos"
+    ]
+  },
+  {
+    "fr": "ni plus ni moins",
+    "pt": [
+      "nem mais nem menos"
+    ]
+  },
+  {
+    "fr": "noir sur blanc",
+    "pt": [
+      "preto no branco"
+    ]
+  },
+  {
+    "fr": "non",
+    "pt": [
+      "não"
+    ]
+  },
+  {
+    "fr": "non plus",
+    "pt": [
+      "não mais",
+      "tampouco"
+    ]
+  },
+  {
+    "fr": "non seulement",
+    "pt": [
+      "não somente",
+      "não só"
+    ]
+  },
+  {
+    "fr": "normalement",
+    "pt": [
+      "normalmente"
+    ]
+  },
+  {
+    "fr": "notamment",
+    "pt": [
+      "notadamente",
+      "notavelmente"
+    ]
+  },
+  {
+    "fr": "nulle part",
+    "pt": [
+      "lugar algum"
+    ]
+  },
+  {
+    "fr": "néanmoins",
+    "pt": [
+      "apesar disso",
+      "entretanto",
+      "não obstante"
+    ]
+  },
+  {
+    "fr": "n’importe quand",
+    "pt": [
+      "a qualquer momento"
+    ]
+  },
+  {
+    "fr": "objectivement",
+    "pt": [
+      "objectivamente",
+      "objetivamente"
+    ]
+  },
+  {
+    "fr": "officiellement",
+    "pt": [
+      "oficialmente"
+    ]
+  },
+  {
+    "fr": "officieusement",
+    "pt": [
+      "oficiosamente"
+    ]
+  },
+  {
+    "fr": "opulemment",
+    "pt": [
+      "opulentamente"
+    ]
+  },
+  {
+    "fr": "ordinairement",
+    "pt": [
+      "geralmente",
+      "habitualmente",
+      "usualmente"
+    ]
+  },
+  {
+    "fr": "ostensiblement",
+    "pt": [
+      "ostensivamente"
+    ]
+  },
+  {
+    "fr": "ou pas",
+    "pt": [
+      "ou então não"
+    ]
+  },
+  {
+    "fr": "oui",
+    "pt": [
+      "bem",
+      "sim",
+      "é"
+    ]
+  },
+  {
+    "fr": "ouvertement",
+    "pt": [
+      "abertamente",
+      "francamente"
+    ]
+  },
+  {
+    "fr": "où",
+    "pt": [
+      "onde"
+    ]
+  },
+  {
+    "fr": "p. ex.",
+    "pt": [
+      "p. ex."
+    ]
+  },
+  {
+    "fr": "paisiblement",
+    "pt": [
+      "calmamente",
+      "serenamente",
+      "tranqüilamente"
+    ]
+  },
+  {
+    "fr": "par accroc",
+    "pt": [
+      "por acaso"
+    ]
+  },
+  {
+    "fr": "par ailleurs",
+    "pt": [
+      "ademais",
+      "além do mais"
+    ]
+  },
+  {
+    "fr": "par contre",
+    "pt": [
+      "ao contrário",
+      "por outro lado"
+    ]
+  },
+  {
+    "fr": "par cœur",
+    "pt": [
+      "de cor",
+      "de memória"
+    ]
+  },
+  {
+    "fr": "par définition",
+    "pt": [
+      "por definição"
+    ]
+  },
+  {
+    "fr": "par endroits",
+    "pt": [
+      "aqui e ali"
+    ]
+  },
+  {
+    "fr": "par erreur",
+    "pt": [
+      "por engano"
+    ]
+  },
+  {
+    "fr": "par exemple",
+    "pt": [
+      "por exemplo"
+    ]
+  },
+  {
+    "fr": "par extension",
+    "pt": [
+      "por extensão"
+    ]
+  },
+  {
+    "fr": "par hasard",
+    "pt": [
+      "por acaso"
+    ]
+  },
+  {
+    "fr": "par la grâce de Dieu",
+    "pt": [
+      "pela graça de Deus"
+    ]
+  },
+  {
+    "fr": "par le menu",
+    "pt": [
+      "tin tin por tin tin"
+    ]
+  },
+  {
+    "fr": "par le passé",
+    "pt": [
+      "antigamente",
+      "no passado"
+    ]
+  },
+  {
+    "fr": "par le temps qui court",
+    "pt": [
+      "nos dias que correm"
+    ]
+  },
+  {
+    "fr": "par là",
+    "pt": [
+      "por aí",
+      "por là"
+    ]
+  },
+  {
+    "fr": "par là-dessus",
+    "pt": [
+      "ainda por cima"
+    ]
+  },
+  {
+    "fr": "par monts et par vaux",
+    "pt": [
+      "por terra, mar e ar"
+    ]
+  },
+  {
+    "fr": "par nature",
+    "pt": [
+      "por definição",
+      "por naturaleza"
+    ]
+  },
+  {
+    "fr": "par suite",
+    "pt": [
+      "por conseguinte",
+      "portanto"
+    ]
+  },
+  {
+    "fr": "par terre",
+    "pt": [
+      "no chão"
+    ]
+  },
+  {
+    "fr": "par-dessus le marché",
+    "pt": [
+      "ainda por cima"
+    ]
+  },
+  {
+    "fr": "par-dessus tout",
+    "pt": [
+      "acima de tudo",
+      "sobretudo"
+    ]
+  },
+  {
+    "fr": "paradoxalement",
+    "pt": [
+      "paradoxalmente"
+    ]
+  },
+  {
+    "fr": "pareillement",
+    "pt": [
+      "idem",
+      "igualmente"
+    ]
+  },
+  {
+    "fr": "parfaitement",
+    "pt": [
+      "perfeitamente"
+    ]
+  },
+  {
+    "fr": "parfois",
+    "pt": [
+      "às vezes"
+    ]
+  },
+  {
+    "fr": "particulièrement",
+    "pt": [
+      "em separado",
+      "principalmente",
+      "à parte"
+    ]
+  },
+  {
+    "fr": "partout",
+    "pt": [
+      "em toda a parte",
+      "em todo o lugar"
+    ]
+  },
+  {
+    "fr": "pas",
+    "pt": [
+      "não"
+    ]
+  },
+  {
+    "fr": "pas encore",
+    "pt": [
+      "ainda não"
+    ]
+  },
+  {
+    "fr": "passablement",
+    "pt": [
+      "assaz",
+      "basta",
+      "bastante",
+      "chega"
+    ]
+  },
+  {
+    "fr": "pendant ce temps",
+    "pt": [
+      "por enquanto"
+    ]
+  },
+  {
+    "fr": "peu",
+    "pt": [
+      "pouco"
+    ]
+  },
+  {
+    "fr": "peu ou prou",
+    "pt": [
+      "mais ou menos"
+    ]
+  },
+  {
+    "fr": "peu s’en faut",
+    "pt": [
+      "quase"
+    ]
+  },
+  {
+    "fr": "peu à peu",
+    "pt": [
+      "aos poucos",
+      "pouco a pouco"
+    ]
+  },
+  {
+    "fr": "peut-être",
+    "pt": [
+      "pode ser",
+      "talvez"
+    ]
+  },
+  {
+    "fr": "philosophiquement",
+    "pt": [
+      "filosoficamente"
+    ]
+  },
+  {
+    "fr": "photographiquement",
+    "pt": [
+      "fotograficamente"
+    ]
+  },
+  {
+    "fr": "physiquement",
+    "pt": [
+      "fisicamente"
+    ]
+  },
+  {
+    "fr": "pire",
+    "pt": [
+      "pior"
+    ]
+  },
+  {
+    "fr": "pleinement",
+    "pt": [
+      "plenamente"
+    ]
+  },
+  {
+    "fr": "plus",
+    "pt": [
+      "mais",
+      "o mais"
+    ]
+  },
+  {
+    "fr": "plus avant",
+    "pt": [
+      "mais a fundo"
+    ]
+  },
+  {
+    "fr": "plus ou moins",
+    "pt": [
+      "mais ou menos"
+    ]
+  },
+  {
+    "fr": "plutôt",
+    "pt": [
+      "em vez de",
+      "preferivelmente a",
+      "um tanto"
+    ]
+  },
+  {
+    "fr": "pompeusement",
+    "pt": [
+      "pomposamente"
+    ]
+  },
+  {
+    "fr": "positivement",
+    "pt": [
+      "positivamente"
+    ]
+  },
+  {
+    "fr": "posément",
+    "pt": [
+      "pausadamente"
+    ]
+  },
+  {
+    "fr": "pour ainsi dire",
+    "pt": [
+      "por assim dizer"
+    ]
+  },
+  {
+    "fr": "pour commencer",
+    "pt": [
+      "para começo de conversa"
+    ]
+  },
+  {
+    "fr": "pour de bon",
+    "pt": [
+      "para sempre"
+    ]
+  },
+  {
+    "fr": "pour la plupart",
+    "pt": [
+      "na maioria"
+    ]
+  },
+  {
+    "fr": "pour la première fois",
+    "pt": [
+      "pela primeira vez"
+    ]
+  },
+  {
+    "fr": "pour l’amour de Dieu",
+    "pt": [
+      "pelo amor de Deus"
+    ]
+  },
+  {
+    "fr": "pour l’instant",
+    "pt": [
+      "por agora",
+      "por enquanto",
+      "por ora"
+    ]
+  },
+  {
+    "fr": "pour rien au monde",
+    "pt": [
+      "por nada no mundo",
+      "por neste mundo"
+    ]
+  },
+  {
+    "fr": "pour toujours",
+    "pt": [
+      "para sempre"
+    ]
+  },
+  {
+    "fr": "pourquoi",
+    "pt": [
+      "por que",
+      "por que causa"
+    ]
+  },
+  {
+    "fr": "pourtant",
+    "pt": [
+      "apesar disso",
+      "entretanto",
+      "porém",
+      "todavia"
+    ]
+  },
+  {
+    "fr": "pratiquement",
+    "pt": [
+      "pràticamente"
+    ]
+  },
+  {
+    "fr": "premièrement",
+    "pt": [
+      "em primeiro lugar",
+      "primeiramente"
+    ]
+  },
+  {
+    "fr": "presque",
+    "pt": [
+      "perto de",
+      "por pouco",
+      "quase"
+    ]
+  },
+  {
+    "fr": "presque partout",
+    "pt": [
+      "quase em todo o lado"
+    ]
+  },
+  {
+    "fr": "presque sûrement",
+    "pt": [
+      "quase certamente"
+    ]
+  },
+  {
+    "fr": "principalement",
+    "pt": [
+      "em especial",
+      "principalmente",
+      "sobretudo"
+    ]
+  },
+  {
+    "fr": "prioritairement",
+    "pt": [
+      "prioritariamente"
+    ]
+  },
+  {
+    "fr": "pro tempore",
+    "pt": [
+      "por enquanto",
+      "temporariamente"
+    ]
+  },
+  {
+    "fr": "probablement",
+    "pt": [
+      "provavelmente"
+    ]
+  },
+  {
+    "fr": "prochainement",
+    "pt": [
+      "em breve"
+    ]
+  },
+  {
+    "fr": "professionnellement",
+    "pt": [
+      "profissionalmente"
+    ]
+  },
+  {
+    "fr": "programmatiquement",
+    "pt": [
+      "programaticamente"
+    ]
+  },
+  {
+    "fr": "promiscuement",
+    "pt": [
+      "promiscuamente"
+    ]
+  },
+  {
+    "fr": "promiscûment",
+    "pt": [
+      "promiscuamente"
+    ]
+  },
+  {
+    "fr": "promptement",
+    "pt": [
+      "prontamente"
+    ]
+  },
+  {
+    "fr": "prophétiquement",
+    "pt": [
+      "profeticamente"
+    ]
+  },
+  {
+    "fr": "proportion gardée",
+    "pt": [
+      "guardadas as devidas proporções"
+    ]
+  },
+  {
+    "fr": "proprement",
+    "pt": [
+      "com precisão",
+      "como se deve",
+      "como é justo",
+      "convenientemente",
+      "decentemente",
+      "exactamente",
+      "exatamente",
+      "justamente"
+    ]
+  },
+  {
+    "fr": "prorata temporis",
+    "pt": [
+      "proporcional ao tempo"
+    ]
+  },
+  {
+    "fr": "près",
+    "pt": [
+      "juntamente",
+      "junto",
+      "perto"
+    ]
+  },
+  {
+    "fr": "précisément",
+    "pt": [
+      "exactamente",
+      "justamente",
+      "pontualmente",
+      "precisamente"
+    ]
+  },
+  {
+    "fr": "prématurément",
+    "pt": [
+      "prematuramente"
+    ]
+  },
+  {
+    "fr": "pseudonymement",
+    "pt": [
+      "pseudonimamente"
+    ]
+  },
+  {
+    "fr": "psychiatriquement",
+    "pt": [
+      "psiquiatricamente"
+    ]
+  },
+  {
+    "fr": "puis",
+    "pt": [
+      "aí",
+      "depois",
+      "então"
+    ]
+  },
+  {
+    "fr": "purement et simplement",
+    "pt": [
+      "pura e simplesmente"
+    ]
+  },
+  {
+    "fr": "péniblement",
+    "pt": [
+      "dificilmente",
+      "penosamente"
+    ]
+  },
+  {
+    "fr": "quand",
+    "pt": [
+      "quando"
+    ]
+  },
+  {
+    "fr": "quand les poules auront des dents",
+    "pt": [
+      "quando os porcos voarem"
+    ]
+  },
+  {
+    "fr": "quand même",
+    "pt": [
+      "mesmo assim"
+    ]
+  },
+  {
+    "fr": "quasi",
+    "pt": [
+      "quase"
+    ]
+  },
+  {
+    "fr": "quasiment",
+    "pt": [
+      "praticamente",
+      "quase"
+    ]
+  },
+  {
+    "fr": "quatre sous",
+    "pt": [
+      "de pouco valor"
+    ]
+  },
+  {
+    "fr": "quatre trente sous pour une piastre",
+    "pt": [
+      "seis por meia dúzia"
+    ]
+  },
+  {
+    "fr": "quelque part",
+    "pt": [
+      "algures",
+      "alhures",
+      "por aí"
+    ]
+  },
+  {
+    "fr": "quelque peu",
+    "pt": [
+      "até certo ponto",
+      "um tanto"
+    ]
+  },
+  {
+    "fr": "quelquefois",
+    "pt": [
+      "por vezes",
+      "às vezes"
+    ]
+  },
+  {
+    "fr": "qui sait",
+    "pt": [
+      "quem sabe"
+    ]
+  },
+  {
+    "fr": "quoi qu’il en coûte",
+    "pt": [
+      "custe o que custar"
+    ]
+  },
+  {
+    "fr": "quotidiennement",
+    "pt": [
+      "dia a dia",
+      "diáriamente"
+    ]
+  },
+  {
+    "fr": "qu’on dit",
+    "pt": [
+      "pelo que dizem"
+    ]
+  },
+  {
+    "fr": "radioactivement",
+    "pt": [
+      "radioactivamente"
+    ]
+  },
+  {
+    "fr": "rapidement",
+    "pt": [
+      "depressa",
+      "rapidamente",
+      "superficialmente"
+    ]
+  },
+  {
+    "fr": "rarement",
+    "pt": [
+      "raramente"
+    ]
+  },
+  {
+    "fr": "rasibus",
+    "pt": [
+      "agora",
+      "imediatamente",
+      "ora"
+    ]
+  },
+  {
+    "fr": "rationnellement",
+    "pt": [
+      "racionalmente"
+    ]
+  },
+  {
+    "fr": "recta",
+    "pt": [
+      "pontualmente"
+    ]
+  },
+  {
+    "fr": "respectivement",
+    "pt": [
+      "respectivamente"
+    ]
+  },
+  {
+    "fr": "rien que sur un temps",
+    "pt": [
+      "enquanto a galinha lambe a orelha",
+      "enquanto o diabo esfrega um olho"
+    ]
+  },
+  {
+    "fr": "rien à voir",
+    "pt": [
+      "nada a ver"
+    ]
+  },
+  {
+    "fr": "rigoureusement",
+    "pt": [
+      "rigorosamente"
+    ]
+  },
+  {
+    "fr": "récemment",
+    "pt": [
+      "recentemente",
+      "recém"
+    ]
+  },
+  {
+    "fr": "récurremment",
+    "pt": [
+      "recorrentemente"
+    ]
+  },
+  {
+    "fr": "réellement",
+    "pt": [
+      "realmente"
+    ]
+  },
+  {
+    "fr": "régulièrement",
+    "pt": [
+      "regularmente"
+    ]
+  },
+  {
+    "fr": "réitérément",
+    "pt": [
+      "reiteradamente"
+    ]
+  },
+  {
+    "fr": "sagement",
+    "pt": [
+      "prudentemente",
+      "sabiamente"
+    ]
+  },
+  {
+    "fr": "sans autre forme de procès",
+    "pt": [
+      "sem mais delongas"
+    ]
+  },
+  {
+    "fr": "sans charre",
+    "pt": [
+      "sério"
+    ]
+  },
+  {
+    "fr": "sans exception",
+    "pt": [
+      "sem exceção"
+    ]
+  },
+  {
+    "fr": "sans faille",
+    "pt": [
+      "sem falta"
+    ]
+  },
+  {
+    "fr": "sans faute",
+    "pt": [
+      "sem falta"
+    ]
+  },
+  {
+    "fr": "sans l’ombre d’un doute",
+    "pt": [
+      "sem sombra de dúvida"
+    ]
+  },
+  {
+    "fr": "sans retour",
+    "pt": [
+      "para sempre",
+      "sem voltar atrás"
+    ]
+  },
+  {
+    "fr": "schématiquement",
+    "pt": [
+      "esquematicamente"
+    ]
+  },
+  {
+    "fr": "sciemment",
+    "pt": [
+      "conscientemente",
+      "em sã consciência"
+    ]
+  },
+  {
+    "fr": "scolairement",
+    "pt": [
+      "escolarmente"
+    ]
+  },
+  {
+    "fr": "scrupuleusement",
+    "pt": [
+      "escrupulosamente"
+    ]
+  },
+  {
+    "fr": "sens dessus dessous",
+    "pt": [
+      "de cabeça para baixo"
+    ]
+  },
+  {
+    "fr": "sens devant derrière",
+    "pt": [
+      "de trás para frente"
+    ]
+  },
+  {
+    "fr": "serrément",
+    "pt": [
+      "apertadamente",
+      "mesquinhamente"
+    ]
+  },
+  {
+    "fr": "seulement",
+    "pt": [
+      "apenas",
+      "não … mais que",
+      "somente",
+      "só"
+    ]
+  },
+  {
+    "fr": "si",
+    "pt": [
+      "bem",
+      "com efeito",
+      "de facto",
+      "de fato",
+      "na verdade",
+      "sem dúvida",
+      "sim",
+      "tão"
+    ]
+  },
+  {
+    "fr": "si besoin est",
+    "pt": [
+      "se necessário",
+      "se preciso"
+    ]
+  },
+  {
+    "fr": "sic",
+    "pt": [
+      "sic"
+    ]
+  },
+  {
+    "fr": "simplement",
+    "pt": [
+      "simplesmente"
+    ]
+  },
+  {
+    "fr": "simultanément",
+    "pt": [
+      "simultaneamente"
+    ]
+  },
+  {
+    "fr": "sincèrement",
+    "pt": [
+      "sinceramente"
+    ]
+  },
+  {
+    "fr": "socialement",
+    "pt": [
+      "socialmente"
+    ]
+  },
+  {
+    "fr": "socio-économiquement",
+    "pt": [
+      "socioeconomicamente"
+    ]
+  },
+  {
+    "fr": "socioéconomiquement",
+    "pt": [
+      "socioeconomicamente"
+    ]
+  },
+  {
+    "fr": "soigneusement",
+    "pt": [
+      "com zelo"
+    ]
+  },
+  {
+    "fr": "soit dit en passant",
+    "pt": [
+      "diga-se de passagem",
+      "dito seja de passagem",
+      "seja dito de passagem"
+    ]
+  },
+  {
+    "fr": "sottement",
+    "pt": [
+      "estultamente"
+    ]
+  },
+  {
+    "fr": "soudain",
+    "pt": [
+      "de súbito",
+      "subitamente"
+    ]
+  },
+  {
+    "fr": "soudainement",
+    "pt": [
+      "de repente",
+      "de súbito",
+      "repentinamente",
+      "subitamente"
+    ]
+  },
+  {
+    "fr": "sous d’heureux auspices",
+    "pt": [
+      "sob bons auspícios"
+    ]
+  },
+  {
+    "fr": "sous la couette",
+    "pt": [
+      "na cama",
+      "sem sair da cama"
+    ]
+  },
+  {
+    "fr": "sous le feu",
+    "pt": [
+      "sob ataque",
+      "sob fogo"
+    ]
+  },
+  {
+    "fr": "sous le manteau",
+    "pt": [
+      "por debaixo dos panos"
+    ]
+  },
+  {
+    "fr": "sous le radar",
+    "pt": [
+      "despercebido",
+      "fora do radar"
+    ]
+  },
+  {
+    "fr": "sous le soleil",
+    "pt": [
+      "sob o sol"
+    ]
+  },
+  {
+    "fr": "sous triples clés",
+    "pt": [
+      "a quatro chaves"
+    ]
+  },
+  {
+    "fr": "sous un nouveau jour",
+    "pt": [
+      "sob uma nova luz"
+    ]
+  },
+  {
+    "fr": "souvent",
+    "pt": [
+      "frequentemente"
+    ]
+  },
+  {
+    "fr": "spirituellement",
+    "pt": [
+      "espiritualmente"
+    ]
+  },
+  {
+    "fr": "splendidement",
+    "pt": [
+      "esplendidamente"
+    ]
+  },
+  {
+    "fr": "spécialement",
+    "pt": [
+      "especialmente"
+    ]
+  },
+  {
+    "fr": "stablement",
+    "pt": [
+      "estavelmente"
+    ]
+  },
+  {
+    "fr": "statistiquement",
+    "pt": [
+      "estatisticamente"
+    ]
+  },
+  {
+    "fr": "stoïquement",
+    "pt": [
+      "estoicamente"
+    ]
+  },
+  {
+    "fr": "stratégiquement",
+    "pt": [
+      "estrategicamente"
+    ]
+  },
+  {
+    "fr": "strictement",
+    "pt": [
+      "estritamente"
+    ]
+  },
+  {
+    "fr": "stricto sensu",
+    "pt": [
+      "em sentido restrito"
+    ]
+  },
+  {
+    "fr": "structurellement",
+    "pt": [
+      "estruturalmente"
+    ]
+  },
+  {
+    "fr": "stupidement",
+    "pt": [
+      "estupidamente"
+    ]
+  },
+  {
+    "fr": "suavement",
+    "pt": [
+      "suavemente"
+    ]
+  },
+  {
+    "fr": "subitement",
+    "pt": [
+      "de repente",
+      "de súbito",
+      "repentinamente",
+      "subitamente"
+    ]
+  },
+  {
+    "fr": "substantiellement",
+    "pt": [
+      "substancialmente"
+    ]
+  },
+  {
+    "fr": "successivement",
+    "pt": [
+      "sucessivamente"
+    ]
+  },
+  {
+    "fr": "suffisament",
+    "pt": [
+      "assaz",
+      "basta",
+      "bastante",
+      "chega",
+      "suficientemente"
+    ]
+  },
+  {
+    "fr": "suffisamment",
+    "pt": [
+      "assaz",
+      "basta",
+      "bastante",
+      "chega",
+      "suficientemente"
+    ]
+  },
+  {
+    "fr": "superlativement",
+    "pt": [
+      "superlativamente"
+    ]
+  },
+  {
+    "fr": "sur ce terrain",
+    "pt": [
+      "neste campo"
+    ]
+  },
+  {
+    "fr": "sur la pointe des pieds",
+    "pt": [
+      "na ponta dos pés"
+    ]
+  },
+  {
+    "fr": "sur le champ",
+    "pt": [
+      "imediatamente",
+      "na mesma hora",
+      "no ato"
+    ]
+  },
+  {
+    "fr": "sur le même pied",
+    "pt": [
+      "no mesmo plano"
+    ]
+  },
+  {
+    "fr": "sur le qui-vive",
+    "pt": [
+      "de sobreaviso",
+      "em estado de alerta"
+    ]
+  },
+  {
+    "fr": "sur les talons",
+    "pt": [
+      "no encalço"
+    ]
+  },
+  {
+    "fr": "sur l’heure",
+    "pt": [
+      "imediatamente",
+      "na mesma hora"
+    ]
+  },
+  {
+    "fr": "sur son trente et un",
+    "pt": [
+      "nos trinques"
+    ]
+  },
+  {
+    "fr": "sur tapis vert",
+    "pt": [
+      "no tapetão",
+      "tapetão"
+    ]
+  },
+  {
+    "fr": "sur toute la ligne",
+    "pt": [
+      "em toda a linha"
+    ]
+  },
+  {
+    "fr": "sur un coup de tête",
+    "pt": [
+      "por capricho"
+    ]
+  },
+  {
+    "fr": "sur un plateau d’argent",
+    "pt": [
+      "de mão beijada"
+    ]
+  },
+  {
+    "fr": "sur-le-champ",
+    "pt": [
+      "imediatamente",
+      "na mesma hora",
+      "no ato"
+    ]
+  },
+  {
+    "fr": "surtout",
+    "pt": [
+      "em especial",
+      "principalmente",
+      "sobretudo"
+    ]
+  },
+  {
+    "fr": "syntactiquement",
+    "pt": [
+      "sintaticamente"
+    ]
+  },
+  {
+    "fr": "syntaxiquement",
+    "pt": [
+      "sintaticamente"
+    ]
+  },
+  {
+    "fr": "synthétiquement",
+    "pt": [
+      "sinteticamente"
+    ]
+  },
+  {
+    "fr": "systématiquement",
+    "pt": [
+      "sistematicamente"
+    ]
+  },
+  {
+    "fr": "séance tenante",
+    "pt": [
+      "imediatamente",
+      "incontinenti",
+      "no ato"
+    ]
+  },
+  {
+    "fr": "sûrement",
+    "pt": [
+      "absolutamente",
+      "certamente",
+      "com certeza",
+      "definitivamente",
+      "sem dúvida"
+    ]
+  },
+  {
+    "fr": "tant pis",
+    "pt": [
+      "azar (o seu, o dele...)",
+      "bem feito",
+      "fazer o quê",
+      "paciência"
+    ]
+  },
+  {
+    "fr": "tant que le cœur me battra",
+    "pt": [
+      "enquanto meu coração bater"
+    ]
+  },
+  {
+    "fr": "tchic et tchac",
+    "pt": [
+      "e blá blá blá"
+    ]
+  },
+  {
+    "fr": "technologiquement",
+    "pt": [
+      "tecnologicamente"
+    ]
+  },
+  {
+    "fr": "tellement",
+    "pt": [
+      "assim",
+      "daquela maneira",
+      "de tanto que",
+      "desta maneira",
+      "deste modo",
+      "muito",
+      "tão"
+    ]
+  },
+  {
+    "fr": "temporellement",
+    "pt": [
+      "temporalmente"
+    ]
+  },
+  {
+    "fr": "tendanciellement",
+    "pt": [
+      "tendencialmente"
+    ]
+  },
+  {
+    "fr": "totalement",
+    "pt": [
+      "absolutamente",
+      "totalmente"
+    ]
+  },
+  {
+    "fr": "toujours",
+    "pt": [
+      "ainda",
+      "amiúde",
+      "de qualquer modo",
+      "de todo modo",
+      "em todo o tempo",
+      "eternamente",
+      "frequentemente",
+      "habitualmente",
+      "sempre"
+    ]
+  },
+  {
+    "fr": "toujours est-il que",
+    "pt": [
+      "de toda forma"
+    ]
+  },
+  {
+    "fr": "tour à tour",
+    "pt": [
+      "alternadamente",
+      "um depois do outro"
+    ]
+  },
+  {
+    "fr": "touristiquement",
+    "pt": [
+      "turisticamente"
+    ]
+  },
+  {
+    "fr": "tous les trente-six du mois",
+    "pt": [
+      "dia 30 de fevereiro"
+    ]
+  },
+  {
+    "fr": "tout compte fait",
+    "pt": [
+      "no fim das contas",
+      "no frigir dos ovos"
+    ]
+  },
+  {
+    "fr": "tout cuit dans le bec",
+    "pt": [
+      "de mão beijada"
+    ]
+  },
+  {
+    "fr": "tout de même",
+    "pt": [
+      "todavia"
+    ]
+  },
+  {
+    "fr": "tout de suite",
+    "pt": [
+      "imediatamente",
+      "logo em seguida",
+      "na hora"
+    ]
+  },
+  {
+    "fr": "tout droit",
+    "pt": [
+      "direto"
+    ]
+  },
+  {
+    "fr": "tout d’abord",
+    "pt": [
+      "para começar"
+    ]
+  },
+  {
+    "fr": "tout d’un coup",
+    "pt": [
+      "de repente (2)"
+    ]
+  },
+  {
+    "fr": "tout le temps",
+    "pt": [
+      "o tempo todo"
+    ]
+  },
+  {
+    "fr": "tout net",
+    "pt": [
+      "sem rodeios"
+    ]
+  },
+  {
+    "fr": "tout nu",
+    "pt": [
+      "a pêlo"
+    ]
+  },
+  {
+    "fr": "tout platement",
+    "pt": [
+      "sem rodeios"
+    ]
+  },
+  {
+    "fr": "tout seul",
+    "pt": [
+      "sozinho"
+    ]
+  },
+  {
+    "fr": "tout son soûl",
+    "pt": [
+      "até não poder mais"
+    ]
+  },
+  {
+    "fr": "tout à coup",
+    "pt": [
+      "de repente"
+    ]
+  },
+  {
+    "fr": "tout à fait",
+    "pt": [
+      "absolutamente",
+      "bastante",
+      "completamente",
+      "inteiramente",
+      "plenamente",
+      "sem dúvida",
+      "totalmente"
+    ]
+  },
+  {
+    "fr": "tout à la fois",
+    "pt": [
+      "a um só tempo"
+    ]
+  },
+  {
+    "fr": "tout à l’heure",
+    "pt": [
+      "agora há pouco",
+      "ainda agora",
+      "daqui a pouco",
+      "há pouco tempo",
+      "logo",
+      "logo mais"
+    ]
+  },
+  {
+    "fr": "tout ça",
+    "pt": [
+      "tudo isto"
+    ]
+  },
+  {
+    "fr": "tout-à-fait",
+    "pt": [
+      "absolutamente",
+      "bastante",
+      "completamente",
+      "inteiramente",
+      "plenamente",
+      "sem dúvida",
+      "totalmente"
+    ]
+  },
+  {
+    "fr": "toute affaire cessante",
+    "pt": [
+      "imediatamente",
+      "na mesma hora"
+    ]
+  },
+  {
+    "fr": "toutefois",
+    "pt": [
+      "todavia"
+    ]
+  },
+  {
+    "fr": "toutes voiles dehors",
+    "pt": [
+      "a todo pano"
+    ]
+  },
+  {
+    "fr": "traditionnellement",
+    "pt": [
+      "tradicionalmente"
+    ]
+  },
+  {
+    "fr": "tribalement",
+    "pt": [
+      "tribalmente"
+    ]
+  },
+  {
+    "fr": "trigonométriquement",
+    "pt": [
+      "trigonometricamente"
+    ]
+  },
+  {
+    "fr": "trimestriellement",
+    "pt": [
+      "trimestralmente"
+    ]
+  },
+  {
+    "fr": "triomphalement",
+    "pt": [
+      "triunfalmente"
+    ]
+  },
+  {
+    "fr": "triplement",
+    "pt": [
+      "triplamente",
+      "triplicadamente"
+    ]
+  },
+  {
+    "fr": "trop",
+    "pt": [
+      "demais",
+      "muito"
+    ]
+  },
+  {
+    "fr": "trop bien",
+    "pt": [
+      "bem demais",
+      "muitíssimo bem"
+    ]
+  },
+  {
+    "fr": "trop tard",
+    "pt": [
+      "tarde demais"
+    ]
+  },
+  {
+    "fr": "très",
+    "pt": [
+      "muito"
+    ]
+  },
+  {
+    "fr": "tôt",
+    "pt": [
+      "cedo",
+      "em boa hora",
+      "em tempo"
+    ]
+  },
+  {
+    "fr": "tôt ou tard",
+    "pt": [
+      "mais cedo ou mais tarde"
+    ]
+  },
+  {
+    "fr": "un brin",
+    "pt": [
+      "um tanto"
+    ]
+  },
+  {
+    "fr": "un jour",
+    "pt": [
+      "um dia"
+    ]
+  },
+  {
+    "fr": "un peu",
+    "pt": [
+      "um pouco"
+    ]
+  },
+  {
+    "fr": "un temps",
+    "pt": [
+      "durante um tempo",
+      "por algum tempo"
+    ]
+  },
+  {
+    "fr": "unanimement",
+    "pt": [
+      "unanimemente"
+    ]
+  },
+  {
+    "fr": "une fois pour toutes",
+    "pt": [
+      "de uma vez por todas"
+    ]
+  },
+  {
+    "fr": "vaille que vaille",
+    "pt": [
+      "do jeito que der",
+      "seja como for"
+    ]
+  },
+  {
+    "fr": "valeureusement",
+    "pt": [
+      "valentemente"
+    ]
+  },
+  {
+    "fr": "vice versa",
+    "pt": [
+      "reciprocamente",
+      "vice versa"
+    ]
+  },
+  {
+    "fr": "victorieusement",
+    "pt": [
+      "vitoriosamente"
+    ]
+  },
+  {
+    "fr": "vigilamment",
+    "pt": [
+      "vigilantemente"
+    ]
+  },
+  {
+    "fr": "vingt-quatre heures sur vingt-quatre",
+    "pt": [
+      "24 horas por dia"
+    ]
+  },
+  {
+    "fr": "vis-à-vis",
+    "pt": [
+      "cara à cara",
+      "perante"
+    ]
+  },
+  {
+    "fr": "vite fait",
+    "pt": [
+      "rapidamente"
+    ]
+  },
+  {
+    "fr": "volontiers",
+    "pt": [
+      "de boa vontade",
+      "de bom grado",
+      "mais",
+      "voluntariamente"
+    ]
+  },
+  {
+    "fr": "véhémentement",
+    "pt": [
+      "veementemente"
+    ]
+  },
+  {
+    "fr": "vénalement",
+    "pt": [
+      "venalmente"
+    ]
+  },
+  {
+    "fr": "véritablement",
+    "pt": [
+      "verdadeiramente"
+    ]
+  },
+  {
+    "fr": "y",
+    "pt": [
+      "acolá",
+      "ali",
+      "além",
+      "aí",
+      "lugar",
+      "lugares",
+      "naquele",
+      "nesse",
+      "nesses"
+    ]
+  },
+  {
+    "fr": "yinqu’s’une gosse",
+    "pt": [
+      "enquanto a galinha lambe a orelha",
+      "enquanto o diabo esfrega um olho"
+    ]
+  },
+  {
+    "fr": "à bas",
+    "pt": [
+      "abaixo"
+    ]
+  },
+  {
+    "fr": "à bien des égards",
+    "pt": [
+      "em vários aspectos"
+    ]
+  },
+  {
+    "fr": "à bon droit",
+    "pt": [
+      "com razão",
+      "justificadamente"
+    ]
+  },
+  {
+    "fr": "à bout de bras",
+    "pt": [
+      "a muque",
+      "com toda a força"
+    ]
+  },
+  {
+    "fr": "à bout portant",
+    "pt": [
+      "à queima-roupa"
+    ]
+  },
+  {
+    "fr": "à bras ouverts",
+    "pt": [
+      "de braços abertos"
+    ]
+  },
+  {
+    "fr": "à califourchon",
+    "pt": [
+      "escarranchado"
+    ]
+  },
+  {
+    "fr": "à ce moment",
+    "pt": [
+      "neste momento"
+    ]
+  },
+  {
+    "fr": "à cela près",
+    "pt": [
+      "com a ressalva",
+      "exceto por isso"
+    ]
+  },
+  {
+    "fr": "à cet égard",
+    "pt": [
+      "nesse sentido"
+    ]
+  },
+  {
+    "fr": "à cloche-pied",
+    "pt": [
+      "a pé-coxinho"
+    ]
+  },
+  {
+    "fr": "à contre-saison",
+    "pt": [
+      "fora da estação"
+    ]
+  },
+  {
+    "fr": "à contre-voie",
+    "pt": [
+      "em contravia"
+    ]
+  },
+  {
+    "fr": "à contrecœur",
+    "pt": [
+      "a contragosto",
+      "de má vontade"
+    ]
+  },
+  {
+    "fr": "à contresens",
+    "pt": [
+      "na contramão"
+    ]
+  },
+  {
+    "fr": "à contretemps",
+    "pt": [
+      "fora de propósito"
+    ]
+  },
+  {
+    "fr": "à corps perdu",
+    "pt": [
+      "de cabeça",
+      "impetuosamente"
+    ]
+  },
+  {
+    "fr": "à cru",
+    "pt": [
+      "em pelo"
+    ]
+  },
+  {
+    "fr": "à côté",
+    "pt": [
+      "ao lado"
+    ]
+  },
+  {
+    "fr": "à dache",
+    "pt": [
+      "onde o diabo perdeu as botas"
+    ]
+  },
+  {
+    "fr": "à demi",
+    "pt": [
+      "pela metade"
+    ]
+  },
+  {
+    "fr": "à des années-lumière",
+    "pt": [
+      "a anos-luz de distância"
+    ]
+  },
+  {
+    "fr": "à dessein",
+    "pt": [
+      "de propósito",
+      "propositadamente"
+    ]
+  },
+  {
+    "fr": "à deux",
+    "pt": [
+      "a dois"
+    ]
+  },
+  {
+    "fr": "à deux pas",
+    "pt": [
+      "a dois passos"
+    ]
+  },
+  {
+    "fr": "à discrétion",
+    "pt": [
+      "à vontade"
+    ]
+  },
+  {
+    "fr": "à droite et à gauche",
+    "pt": [
+      "para lá e para cá"
+    ]
+  },
+  {
+    "fr": "à feu doux",
+    "pt": [
+      "em fogo baixo",
+      "em fogo brando",
+      "em lume brando"
+    ]
+  },
+  {
+    "fr": "à feu et à sang",
+    "pt": [
+      "a ferro e fogo"
+    ]
+  },
+  {
+    "fr": "à fonds perdu",
+    "pt": [
+      "a fundo perdido"
+    ]
+  },
+  {
+    "fr": "à gauche",
+    "pt": [
+      "à esquerda"
+    ]
+  },
+  {
+    "fr": "à grande échelle",
+    "pt": [
+      "em larga escala"
+    ]
+  },
+  {
+    "fr": "à grand’peine",
+    "pt": [
+      "a duras penas",
+      "a muito custo"
+    ]
+  },
+  {
+    "fr": "à jeun",
+    "pt": [
+      "em jejum"
+    ]
+  },
+  {
+    "fr": "à la Saint-Glinglin",
+    "pt": [
+      "no Dia de São Nunca"
+    ]
+  },
+  {
+    "fr": "à la billebaude",
+    "pt": [
+      "ao acaso",
+      "em desordem"
+    ]
+  },
+  {
+    "fr": "à la cantonade",
+    "pt": [
+      "ao léu",
+      "ao vento"
+    ]
+  },
+  {
+    "fr": "à la croque au sel",
+    "pt": [
+      "cru e temperado só com sal"
+    ]
+  },
+  {
+    "fr": "à la dernière minute",
+    "pt": [
+      "na hora derradeira",
+      "no último momento"
+    ]
+  },
+  {
+    "fr": "à la dérobée",
+    "pt": [
+      "à socapa"
+    ]
+  },
+  {
+    "fr": "à la file indienne",
+    "pt": [
+      "em fila indiana"
+    ]
+  },
+  {
+    "fr": "à la fin du jour",
+    "pt": [
+      "no fim das contas"
+    ]
+  },
+  {
+    "fr": "à la fois",
+    "pt": [
+      "a um só tempo",
+      "ao mesmo tempo"
+    ]
+  },
+  {
+    "fr": "à la force du poignet",
+    "pt": [
+      "com grande sacrifício",
+      "com muito esforço"
+    ]
+  },
+  {
+    "fr": "à la française",
+    "pt": [
+      "à francesa"
+    ]
+  },
+  {
+    "fr": "à la hache",
+    "pt": [
+      "a facão",
+      "à machadada"
+    ]
+  },
+  {
+    "fr": "à la hâte",
+    "pt": [
+      "às pressas"
+    ]
+  },
+  {
+    "fr": "à la journée longue",
+    "pt": [
+      "o dia todo"
+    ]
+  },
+  {
+    "fr": "à la ligne",
+    "pt": [
+      "nova linha"
+    ]
+  },
+  {
+    "fr": "à la louche",
+    "pt": [
+      "por alto"
+    ]
+  },
+  {
+    "fr": "à la main",
+    "pt": [
+      "à mão"
+    ]
+  },
+  {
+    "fr": "à la maison",
+    "pt": [
+      "em casa",
+      "para casa"
+    ]
+  },
+  {
+    "fr": "à la queue leu-leu",
+    "pt": [
+      "em fila indiana"
+    ]
+  },
+  {
+    "fr": "à la sourdine",
+    "pt": [
+      "na surdina"
+    ]
+  },
+  {
+    "fr": "à la tête du client",
+    "pt": [
+      "ao gosto do freguês",
+      "na cabeça do cliente"
+    ]
+  },
+  {
+    "fr": "à la veille de",
+    "pt": [
+      "a ponto de"
+    ]
+  },
+  {
+    "fr": "à la vie à la mort",
+    "pt": [
+      "para sempre"
+    ]
+  },
+  {
+    "fr": "à la vitesse de l’éclair",
+    "pt": [
+      "rápido como um raio"
+    ]
+  },
+  {
+    "fr": "à la volette",
+    "pt": [
+      "avoadamente"
+    ]
+  },
+  {
+    "fr": "à la vérité",
+    "pt": [
+      "na verdade"
+    ]
+  },
+  {
+    "fr": "à loisir",
+    "pt": [
+      "à vontade"
+    ]
+  },
+  {
+    "fr": "à l’air libre",
+    "pt": [
+      "ao ar livre"
+    ]
+  },
+  {
+    "fr": "à l’arrache",
+    "pt": [
+      "nas coxas"
+    ]
+  },
+  {
+    "fr": "à l’article de la mort",
+    "pt": [
+      "em artigo de morte",
+      "às portas da morte"
+    ]
+  },
+  {
+    "fr": "à l’avance",
+    "pt": [
+      "antecipadamente"
+    ]
+  },
+  {
+    "fr": "à l’envi",
+    "pt": [
+      "à porfia"
+    ]
+  },
+  {
+    "fr": "à l’heure actuelle",
+    "pt": [
+      "na atualidade",
+      "na época atual",
+      "no momento atual",
+      "no tempo atual",
+      "por agora",
+      "por enquanto",
+      "por ora"
+    ]
+  },
+  {
+    "fr": "à l’instant",
+    "pt": [
+      "imediatamente"
+    ]
+  },
+  {
+    "fr": "à l’époque",
+    "pt": [
+      "antigamente",
+      "na época",
+      "naquela época"
+    ]
+  },
+  {
+    "fr": "à l’œil",
+    "pt": [
+      "de graça"
+    ]
+  },
+  {
+    "fr": "à l’œil nu",
+    "pt": [
+      "a olho nu"
+    ]
+  },
+  {
+    "fr": "à main armée",
+    "pt": [
+      "à mão armada"
+    ]
+  },
+  {
+    "fr": "à marche forcée",
+    "pt": [
+      "a marcha forçada"
+    ]
+  },
+  {
+    "fr": "à mauvais escient",
+    "pt": [
+      "inadequadamente"
+    ]
+  },
+  {
+    "fr": "à merveille",
+    "pt": [
+      "perfeitamente"
+    ]
+  },
+  {
+    "fr": "à mi-côte",
+    "pt": [
+      "a meia encosta"
+    ]
+  },
+  {
+    "fr": "à moitié",
+    "pt": [
+      "a metade"
+    ]
+  },
+  {
+    "fr": "à mouchoir que veux-tu",
+    "pt": [
+      "se debulhar em lágrimas"
+    ]
+  },
+  {
+    "fr": "à nouveau",
+    "pt": [
+      "de novo"
+    ]
+  },
+  {
+    "fr": "à peine",
+    "pt": [
+      "apenas",
+      "somente"
+    ]
+  },
+  {
+    "fr": "à petit feu",
+    "pt": [
+      "em fogo brando",
+      "em fogo lento",
+      "em lume brando"
+    ]
+  },
+  {
+    "fr": "à peu près",
+    "pt": [
+      "aproximadamente",
+      "cerca",
+      "quase"
+    ]
+  },
+  {
+    "fr": "à pied",
+    "pt": [
+      "a pé"
+    ]
+  },
+  {
+    "fr": "à pieds joints",
+    "pt": [
+      "de pés juntos"
+    ]
+  },
+  {
+    "fr": "à pile ou face",
+    "pt": [
+      "cara ou coroa"
+    ]
+  },
+  {
+    "fr": "à plat cul",
+    "pt": [
+      "de bunda no chão"
+    ]
+  },
+  {
+    "fr": "à plat dos",
+    "pt": [
+      "da barriga para cima",
+      "deitado de costas"
+    ]
+  },
+  {
+    "fr": "à plat ventre",
+    "pt": [
+      "de barriga para baixo",
+      "de borco",
+      "de bruços",
+      "em decúbito ventral",
+      "emborcado"
+    ]
+  },
+  {
+    "fr": "à pleins poumons",
+    "pt": [
+      "a plenos pulmões"
+    ]
+  },
+  {
+    "fr": "à plus d’un titre",
+    "pt": [
+      "de diversas maneiras",
+      "por diversas razões",
+      "por muitos motivos"
+    ]
+  },
+  {
+    "fr": "à point",
+    "pt": [
+      "al ponto"
+    ]
+  },
+  {
+    "fr": "à portée de la main",
+    "pt": [
+      "ao alcance da mão",
+      "à mão de semear"
+    ]
+  },
+  {
+    "fr": "à portée de main",
+    "pt": [
+      "ao alcance da mão",
+      "à mão de semear"
+    ]
+  },
+  {
+    "fr": "à prix d’or",
+    "pt": [
+      "a preço de ouro"
+    ]
+  },
+  {
+    "fr": "à racine nue",
+    "pt": [
+      "de raiz nua"
+    ]
+  },
+  {
+    "fr": "à rebours",
+    "pt": [
+      "ao contrário"
+    ]
+  },
+  {
+    "fr": "à sa connaissance",
+    "pt": [
+      "que eu saiba"
+    ]
+  },
+  {
+    "fr": "à ses frais",
+    "pt": [
+      "por conta própria"
+    ]
+  },
+  {
+    "fr": "à terme",
+    "pt": [
+      "futuramente"
+    ]
+  },
+  {
+    "fr": "à tire-larigot",
+    "pt": [
+      "à beça"
+    ]
+  },
+  {
+    "fr": "à tort et à travers",
+    "pt": [
+      "a torto e a direito",
+      "indiscriminadamente",
+      "sem discernimento"
+    ]
+  },
+  {
+    "fr": "à tour de rôle",
+    "pt": [
+      "um após o outro",
+      "um por vez"
+    ]
+  },
+  {
+    "fr": "à tout bientôt",
+    "pt": [
+      "até já"
+    ]
+  },
+  {
+    "fr": "à tout bout de champ",
+    "pt": [
+      "a todo instante"
+    ]
+  },
+  {
+    "fr": "à tout hasard",
+    "pt": [
+      "em todo caso"
+    ]
+  },
+  {
+    "fr": "à tout prendre",
+    "pt": [
+      "tudo considerado",
+      "tudo somado"
+    ]
+  },
+  {
+    "fr": "à toute bride",
+    "pt": [
+      "à rédea solta"
+    ]
+  },
+  {
+    "fr": "à toutes jambes",
+    "pt": [
+      "em disparada"
+    ]
+  },
+  {
+    "fr": "à toutes voiles",
+    "pt": [
+      "a todo o pano"
+    ]
+  },
+  {
+    "fr": "à tue-tête",
+    "pt": [
+      "a plenos pulmões"
+    ]
+  },
+  {
+    "fr": "à voix haute",
+    "pt": [
+      "em voz alta"
+    ]
+  },
+  {
+    "fr": "à volonté",
+    "pt": [
+      "à vontade"
+    ]
+  },
+  {
+    "fr": "à vrai dire",
+    "pt": [
+      "para falar a verdade"
+    ]
+  },
+  {
+    "fr": "à vue de nez",
+    "pt": [
+      "aproximadamente"
+    ]
+  },
+  {
+    "fr": "à vue de pays",
+    "pt": [
+      "a olho",
+      "pouco mais ou menos",
+      "sem todo o conhecimento de causa"
+    ]
+  },
+  {
+    "fr": "çà",
+    "pt": [
+      "ici"
+    ]
+  },
+  {
+    "fr": "écologiquement",
+    "pt": [
+      "ecologicamente"
+    ]
+  },
+  {
+    "fr": "économiquement",
+    "pt": [
+      "economicamente"
+    ]
+  },
+  {
+    "fr": "également",
+    "pt": [
+      "igualmente",
+      "também"
+    ]
+  },
+  {
+    "fr": "élastiquement",
+    "pt": [
+      "elasticamente"
+    ]
+  },
+  {
+    "fr": "électriquement",
+    "pt": [
+      "electricamente"
+    ]
+  },
+  {
+    "fr": "électromagnétiquement",
+    "pt": [
+      "electromagneticamente"
+    ]
+  },
+  {
+    "fr": "éloquemment",
+    "pt": [
+      "eloquentemente"
+    ]
+  },
+  {
+    "fr": "élémentairement",
+    "pt": [
+      "elementarmente"
+    ]
+  },
+  {
+    "fr": "éminemment",
+    "pt": [
+      "eminentemente"
+    ]
+  },
+  {
+    "fr": "énergiquement",
+    "pt": [
+      "energicamente"
+    ]
+  },
+  {
+    "fr": "érotiquement",
+    "pt": [
+      "eroticamente"
+    ]
+  },
+  {
+    "fr": "éternellement",
+    "pt": [
+      "eternamente"
+    ]
+  },
+  {
+    "fr": "éthiquement",
+    "pt": [
+      "eticamente"
+    ]
+  },
+  {
+    "fr": "étroitement",
+    "pt": [
+      "proximamente"
+    ]
+  },
+  {
+    "fr": "étymologiquement",
+    "pt": [
+      "etimologicamente"
+    ]
+  },
+  {
+    "fr": "éventuellement",
+    "pt": [
+      "eventualmente"
+    ]
+  },
+  {
+    "fr": "évidemment",
+    "pt": [
+      "evidentemente"
+    ]
+  }
+]

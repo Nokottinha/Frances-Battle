@@ -1,0 +1,410 @@
+[
+  {
+    "fr": "Leurs Majestés",
+    "pt": [
+      "Suas Majestades"
+    ]
+  },
+  {
+    "fr": "Madame",
+    "pt": [
+      "Senhora"
+    ]
+  },
+  {
+    "fr": "Mademoiselle",
+    "pt": [
+      "senhorita"
+    ]
+  },
+  {
+    "fr": "Monsieur",
+    "pt": [
+      "senhor"
+    ]
+  },
+  {
+    "fr": "Sa Majesté",
+    "pt": [
+      "Sua Majestade"
+    ]
+  },
+  {
+    "fr": "Votre Excellence",
+    "pt": [
+      "Vossa Excelência"
+    ]
+  },
+  {
+    "fr": "Votre Grâce",
+    "pt": [
+      "você",
+      "vossa mercê"
+    ]
+  },
+  {
+    "fr": "Votre Majesté",
+    "pt": [
+      "Sua Majestade"
+    ]
+  },
+  {
+    "fr": "aucun",
+    "pt": [
+      "nenhum"
+    ]
+  },
+  {
+    "fr": "ce",
+    "pt": [
+      "isto"
+    ]
+  },
+  {
+    "fr": "ceci",
+    "pt": [
+      "isto"
+    ]
+  },
+  {
+    "fr": "cela",
+    "pt": [
+      "isso"
+    ]
+  },
+  {
+    "fr": "celui",
+    "pt": [
+      "aquela",
+      "aquele"
+    ]
+  },
+  {
+    "fr": "celui-ci",
+    "pt": [
+      "esta",
+      "estas",
+      "este",
+      "estes"
+    ]
+  },
+  {
+    "fr": "celui-là",
+    "pt": [
+      "aquele"
+    ]
+  },
+  {
+    "fr": "certain",
+    "pt": [
+      "certo"
+    ]
+  },
+  {
+    "fr": "chacun",
+    "pt": [
+      "cada um",
+      "cada uma",
+      "todas",
+      "todos"
+    ]
+  },
+  {
+    "fr": "dont",
+    "pt": [
+      "cuja",
+      "cujo"
+    ]
+  },
+  {
+    "fr": "d’aucuns",
+    "pt": [
+      "alguns"
+    ]
+  },
+  {
+    "fr": "elle",
+    "pt": [
+      "ela"
+    ]
+  },
+  {
+    "fr": "elles",
+    "pt": [
+      "elas"
+    ]
+  },
+  {
+    "fr": "iel",
+    "pt": [
+      "ellu",
+      "elu",
+      "ile"
+    ]
+  },
+  {
+    "fr": "il",
+    "pt": [
+      "ele"
+    ]
+  },
+  {
+    "fr": "ils",
+    "pt": [
+      "eles"
+    ]
+  },
+  {
+    "fr": "je",
+    "pt": [
+      "eu"
+    ]
+  },
+  {
+    "fr": "la",
+    "pt": [
+      "a"
+    ]
+  },
+  {
+    "fr": "la mienne",
+    "pt": [
+      "a minha"
+    ]
+  },
+  {
+    "fr": "le nôtre",
+    "pt": [
+      "o nosso"
+    ]
+  },
+  {
+    "fr": "lequel",
+    "pt": [
+      "o qual",
+      "qual"
+    ]
+  },
+  {
+    "fr": "les",
+    "pt": [
+      "as",
+      "os"
+    ]
+  },
+  {
+    "fr": "les deux",
+    "pt": [
+      "ambos"
+    ]
+  },
+  {
+    "fr": "leur",
+    "pt": [
+      "lhes"
+    ]
+  },
+  {
+    "fr": "lui",
+    "pt": [
+      "lhe"
+    ]
+  },
+  {
+    "fr": "lui-même",
+    "pt": [
+      "ele mesmo"
+    ]
+  },
+  {
+    "fr": "me",
+    "pt": [
+      "me",
+      "mim"
+    ]
+  },
+  {
+    "fr": "moi",
+    "pt": [
+      "eu",
+      "me",
+      "mim"
+    ]
+  },
+  {
+    "fr": "moi-même",
+    "pt": [
+      "eu mesmo"
+    ]
+  },
+  {
+    "fr": "nous",
+    "pt": [
+      "a gente",
+      "nós"
+    ]
+  },
+  {
+    "fr": "n’importe quoi",
+    "pt": [
+      "o que quer que seja",
+      "qualquer coisa"
+    ]
+  },
+  {
+    "fr": "on",
+    "pt": [
+      "a gente"
+    ]
+  },
+  {
+    "fr": "personne",
+    "pt": [
+      "alguém",
+      "ninguém"
+    ]
+  },
+  {
+    "fr": "presque rien",
+    "pt": [
+      "quase nada"
+    ]
+  },
+  {
+    "fr": "que dalle",
+    "pt": [
+      "bulhufas",
+      "neca",
+      "neca de pitibiribas",
+      "patavina"
+    ]
+  },
+  {
+    "fr": "quelque chose",
+    "pt": [
+      "algo",
+      "alguma coisa",
+      "qualquer coisa"
+    ]
+  },
+  {
+    "fr": "quelqu’un",
+    "pt": [
+      "algumas",
+      "alguns",
+      "alguém",
+      "varias",
+      "varios"
+    ]
+  },
+  {
+    "fr": "qui",
+    "pt": [
+      "que",
+      "quem"
+    ]
+  },
+  {
+    "fr": "qui de droit",
+    "pt": [
+      "quem de direito"
+    ]
+  },
+  {
+    "fr": "quiconque",
+    "pt": [
+      "quem quer que"
+    ]
+  },
+  {
+    "fr": "quoi",
+    "pt": [
+      "o que",
+      "o quê",
+      "qual",
+      "que"
+    ]
+  },
+  {
+    "fr": "rien",
+    "pt": [
+      "algo",
+      "nada",
+      "ninguém",
+      "pouco"
+    ]
+  },
+  {
+    "fr": "soi",
+    "pt": [
+      "si"
+    ]
+  },
+  {
+    "fr": "toi",
+    "pt": [
+      "te",
+      "tu",
+      "você"
+    ]
+  },
+  {
+    "fr": "tous les deux",
+    "pt": [
+      "ambos"
+    ]
+  },
+  {
+    "fr": "toustes",
+    "pt": [
+      "todes",
+      "todxs"
+    ]
+  },
+  {
+    "fr": "tout",
+    "pt": [
+      "tudo"
+    ]
+  },
+  {
+    "fr": "tout le monde",
+    "pt": [
+      "todo mundo"
+    ]
+  },
+  {
+    "fr": "toutxs",
+    "pt": [
+      "todes",
+      "todxs"
+    ]
+  },
+  {
+    "fr": "touz",
+    "pt": [
+      "todes",
+      "todxs"
+    ]
+  },
+  {
+    "fr": "tu",
+    "pt": [
+      "tu",
+      "você"
+    ]
+  },
+  {
+    "fr": "walou",
+    "pt": [
+      "nadica",
+      "nadica de nada"
+    ]
+  },
+  {
+    "fr": "yel",
+    "pt": [
+      "elu"
+    ]
+  }
+]
