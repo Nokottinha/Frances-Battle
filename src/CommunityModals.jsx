@@ -304,7 +304,7 @@ export function DifficultiesModal({ apiUrl, onClose }) {
         </div>
 
         <p className="text-sm text-gray-500 mb-4">
-          Marque os assuntos em que você mais trava. Isso ajuda a Profª Bianca a priorizar novas questões e aulas!
+          Marque os assuntos em que você mais trava. Isso nos ajuda a priorizar novas questões!
         </p>
 
         <form onSubmit={handleSubmit} className="flex-1 overflow-y-auto pr-1 space-y-4">
