@@ -1,8 +1,9 @@
 import React, { useState, useEffect, useRef } from 'react';
 import {
   Trophy, Sparkles, CheckCircle2, XCircle, ArrowRight, RefreshCw,
-  Plus, X, Star, Volume2, VolumeX, ArrowLeft, BookOpen, Clock, Check
+  Plus, X, Star, Volume2, VolumeX, ArrowLeft, BookOpen, Clock, Check, ArrowLeftRight
 } from 'lucide-react';
+import { saveToRanking } from './CommunityModals';
 
 const AVATARS = ['🦊', '🐱', '🐼', '🐸', '🐷', '🐙', '🦄', '🦖', '👻', '🤖', '👽', '🦉', '🦀', '🦁'];
 const MAX_TEAMS = 10;
@@ -49,7 +50,8 @@ export default function DictionaryMode({
   isMuted,
   setIsMuted,
   playSound,
-  bgm
+  bgm,
+  apiUrl
 }) {
   const [phase, setPhase] = useState('setup'); // 'setup' | 'playing' | 'finished'
 
@@ -61,27 +63,26 @@ export default function DictionaryMode({
   const [openAvatarPicker, setOpenAvatarPicker] = useState(null);
   const [rounds, setRounds] = useState(5);
   const [timeLimit, setTimeLimit] = useState(0);
+  const [direction, setDirection] = useState('fr-pt'); // 'fr-pt' | 'pt-fr'
 
-  // Categorias marcadas (padrão: todas marcadas)
   const [selectedCategories, setSelectedCategories] = useState(
     DICTIONARY_CATEGORIES.map((c) => c.id)
   );
   const [isLoadingFiles, setIsLoadingFiles] = useState(false);
   const [setupError, setSetupError] = useState('');
 
-  // Cache em memória para não baixar o mesmo JSON duas vezes
   const filesCacheRef = useRef({});
   const poolRef = useRef([]);
   const usedKeysRef = useRef(new Set());
 
-  // Estado da partida
   const [teams, setTeams] = useState([]);
   const [turnsDone, setTurnsDone] = useState(0);
   const [question, setQuestion] = useState(null);
-  const [feedback, setFeedback] = useState(null); // { result: 'correct'|'incorrect'|'timeout', chosenOption }
+  const [feedback, setFeedback] = useState(null);
   const [timeLeft, setTimeLeft] = useState(0);
+  const [rankingSaved, setRankingSaved] = useState(false);
+  const [savingRanking, setSavingRanking] = useState(false);
 
-  // Temporizador
   useEffect(() => {
     if (phase === 'playing' && !feedback && timeLimit > 0 && question) {
       const timer = setInterval(() => {
@@ -99,7 +100,6 @@ export default function DictionaryMode({
     }
   }, [phase, feedback, question, timeLimit, playSound]);
 
-  // Controle de jogadores
   const updateTeamInput = (index, value) =>
     setTeamInputs((prev) => prev.map((t, i) => (i === index ? { ...t, name: value } : t)));
   const updateTeamAvatar = (index, emoji) => {
@@ -121,7 +121,6 @@ export default function DictionaryMode({
     }
   };
 
-  // Controle de checkboxes das categorias
   const toggleCategory = (id) => {
     setSelectedCategories((prev) =>
       prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
@@ -130,7 +129,6 @@ export default function DictionaryMode({
   const selectAllCategories = () => setSelectedCategories(DICTIONARY_CATEGORIES.map((c) => c.id));
   const clearCategories = () => setSelectedCategories([]);
 
-  // Carrega os JSONs selecionados de public/dictionary/
   const loadSelectedDictionaries = async (categoryIds) => {
     const loadedItems = [];
     const failedFiles = [];
@@ -146,7 +144,6 @@ export default function DictionaryMode({
             if (!res.ok) throw new Error(`HTTP ${res.status}`);
             const raw = await res.json();
 
-            // Aceita tanto pt como array ["vista", "visão"] quanto string "vista"
             const cleaned = (Array.isArray(raw) ? raw : [])
               .map((entry) => {
                 const fr = (entry.fr || '').trim();
@@ -173,7 +170,6 @@ export default function DictionaryMode({
     return { loadedItems, failedFiles };
   };
 
-  // Sorteia a próxima palavra sem repetir + 3 opções erradas aleatórias
   const buildNextQuestion = () => {
     const pool = poolRef.current;
     if (pool.length < 4) return null;
@@ -187,9 +183,38 @@ export default function DictionaryMode({
     const chosen = available[Math.floor(Math.random() * available.length)];
     usedKeysRef.current.add(`${chosen.categoryId}:${chosen.fr}`);
 
+    const catMeta = DICTIONARY_CATEGORIES.find((c) => c.id === chosen.categoryId);
+
+    if (direction === 'pt-fr') {
+      const promptPt = chosen.pt[Math.floor(Math.random() * chosen.pt.length)];
+      const correctFr = chosen.fr;
+      const forbiddenNorms = new Set([normalizeText(correctFr)]);
+      const wrongOptions = [];
+      let attempts = 0;
+
+      while (wrongOptions.length < 3 && attempts < 200) {
+        attempts++;
+        const candidate = pool[Math.floor(Math.random() * pool.length)];
+        const norm = normalizeText(candidate.fr);
+        if (!forbiddenNorms.has(norm)) {
+          forbiddenNorms.add(norm);
+          wrongOptions.push(candidate.fr);
+        }
+      }
+
+      return {
+        promptWord: promptPt,
+        correctAnswer: correctFr,
+        extraAnswers: chosen.pt.length > 1 ? chosen.pt : [],
+        categoryLabel: catMeta?.label || chosen.categoryId,
+        categoryBadge: catMeta?.badge || 'bg-indigo-100 text-indigo-700',
+        options: shuffle([correctFr, ...wrongOptions])
+      };
+    }
+
+    // Padrão: Francês -> Português
     const correctPt = chosen.pt[Math.floor(Math.random() * chosen.pt.length)];
     const forbiddenNorms = new Set(chosen.pt.map(normalizeText));
-
     const wrongOptions = [];
     let attempts = 0;
 
@@ -207,12 +232,10 @@ export default function DictionaryMode({
       }
     }
 
-    const catMeta = DICTIONARY_CATEGORIES.find((c) => c.id === chosen.categoryId);
-
     return {
-      fr: chosen.fr,
-      correctPt,
-      allValidPt: chosen.pt,
+      promptWord: chosen.fr,
+      correctAnswer: correctPt,
+      extraAnswers: chosen.pt.length > 1 ? chosen.pt : [],
       categoryLabel: catMeta?.label || chosen.categoryId,
       categoryBadge: catMeta?.badge || 'bg-indigo-100 text-indigo-700',
       options: shuffle([correctPt, ...wrongOptions])
@@ -267,6 +290,7 @@ export default function DictionaryMode({
 
     setTeams(validTeams.map((t) => ({ name: t.name.trim(), avatar: t.avatar, score: 0 })));
     setTurnsDone(0);
+    setRankingSaved(false);
     setOpenAvatarPicker(null);
     setPhase('playing');
     loadQuestion();
@@ -281,6 +305,7 @@ export default function DictionaryMode({
     setTurnsDone(0);
     setQuestion(null);
     setFeedback(null);
+    setRankingSaved(false);
     usedKeysRef.current = new Set();
   };
 
@@ -293,7 +318,7 @@ export default function DictionaryMode({
   const submitOption = (option) => {
     if (!question || feedback) return;
 
-    const isCorrect = normalizeText(option) === normalizeText(question.correctPt);
+    const isCorrect = normalizeText(option) === normalizeText(question.correctAnswer);
 
     if (isCorrect) {
       playSound('right_answer.mp3');
@@ -318,6 +343,21 @@ export default function DictionaryMode({
     } else {
       loadQuestion();
     }
+  };
+
+  const handleSaveRanking = async () => {
+    if (rankingSaved || savingRanking) return;
+    setSavingRanking(true);
+    const entries = teams.map((t) => ({
+      name: t.name,
+      avatar: t.avatar,
+      score: t.score,
+      mode: 'dictionary',
+      rounds
+    }));
+    await saveToRanking(apiUrl, entries);
+    setSavingRanking(false);
+    setRankingSaved(true);
   };
 
   const totalTurns = rounds * teams.length;
@@ -468,21 +508,45 @@ export default function DictionaryMode({
               )}
             </div>
 
+            {/* Direção */}
+            <div className="bg-purple-50/80 p-4 rounded-3xl border-2 border-purple-200 shadow-sm">
+              <p className="text-sm font-bold text-purple-700 mb-3 ml-2 flex items-center gap-2">
+                <ArrowLeftRight className="w-4 h-4" /> Direção da Tradução
+              </p>
+              <div className="grid grid-cols-2 gap-2">
+                {[
+                  { id: 'fr-pt', label: '🇫🇷 Francês → 🇧🇷 PT' },
+                  { id: 'pt-fr', label: '🇧🇷 PT → 🇫🇷 Francês' }
+                ].map((opt) => (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    onClick={() => setDirection(opt.id)}
+                    className={`py-2.5 px-3 rounded-2xl font-bold text-sm transition ${
+                      direction === opt.id
+                        ? 'bg-purple-600 text-white shadow-md scale-[1.02]'
+                        : 'bg-white text-purple-700 hover:bg-purple-100 shadow-sm'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
             {/* Categorias (checkboxes) */}
             <div className="bg-teal-50/80 p-4 rounded-3xl border-2 border-teal-200 shadow-sm">
               <div className="flex items-center justify-between mb-3 px-1">
                 <p className="text-sm font-bold text-teal-800">
                   Categorias ({selectedCategories.length}/{DICTIONARY_CATEGORIES.length})
                 </p>
-                <div className="flex gap-2">
-                  <button
-                    type="button"
-                    onClick={allSelected ? clearCategories : selectAllCategories}
-                    className="text-xs font-bold text-teal-700 bg-white hover:bg-teal-100 px-3 py-1 rounded-full border border-teal-200 transition"
-                  >
-                    {allSelected ? 'Desmarcar todos' : 'Selecionar todos'}
-                  </button>
-                </div>
+                <button
+                  type="button"
+                  onClick={allSelected ? clearCategories : selectAllCategories}
+                  className="text-xs font-bold text-teal-700 bg-white hover:bg-teal-100 px-3 py-1 rounded-full border border-teal-200 transition"
+                >
+                  {allSelected ? 'Desmarcar todos' : 'Selecionar todos'}
+                </button>
               </div>
 
               <div className="grid grid-cols-2 gap-2">
@@ -620,7 +684,7 @@ export default function DictionaryMode({
                 : `Com ${topScore} pontos em ${rounds} palavra(s).`}
           </p>
 
-          <div className="space-y-3 mb-8">
+          <div className="space-y-3 mb-6">
             {ranking.map((team) => (
               <div
                 key={team.name}
@@ -640,6 +704,18 @@ export default function DictionaryMode({
           </div>
 
           <div className="flex flex-col gap-3">
+            <button
+              onClick={handleSaveRanking}
+              disabled={rankingSaved || savingRanking}
+              className={`w-full font-bold py-3.5 rounded-3xl shadow-md transition flex items-center justify-center gap-2 text-base ${
+                rankingSaved
+                  ? 'bg-emerald-100 text-emerald-700 border-2 border-emerald-300'
+                  : 'bg-yellow-400 hover:bg-yellow-500 text-yellow-950'
+              }`}
+            >
+              <Trophy className="w-5 h-5" />
+              {rankingSaved ? 'Salvo no Ranking!' : savingRanking ? 'Salvando...' : 'Salvar no Ranking da Turma'}
+            </button>
             <button
               onClick={resetToSetup}
               className="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-4 rounded-3xl shadow-lg transform transition hover:scale-105 text-lg"
@@ -664,7 +740,6 @@ export default function DictionaryMode({
       <TopControls />
       <style dangerouslySetInnerHTML={{ __html: globalStyles }} />
 
-      {/* Placar lateral */}
       <div className="w-full md:w-72 bg-white/60 backdrop-blur-md border-r border-white/40 p-6 flex flex-col shadow-xl z-10">
         <div className="bg-gradient-to-r from-teal-500 to-indigo-500 p-4 rounded-3xl shadow-md text-white mb-6">
           <p className="text-sm font-semibold opacity-80 uppercase tracking-wider">Dicionário • Rodada</p>
@@ -709,7 +784,6 @@ export default function DictionaryMode({
         </p>
       </div>
 
-      {/* Área da palavra */}
       <div className="flex-1 flex flex-col items-center justify-center p-4">
         <div className="glass-card w-full max-w-2xl rounded-[3rem] p-8 md:p-12 shadow-2xl relative overflow-hidden">
           {!feedback && timeLimit > 0 && question && (
@@ -744,17 +818,16 @@ export default function DictionaryMode({
 
               <div className="text-center mb-8">
                 <p className="text-sm font-bold text-gray-400 uppercase tracking-wider mb-2">
-                  O que significa em português?
+                  {direction === 'pt-fr' ? 'Como se diz em francês?' : 'O que significa em português?'}
                 </p>
                 <h2 className="text-4xl md:text-5xl font-extrabold text-gray-800 break-words">
-                  {question.fr}
+                  {question.promptWord}
                 </h2>
               </div>
 
-              {/* 4 opções */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {question.options.map((opt, idx) => {
-                  const isCorrectOpt = normalizeText(opt) === normalizeText(question.correctPt);
+                  const isCorrectOpt = normalizeText(opt) === normalizeText(question.correctAnswer);
                   const isChosenOpt = feedback && feedback.chosenOption === opt;
 
                   let btnStyle =
@@ -783,7 +856,6 @@ export default function DictionaryMode({
                 })}
               </div>
 
-              {/* Feedback direto (sem cartas) */}
               {feedback && (
                 <div
                   className={`mt-6 p-6 rounded-3xl flex flex-col items-center justify-center border-2 ${
@@ -806,18 +878,18 @@ export default function DictionaryMode({
                         {feedback.result === 'timeout' ? 'Tempo esgotado!' : 'Quase lá...'}
                       </h3>
                       <p className="text-red-600 mt-1">
-                        Tradução correta:{' '}
+                        Resposta correta:{' '}
                         <span className="font-black bg-red-200 px-2 py-0.5 rounded">
-                          {question.correctPt}
+                          {question.correctAnswer}
                         </span>
                       </p>
                     </>
                   )}
 
-                  {question.allValidPt.length > 1 && (
+                  {question.extraAnswers.length > 1 && (
                     <p className="text-sm text-gray-600 mt-3 text-center">
-                      <span className="font-bold">Outras traduções aceitas:</span>{' '}
-                      {question.allValidPt.join(', ')}
+                      <span className="font-bold">Outras traduções em PT:</span>{' '}
+                      {question.extraAnswers.join(', ')}
                     </p>
                   )}
 
