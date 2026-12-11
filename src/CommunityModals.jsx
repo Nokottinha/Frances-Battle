@@ -418,7 +418,7 @@ export function AdminDifficultiesSummary({ apiUrl }) {
         <BarChart3 className="w-4 h-4" /> Termômetro de Dificuldades da Turma
       </h3>
       <div className="flex flex-wrap gap-2">
-        {list.slice(0, 8).map((item) => (
+        {list.map((item) => (
           <span
             key={item.topic}
             className="inline-flex items-center gap-1.5 bg-white border border-pink-200 text-gray-700 px-3 py-1.5 rounded-full text-xs font-bold shadow-sm"
