@@ -199,7 +199,8 @@ export default function App() {
   const [rounds, setRounds] = useState(3);
   const [answerFormat, setAnswerFormat] = useState('multiple'); // 'multiple' (10 pts) | 'typing' (20 pts)
   const [selectedCefr, setSelectedCefr] = useState('Todos');
-  const [selectedTense, setSelectedTense] = useState('Todos');
+  const [selectedTenses, setSelectedTenses] = useState([]); // [] = misturar todas as categorias
+  const [categoryMenuOpen, setCategoryMenuOpen] = useState(false);
   const [selectedVerbGroup, setSelectedVerbGroup] = useState('Todos');
   const [onlyPronominal, setOnlyPronominal] = useState(false);
   const [onlyMaisonEtre, setOnlyMaisonEtre] = useState(false);
@@ -296,7 +297,7 @@ export default function App() {
   const [editingIndex, setEditingIndex] = useState(null);
 
   const availableTenses = useMemo(
-    () => ['Todos', ...new Set(questionBank.map((q) => q.tense).filter(Boolean))],
+    () => [...new Set(questionBank.map((q) => q.tense).filter(Boolean))],
     [questionBank]
   );
 
@@ -304,7 +305,7 @@ export default function App() {
   const filteredPool = useMemo(() => {
     return questionBank.filter((q) => {
       if (selectedCefr !== 'Todos' && q.cefr !== selectedCefr) return false;
-      if (selectedTense !== 'Todos' && q.tense !== selectedTense) return false;
+      if (selectedTenses.length > 0 && !selectedTenses.includes(q.tense)) return false;
       if (selectedVerbGroup !== 'Todos' && q.verbGroup !== selectedVerbGroup) return false;
       if (onlyPronominal && !q.isPronominal) return false;
       if (onlyMaisonEtre && !q.isMaisonEtre) return false;
@@ -314,7 +315,7 @@ export default function App() {
   }, [
     questionBank,
     selectedCefr,
-    selectedTense,
+    selectedTenses,
     selectedVerbGroup,
     onlyPronominal,
     onlyMaisonEtre,
@@ -323,7 +324,7 @@ export default function App() {
 
   const hasActiveFilters =
     selectedCefr !== 'Todos' ||
-    selectedTense !== 'Todos' ||
+    selectedTenses.length > 0 ||
     selectedVerbGroup !== 'Todos' ||
     onlyPronominal ||
     onlyMaisonEtre ||
@@ -331,11 +332,18 @@ export default function App() {
 
   const clearFilters = () => {
     setSelectedCefr('Todos');
-    setSelectedTense('Todos');
+    setSelectedTenses([]);
+    setCategoryMenuOpen(false);
     setSelectedVerbGroup('Todos');
     setOnlyPronominal(false);
     setOnlyMaisonEtre(false);
     setOnlyNegative(false);
+  };
+
+  const toggleTense = (tense) => {
+    setSelectedTenses((prev) =>
+      prev.includes(tense) ? prev.filter((item) => item !== tense) : [...prev, tense]
+    );
   };
 
   // LOGICA DE JOGO
@@ -386,6 +394,7 @@ export default function App() {
     }
 
     setSetupError('');
+    setCategoryMenuOpen(false);
     setTeams(validTeams.map((t) => ({ name: t.name.trim(), avatar: t.avatar, score: 0, buff: 1.0 })));
     setTurnsDone(0);
     setUsedQuestions([]);
@@ -764,7 +773,7 @@ export default function App() {
                     </div>
 
                     <div>
-                      <label className="text-sm font-bold text-gray-700 mb-1 block">Tempo Verbal</label>
+                      <label className="text-sm font-bold text-gray-700 mb-1 block">Categoria</label>
                       <input required type="text" value={newQ.tense} onChange={(e) => setNewQ({ ...newQ, tense: e.target.value })} className="w-full p-3 border-2 border-gray-200 rounded-xl focus:border-indigo-500 outline-none text-gray-800" placeholder="Ex: présent" />
                     </div>
 
@@ -853,7 +862,7 @@ export default function App() {
                         <p className="text-sm text-gray-500 italic">"{q.translation}"</p>
                         <div className="flex flex-wrap gap-3 mt-1 text-xs font-semibold text-gray-400">
                           {q.infinitive && <span>Verbo: {q.infinitive}</span>}
-                          <span>Tempo: {q.tense}</span>
+                          <span>Categoria: {q.tense}</span>
                           {q.verbGroup && <span>• {q.verbGroup}</span>}
                           {q.isPronominal && <span className="text-purple-500">• Pronominal</span>}
                           {q.isMaisonEtre && <span className="text-teal-600">• Casinha</span>}
@@ -889,7 +898,13 @@ export default function App() {
   // === TELA SETUP ===
   if (phase === 'setup') {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-indigo-300 via-purple-300 to-pink-300 font-sans p-4" onClick={() => setOpenAvatarPicker(null)}>
+      <div
+        className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-indigo-300 via-purple-300 to-pink-300 font-sans p-4"
+        onClick={() => {
+          setOpenAvatarPicker(null);
+          setCategoryMenuOpen(false);
+        }}
+      >
         <GlobalControls />
         <style dangerouslySetInnerHTML={{ __html: globalStyles }} />
 
@@ -925,7 +940,13 @@ export default function App() {
           </div>
         )}
 
-        <div className="glass-card p-7 md:p-10 rounded-[3rem] shadow-2xl max-w-lg w-full animate-bounce-in relative overflow-hidden my-8" onClick={(e) => e.stopPropagation()}>
+        <div
+          className="glass-card p-7 md:p-10 rounded-[3rem] shadow-2xl max-w-lg w-full animate-bounce-in relative overflow-hidden my-8"
+          onClick={(e) => {
+            e.stopPropagation();
+            setCategoryMenuOpen(false);
+          }}
+        >
           <div className="absolute top-0 left-0 w-full h-4 bg-gradient-to-r from-pink-400 to-yellow-400" />
           <h1 className="text-4xl md:text-5xl font-extrabold text-center text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-500 mb-1">
             Bataille de Verbes
@@ -1066,20 +1087,96 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Tempo Verbal */}
-              <div>
-                <p className="text-xs font-bold text-green-700 mb-1.5 ml-1">Tempo Verbal</p>
-                <select
-                  value={selectedTense}
-                  onChange={(e) => setSelectedTense(e.target.value)}
-                  className="w-full p-2.5 rounded-2xl border-2 border-green-200 bg-white text-green-800 font-bold text-sm focus:border-green-400 outline-none cursor-pointer"
+              {/* Categoria (seleção múltipla) */}
+              <div className="relative" onClick={(e) => e.stopPropagation()}>
+                <div className="flex items-center justify-between mb-1.5 ml-1">
+                  <p className="text-xs font-bold text-green-700">Categoria</p>
+                  {selectedTenses.length > 0 && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedTenses([])}
+                      className="text-[11px] font-bold text-pink-600 hover:underline cursor-pointer"
+                    >
+                      Limpar ({selectedTenses.length})
+                    </button>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => setCategoryMenuOpen((prev) => !prev)}
+                  className="w-full p-2.5 rounded-2xl border-2 border-green-200 bg-white text-green-800 font-bold text-sm focus:border-green-400 outline-none cursor-pointer flex items-center justify-between text-left"
                 >
-                  {availableTenses.map((t) => (
-                    <option key={t} value={t}>
-                      {t === 'Todos' ? 'Misturar todos os tempos verbais' : t}
-                    </option>
-                  ))}
-                </select>
+                  <span className="truncate">
+                    {selectedTenses.length === 0
+                      ? 'Misturar todas as categorias'
+                      : selectedTenses.length === 1
+                      ? selectedTenses[0]
+                      : `${selectedTenses.length} categorias selecionadas`}
+                  </span>
+                  <span className="text-xs ml-2 text-green-600">
+                    {categoryMenuOpen ? '▲' : '▼'}
+                  </span>
+                </button>
+
+                {categoryMenuOpen && (
+                  <div className="mt-1.5 max-h-56 overflow-y-auto rounded-2xl border-2 border-green-200 bg-white p-1.5 shadow-lg space-y-0.5 z-20 relative">
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSelectedTenses([]);
+                        setCategoryMenuOpen(false);
+                      }}
+                      className={`w-full text-left px-3 py-2 rounded-xl text-sm font-bold transition cursor-pointer ${
+                        selectedTenses.length === 0
+                          ? 'bg-pink-500 text-white'
+                          : 'text-green-800 hover:bg-green-50'
+                      }`}
+                    >
+                      {selectedTenses.length === 0 ? '✓ ' : ''}Misturar todas as categorias
+                    </button>
+
+                    {availableTenses.map((t) => {
+                      const ativa = selectedTenses.includes(t);
+                      return (
+                        <button
+                          key={t}
+                          type="button"
+                          onClick={() => toggleTense(t)}
+                          className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-sm font-bold transition cursor-pointer ${
+                            ativa
+                              ? 'bg-pink-500 text-white'
+                              : 'text-green-800 hover:bg-green-50'
+                          }`}
+                        >
+                          <span className="truncate">{t}</span>
+                          <span className="text-xs ml-2">{ativa ? '✓' : ''}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
+
+                {selectedTenses.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5 mt-2">
+                    {selectedTenses.map((t) => (
+                      <span
+                        key={t}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-green-100 text-green-800 font-bold text-xs"
+                      >
+                        {t}
+                        <button
+                          type="button"
+                          onClick={() => toggleTense(t)}
+                          className="text-green-700 hover:text-pink-600 font-extrabold cursor-pointer"
+                          aria-label={`Remover ${t}`}
+                        >
+                          ×
+                        </button>
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
 
               {/* Grupo Verbal */}
