@@ -182,6 +182,9 @@ const CreditsFooter = () => (
     <p className="mt-2 text-xs opacity-60 font-bold">
       Infraestrutura por Cloudflare Workers ⚡
     </p>
+    <p className="mt-2 text-xs opacity-60 font-bold">
+      Versão 1.3.2
+    </p>
   </div>
 );
 
@@ -303,13 +306,21 @@ export default function App() {
 
   // Pool filtrado em tempo real
   const filteredPool = useMemo(() => {
+    const hasSpecialFilter = onlyPronominal || onlyMaisonEtre || onlyNegative;
+
     return questionBank.filter((q) => {
       if (selectedCefr !== 'Todos' && q.cefr !== selectedCefr) return false;
       if (selectedTenses.length > 0 && !selectedTenses.includes(q.tense)) return false;
       if (selectedVerbGroup !== 'Todos' && q.verbGroup !== selectedVerbGroup) return false;
-      if (onlyPronominal && !q.isPronominal) return false;
-      if (onlyMaisonEtre && !q.isMaisonEtre) return false;
-      if (onlyNegative && !q.isNegative) return false;
+
+      if (hasSpecialFilter) {
+        const matchesSpecial =
+          (onlyPronominal && Boolean(q.isPronominal)) ||
+          (onlyMaisonEtre && Boolean(q.isMaisonEtre)) ||
+          (onlyNegative && Boolean(q.isNegative));
+        if (!matchesSpecial) return false;
+      }
+
       return true;
     });
   }, [
@@ -321,6 +332,7 @@ export default function App() {
     onlyMaisonEtre,
     onlyNegative
   ]);
+
 
   const hasActiveFilters =
     selectedCefr !== 'Todos' ||
