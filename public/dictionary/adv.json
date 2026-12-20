@@ -3,12 +3,24 @@
     "fr": "Dieu soit loué",
     "pt": [
       "Deus seja louvado"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "religioso",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "Gros-Jean comme devant",
     "pt": [
       "voltar a estaca zero"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "giria",
+      "informal",
+      "literario"
     ]
   },
   {
@@ -16,6 +28,12 @@
     "pt": [
       "a divinis",
       "afastado das coisas sagradas"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "religioso"
     ]
   },
   {
@@ -23,18 +41,35 @@
     "pt": [
       "a fortiori",
       "evidentemente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "a posteriori",
     "pt": [
       "a posteriori"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "abondamment",
     "pt": [
       "abundantemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "formal"
     ]
   },
   {
@@ -44,12 +79,23 @@
       "impreterivelmente",
       "infalivelmente",
       "sem falta"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "abusivement",
     "pt": [
       "abusivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "adulto"
     ]
   },
   {
@@ -58,6 +104,11 @@
       "ao acaso",
       "por acaso",
       "à toa"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -66,42 +117,82 @@
       "actualmente",
       "atualmente",
       "presentemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tempo_clima",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ad libitum",
     "pt": [
       "ad libitum"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "additionnellement",
     "pt": [
       "adicionalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "admirablement",
     "pt": [
       "miravelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "adultèrement",
     "pt": [
       "adulteramente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "adulto"
     ]
   },
   {
     "fr": "adéquatement",
     "pt": [
       "adequadamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "affirmativement",
     "pt": [
       "afirmativamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -109,6 +200,11 @@
     "pt": [
       "agradavelmente",
       "de maneira agradável"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -117,6 +213,11 @@
       "alhures",
       "em outro lugar",
       "noutro lugar"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
@@ -130,18 +231,35 @@
       "por exemplo",
       "portanto",
       "que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "alentour",
     "pt": [
       "arredor"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "algébriquement",
     "pt": [
       "algebricamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
@@ -149,48 +267,91 @@
     "pt": [
       "então",
       "portanto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "amen",
     "pt": [
       "amem"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "religioso",
+      "formal"
     ]
   },
   {
     "fr": "amèrement",
     "pt": [
       "amargamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "anecdotiquement",
     "pt": [
       "anedoticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "animalement",
     "pt": [
       "animalmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "literario"
     ]
   },
   {
     "fr": "annuellement",
     "pt": [
       "anualmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "corporativo",
+      "negocios"
     ]
   },
   {
     "fr": "anticonstitutionnellement",
     "pt": [
       "anticonstitucionalmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "politica",
+      "direito",
+      "formal"
     ]
   },
   {
     "fr": "antidémocratiquement",
     "pt": [
       "antidemocraticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "politica",
+      "formal"
     ]
   },
   {
@@ -198,30 +359,56 @@
     "pt": [
       "antonomasicamente",
       "antonomasticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "anxieusement",
     "pt": [
       "ansiosamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "apparemment",
     "pt": [
       "aparentemente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "appréciativement",
     "pt": [
       "apreciativamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "apr. J.-C.",
     "pt": [
       "d.C"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "historia"
     ]
   },
   {
@@ -229,6 +416,11 @@
     "pt": [
       "afinal",
       "depois"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -236,36 +428,68 @@
     "pt": [
       "afinal",
       "afinal de contas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "après-demain",
     "pt": [
       "depois de amanhã"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "archaïquement",
     "pt": [
       "arcaicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "archéologiquement",
     "pt": [
       "arqueologicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "historia",
+      "ciencia",
+      "academico"
     ]
   },
   {
     "fr": "ardûment",
     "pt": [
       "arduamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "artificiellement",
     "pt": [
       "artificialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "tecnologia",
+      "literario"
     ]
   },
   {
@@ -275,6 +499,12 @@
       "basta",
       "bastante",
       "chega"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -282,12 +512,23 @@
     "pt": [
       "certamente",
       "na verdade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "astrologiquement",
     "pt": [
       "astrologicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "literario"
     ]
   },
   {
@@ -295,6 +536,12 @@
     "pt": [
       "atenciosamente",
       "atentamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
@@ -302,6 +549,11 @@
     "pt": [
       "pelo menos",
       "se necessário"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -309,24 +561,44 @@
     "pt": [
       "caso",
       "por precaução"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "au compte-gouttes",
     "pt": [
       "a conta-gotas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "au contraire",
     "pt": [
       "ao contrário"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "au dernier moment",
     "pt": [
       "em cima da hora"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -334,6 +606,12 @@
     "pt": [
       "a retalho",
       "a varejo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "compras",
+      "negocios",
+      "financas"
     ]
   },
   {
@@ -341,6 +619,11 @@
     "pt": [
       "a propósito",
       "aliás"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -348,6 +631,11 @@
     "pt": [
       "a medida que",
       "progressivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
@@ -356,18 +644,33 @@
       "publicamente",
       "à luz do dia",
       "à luz do sol"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "au hasard",
     "pt": [
       "ao acaso"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au jour d’aujourd’hui",
     "pt": [
       "nos dias de hoje"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
@@ -376,6 +679,12 @@
       "ao menos",
       "pelo menos",
       "sequer"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -383,6 +692,11 @@
     "pt": [
       "a passo",
       "devagar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
@@ -390,6 +704,11 @@
     "pt": [
       "aliás",
       "inclusive"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -397,30 +716,58 @@
     "pt": [
       "de surpresa",
       "sem avisar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "au pis aller",
     "pt": [
       "o pior que pode acontecer"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au plus",
     "pt": [
       "ao mais"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au premier coup d’œil",
     "pt": [
       "à primeira vista"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "au préalable",
     "pt": [
       "anterior"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "corporativo"
     ]
   },
   {
@@ -428,6 +775,12 @@
     "pt": [
       "cotidianamente",
       "diariamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "rotina",
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
@@ -435,6 +788,12 @@
     "pt": [
       "em sentido figurado",
       "metaforicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico",
+      "literario"
     ]
   },
   {
@@ -442,18 +801,35 @@
     "pt": [
       "em sentido amplo",
       "em sentido lato"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico",
+      "literario"
     ]
   },
   {
     "fr": "au sens propre",
     "pt": [
       "no sentido literal"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico",
+      "literario"
     ]
   },
   {
     "fr": "au suprême degré",
     "pt": [
       "extremamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -461,6 +837,12 @@
     "pt": [
       "de resto",
       "quanto ao mais"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -468,48 +850,93 @@
     "pt": [
       "ao todo",
       "no total"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au trot",
     "pt": [
       "a trote"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "au violon",
     "pt": [
       "atrás das grades"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "au vol",
     "pt": [
       "apanhar no ar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "au vu de tout le monde",
     "pt": [
       "à vista de todos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "au-dedans",
     "pt": [
       "dentro"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au-dehors",
     "pt": [
       "fora"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au-delà",
     "pt": [
       "além"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -517,18 +944,36 @@
     "pt": [
       "abaixo",
       "embaixo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au-dessus",
     "pt": [
       "acima"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au-devant",
     "pt": [
       "em frente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -536,6 +981,12 @@
     "pt": [
       "hoje",
       "hoje em dia"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "frequencia"
     ]
   },
   {
@@ -544,6 +995,12 @@
       "anteriormente",
       "antes",
       "em lugar anterior"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -551,6 +1008,11 @@
     "pt": [
       "perto",
       "próximo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "formal"
     ]
   },
   {
@@ -568,6 +1030,12 @@
       "também",
       "tão",
       "é por isso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -575,12 +1043,25 @@
     "pt": [
       "assim como",
       "tanto quanto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "quantidade"
     ]
   },
   {
     "fr": "aussi bien que mon cul",
     "pt": [
       "igual o cu"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "giria",
+      "informal",
+      "ofensivo",
+      "adulto"
     ]
   },
   {
@@ -588,42 +1069,78 @@
     "pt": [
       "imediatamente",
       "logo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "autant",
     "pt": [
       "tanto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "autant que possible",
     "pt": [
       "tanto quanto possível"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "autant vaut",
     "pt": [
       "quase"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "authentiquement",
     "pt": [
       "autenticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "automatiquement",
     "pt": [
       "automaticamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tecnologia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "autour",
     "pt": [
       "ao rededor"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar"
     ]
   },
   {
@@ -631,36 +1148,68 @@
     "pt": [
       "antigamente",
       "outrora"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "horas_datas",
+      "literario"
     ]
   },
   {
     "fr": "autrement",
     "pt": [
       "de outro modo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "autrement dit",
     "pt": [
       "em outras palavras"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "aux aguets",
     "pt": [
       "à espreita"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "aux frais de la maison",
     "pt": [
       "por conta da casa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "financas",
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "avant",
     "pt": [
       "antes"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "horas_datas",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -670,12 +1219,25 @@
       "trasantontem",
       "tresantontem",
       "trás-anteontem"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "horas_datas",
+      "literario",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "avant-hier",
     "pt": [
       "anteontem"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -683,24 +1245,49 @@
     "pt": [
       "com vivacidade",
       "con brio"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "arte_cultura",
+      "formal",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "aveuglément",
     "pt": [
       "às cegas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes"
     ]
   },
   {
     "fr": "avidement",
     "pt": [
       "avidamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "basiquement",
     "pt": [
       "basicamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "academico"
     ]
   },
   {
@@ -711,6 +1298,13 @@
       "freqüentemente",
       "muitas vezes",
       "muito"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "quantidade",
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -718,6 +1312,13 @@
     "pt": [
       "muito barulho por nada",
       "muito peido pra pouca merda"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
@@ -725,12 +1326,24 @@
     "pt": [
       "de fato",
       "realmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "belle lurette",
     "pt": [
       "faz tempo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "horas_datas",
+      "literario",
+      "informal"
     ]
   },
   {
@@ -738,6 +1351,11 @@
     "pt": [
       "bem",
       "muito"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -745,12 +1363,23 @@
     "pt": [
       "compreensivelmente",
       "de certo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "bien fait",
     "pt": [
       "bem feito (1)"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -760,6 +1389,12 @@
       "com certeza",
       "obviamente",
       "sem dúvida"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -769,36 +1404,72 @@
       "cedo",
       "depressa",
       "logo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "horas_datas",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "biologiquement",
     "pt": [
       "biologicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "gramatica_base"
     ]
   },
   {
     "fr": "bizarrement",
     "pt": [
       "esquisitamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "bon gré mal gré",
     "pt": [
       "querendo ou não"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "bref",
     "pt": [
       "em suma"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "brièvement",
     "pt": [
       "brevemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "corporativo"
     ]
   },
   {
@@ -806,12 +1477,24 @@
     "pt": [
       "alto",
       "barulhentamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "bureaucratiquement",
     "pt": [
       "burocraticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal",
+      "academico"
     ]
   },
   {
@@ -820,18 +1503,35 @@
       "decidamente",
       "decididamente",
       "definitivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "informal",
+      "emocoes"
     ]
   },
   {
     "fr": "caustiquement",
     "pt": [
       "causticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes"
     ]
   },
   {
     "fr": "cent pour cent",
     "pt": [
       "cem por cento"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
@@ -843,6 +1543,12 @@
       "nesse meio tempo",
       "no entanto",
       "todavia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -850,6 +1556,12 @@
     "pt": [
       "certamente",
       "na verdade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -860,78 +1572,156 @@
       "de fato",
       "na verdade",
       "sem dúvida"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "chacun pour soi",
     "pt": [
       "cada um por si"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "chastement",
     "pt": [
       "castamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "religioso",
+      "formal"
     ]
   },
   {
     "fr": "chaudement",
     "pt": [
       "calorosamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "formal"
     ]
   },
   {
     "fr": "cher",
     "pt": [
       "caro"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "compras",
+      "financas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "chromatiquement",
     "pt": [
       "cromaticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "arte_cultura",
+      "formal"
     ]
   },
   {
     "fr": "ci-dessous",
     "pt": [
       "abaixo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "ci-dessus",
     "pt": [
       "acima"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "civilement",
     "pt": [
       "civilmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "direito",
+      "literario"
     ]
   },
   {
     "fr": "clandestinement",
     "pt": [
       "clandestinamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "direito"
     ]
   },
   {
     "fr": "classiquement",
     "pt": [
       "classicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "arte_cultura",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "collaborativement",
     "pt": [
       "colaborativamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "combien",
     "pt": [
       "quanto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -941,24 +1731,45 @@
       "daquela maneira",
       "desta maneira",
       "deste modo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comme ci comme ça",
     "pt": [
       "mais ou menos"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "comme des mouches",
     "pt": [
       "cair que nem tordos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comme des sardines",
     "pt": [
       "como sardinhas em lata"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
@@ -966,6 +1777,11 @@
     "pt": [
       "como de costume",
       "como sempre"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "rotina",
+      "dia_a_dia"
     ]
   },
   {
@@ -974,6 +1790,11 @@
       "como deve ser",
       "correto",
       "decente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -981,18 +1802,33 @@
     "pt": [
       "como a noite e o dia",
       "como o dia e a noite"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "literario"
     ]
   },
   {
     "fr": "comme ses pieds",
     "pt": [
       "como a cara dele"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comme si de rien n’était",
     "pt": [
       "como se nada estivesse acontecendo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
@@ -1001,108 +1837,209 @@
       "correr sobre rodas",
       "correr às mil maravilhas",
       "ir de vento em popa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "literario"
     ]
   },
   {
     "fr": "comme ça",
     "pt": [
       "assim"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comment",
     "pt": [
       "como"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "commercialement",
     "pt": [
       "comercialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "comparablement",
     "pt": [
       "comparavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "conclusivement",
     "pt": [
       "conclusivamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "concomitamment",
     "pt": [
       "concomitantemente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "concrètement",
     "pt": [
       "concretamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "condignement",
     "pt": [
       "condignamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "conditionnellement",
     "pt": [
       "condicionalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "conformément",
     "pt": [
       "conformemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "confortablement",
     "pt": [
       "confortavelmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "casa",
+      "lazer"
     ]
   },
   {
     "fr": "conjointement",
     "pt": [
       "conjuntamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "consciemment",
     "pt": [
       "conscientemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "personalidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "constamment",
     "pt": [
       "constantemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "constitutionnellement",
     "pt": [
       "constitucionalmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "politica",
+      "direito",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "contemplativement",
     "pt": [
       "contemplativamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "arte_cultura",
+      "emocoes"
     ]
   },
   {
     "fr": "continuellement",
     "pt": [
       "continuamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -1111,48 +2048,94 @@
       "como se deve",
       "como é justo",
       "decentemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "copieusement",
     "pt": [
       "copiosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "comida",
+      "quantidade",
+      "literario"
     ]
   },
   {
     "fr": "cordialement",
     "pt": [
       "cordialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "coude à coude",
     "pt": [
       "ombro a ombro"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "couramment",
     "pt": [
       "fluentemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "coûte que coûte",
     "pt": [
       "custasse o que custasse"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "croyez-le ou non",
     "pt": [
       "acredite ou não"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "crûment",
     "pt": [
       "cruamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
@@ -1160,6 +2143,12 @@
     "pt": [
       "nesse caso",
       "neste caso"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -1167,6 +2156,12 @@
     "pt": [
       "estar fodido",
       "estar na merda"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "informal",
+      "giria",
+      "dia_a_dia"
     ]
   },
   {
@@ -1175,6 +2170,12 @@
       "na medida do possível",
       "se possível",
       "sempre que possível"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -1182,6 +2183,12 @@
     "pt": [
       "dentro da norma",
       "na faixa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "corporativo",
+      "gramatica_base"
     ]
   },
   {
@@ -1189,30 +2196,58 @@
     "pt": [
       "na prática",
       "realmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "dans un sens",
     "pt": [
       "algures"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "dare-dare",
     "pt": [
       "rápido"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "davantage",
     "pt": [
       "mais"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de A à Z",
     "pt": [
       "de A a Z"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
@@ -1222,24 +2257,47 @@
       "fugiu da chuva e caiu no molhado",
       "fugiu de Cila, caiu em Caribde",
       "ir de mal a pior"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "arte_cultura"
     ]
   },
   {
     "fr": "de bonne foi",
     "pt": [
       "de boa fé"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de ce fait",
     "pt": [
       "como consequência"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de fait",
     "pt": [
       "de fato"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -1247,6 +2305,12 @@
     "pt": [
       "por favor",
       "por obséquio"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -1254,24 +2318,47 @@
     "pt": [
       "cansado de guerra",
       "vencido pelo cansaço"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de jour en jour",
     "pt": [
       "a cada dia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "tempo_clima",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de justesse",
     "pt": [
       "por pouco"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de la tête aux pieds",
     "pt": [
       "da cabeça aos pés"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "corpo_humano",
+      "aparencia",
+      "dia_a_dia"
     ]
   },
   {
@@ -1279,6 +2366,12 @@
     "pt": [
       "de longe",
       "à distância"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
@@ -1286,30 +2379,56 @@
     "pt": [
       "de um lado para outro",
       "para cá e para lá"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de mal en pis",
     "pt": [
       "de mal a pior"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "de mieux en mieux",
     "pt": [
       "cada vez melhor"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de moins en moins",
     "pt": [
       "cada vez menos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de moment en moment",
     "pt": [
       "de quando em quando"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "frequencia",
+      "tempo_clima"
     ]
   },
   {
@@ -1317,12 +2436,24 @@
     "pt": [
       "igualmente",
       "o mesmo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de nos jours",
     "pt": [
       "hoje em dia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "formal"
     ]
   },
   {
@@ -1330,30 +2461,57 @@
     "pt": [
       "de novo",
       "novamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de part et d’autre",
     "pt": [
       "de ambos os lados"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "de pied en cap",
     "pt": [
       "dos pés à cabeça"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "de pire en pire",
     "pt": [
       "cada vez pior"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "de pire en pis",
     "pt": [
       "cada vez pior"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
@@ -1362,42 +2520,80 @@
       "a mais",
       "ademais",
       "além disso"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de plus en plus",
     "pt": [
       "cada vez mais"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de proche en proche",
     "pt": [
       "pouco a pouco"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "de sang froid",
     "pt": [
       "a sangue frio"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "de sang-froid",
     "pt": [
       "a sangue frio"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "de ses blanches mains",
     "pt": [
       "de próprio punho"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "de son propre chef",
     "pt": [
       "por iniciativa própria"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -1405,6 +2601,11 @@
     "pt": [
       "de monta",
       "de peso"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade"
     ]
   },
   {
@@ -1412,12 +2613,24 @@
     "pt": [
       "de tempos a tempos",
       "de vez em quando"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "horas_datas"
     ]
   },
   {
     "fr": "de temps à autre",
     "pt": [
       "vez ou outra"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "horas_datas"
     ]
   },
   {
@@ -1425,18 +2638,35 @@
     "pt": [
       "de qualquer forma",
       "de qualquer maneira"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de toute manière",
     "pt": [
       "de qualquer maneira"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "de tête",
     "pt": [
       "de cabeça"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "corpo_humano"
     ]
   },
   {
@@ -1444,6 +2674,11 @@
     "pt": [
       "em pé",
       "verticalmente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar"
     ]
   },
   {
@@ -1452,6 +2687,12 @@
       "ali dentro",
       "aí dentro",
       "lá dentro"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -1460,30 +2701,61 @@
       "de fora",
       "fora",
       "lá fora"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "delà",
     "pt": [
       "além"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "demain",
     "pt": [
       "amanhã"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "horas_datas",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "depuis",
     "pt": [
       "desde então"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "horas_datas",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "depuis les pieds jusqu’à la tête",
     "pt": [
       "dos pés à cabeça"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "emocoes",
+      "literario"
     ]
   },
   {
@@ -1491,6 +2763,12 @@
     "pt": [
       "de novo",
       "novamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
@@ -1499,18 +2777,36 @@
       "derradeiramente",
       "recentemente",
       "ultimamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "derrière",
     "pt": [
       "detrás"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "derrière les barreaux",
     "pt": [
       "atrás das grades"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "literario",
+      "formal"
     ]
   },
   {
@@ -1518,12 +2814,24 @@
     "pt": [
       "dos pés té à cabeça",
       "dos pés à cabeça"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "dessous",
     "pt": [
       "abaixo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -1533,42 +2841,82 @@
       "antes",
       "em lugar anterior",
       "frente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "diamétralement",
     "pt": [
       "diametralmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "dictatorialement",
     "pt": [
       "ditatorialmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "politica",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "difficilement",
     "pt": [
       "dificilmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "différemment",
     "pt": [
       "diversamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico"
     ]
   },
   {
     "fr": "dignement",
     "pt": [
       "dignamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "diplomatiquement",
     "pt": [
       "diplomaticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -1576,18 +2924,36 @@
     "pt": [
       "directamente",
       "diretamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "discrétionnairement",
     "pt": [
       "discricionariamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "negocios",
+      "direito"
     ]
   },
   {
     "fr": "distraitement",
     "pt": [
       "distraidamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -1597,42 +2963,80 @@
       "já",
       "portanto",
       "tão"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "dorénavant",
     "pt": [
       "doravante"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "conectores"
     ]
   },
   {
     "fr": "doublement",
     "pt": [
       "dobradamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "doucement",
     "pt": [
       "docemente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "douloureusement",
     "pt": [
       "dolorosamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
     "fr": "douteusement",
     "pt": [
       "duvidosamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
     "fr": "drastiquement",
     "pt": [
       "drasticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "gramatica_base"
     ]
   },
   {
@@ -1642,18 +3046,36 @@
       "direto",
       "em linha reta",
       "reto"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "direcoes",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "droitement",
     "pt": [
       "direitamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "direcoes",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "du coq à l’âne",
     "pt": [
       "saltar de um assunto para outro"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -1665,42 +3087,81 @@
       "e aí",
       "então",
       "por conseguinte"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "informal",
+      "conectores"
     ]
   },
   {
     "fr": "du diable Vauvert",
     "pt": [
       "do cafundó do Judas"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal",
+      "historia"
     ]
   },
   {
     "fr": "du fil à retordre",
     "pt": [
       "um trabalhão"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "du fleuve à la mer",
     "pt": [
       "do rio ao mar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "du jour au lendemain",
     "pt": [
       "da noite para o dia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tempo_clima",
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "du premier coup",
     "pt": [
       "de primeira"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "du tout au tout",
     "pt": [
       "completamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -1712,6 +3173,12 @@
       "e aí",
       "então",
       "por conseguinte"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "informal",
+      "conectores"
     ]
   },
   {
@@ -1719,12 +3186,23 @@
     "pt": [
       "duradouramente",
       "duravelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "durement",
     "pt": [
       "duramente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -1732,24 +3210,46 @@
     "pt": [
       "desde então",
       "desde logo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "dès que possible",
     "pt": [
       "o mais rápido possível"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "défavorablement",
     "pt": [
       "desfavoravelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "définitivement",
     "pt": [
       "definitivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
@@ -1757,6 +3257,12 @@
     "pt": [
       "já",
       "mesmo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
@@ -1764,30 +3270,57 @@
     "pt": [
       "deliberadamente",
       "propositadamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "délicatement",
     "pt": [
       "delicadamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "délicieusement",
     "pt": [
       "deliciosamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "comida",
+      "bebida",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "démocratiquement",
     "pt": [
       "democraticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "politica",
+      "formal"
     ]
   },
   {
     "fr": "désagréablement",
     "pt": [
       "desagradavelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -1797,12 +3330,23 @@
       "daqui em diante",
       "de agora em diante",
       "doravante"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "dûment",
     "pt": [
       "devidamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "direito"
     ]
   },
   {
@@ -1811,18 +3355,33 @@
       "ademais",
       "aliás",
       "além disso"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "d’arrache-pied",
     "pt": [
       "sem parar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "d’autant plus",
     "pt": [
       "ainda mais"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal"
     ]
   },
   {
@@ -1830,6 +3389,11 @@
     "pt": [
       "por acaso",
       "porventura"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -1837,6 +3401,11 @@
     "pt": [
       "de cara",
       "logo de saída"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -1844,6 +3413,11 @@
     "pt": [
       "de cara",
       "logo de saída"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -1851,6 +3425,13 @@
     "pt": [
       "logo de cara",
       "logo de saída"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
@@ -1860,24 +3441,48 @@
       "de ordinário",
       "normalmente",
       "usualmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "d’homme à homme",
     "pt": [
       "de homem para homem"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "d’ici là",
     "pt": [
       "até lá"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tempo_clima",
+      "espaco_lugar",
+      "conectores"
     ]
   },
   {
     "fr": "d’office",
     "pt": [
       "normalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "frequencia",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -1888,66 +3493,123 @@
       "de ora em adiante",
       "desde já",
       "doravante"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "tempo_clima",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "d’où",
     "pt": [
       "donde"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "d’un autre côté",
     "pt": [
       "por outro lado"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "d’un coup",
     "pt": [
       "de um golpe"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "d’un seul tenant",
     "pt": [
       "de uma só vez"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "d’une manière ou d’une autre",
     "pt": [
       "de um jeito ou de outro"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "d’une traite",
     "pt": [
       "de uma vez só"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "d’égal à égal",
     "pt": [
       "de igual pra igual"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "effectivement",
     "pt": [
       "efectivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "efficacement",
     "pt": [
       "eficazmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "corporativo"
     ]
   },
   {
     "fr": "emphatiquement",
     "pt": [
       "enfaticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "formal"
     ]
   },
   {
@@ -1957,12 +3619,23 @@
       "prévio",
       "rio acima",
       "água acima"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "ciencia",
+      "formal"
     ]
   },
   {
     "fr": "en arrière",
     "pt": [
       "atrás"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -1971,6 +3644,12 @@
       "a jusante",
       "rio abaixo",
       "água abaixo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "natureza",
+      "formal"
     ]
   },
   {
@@ -1978,6 +3657,12 @@
     "pt": [
       "a tiracolo",
       "à bandoleira"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "natureza",
+      "literario",
+      "formal"
     ]
   },
   {
@@ -1986,66 +3671,130 @@
       "a meio mastro",
       "a meio-pau",
       "à meia-haste"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en bloc",
     "pt": [
       "em bloco"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en boucle",
     "pt": [
       "em loop"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tecnologia",
+      "internet",
+      "musica_cinema",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en bref",
     "pt": [
       "em resumo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en cachette",
     "pt": [
       "às escondidas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "en ce temps-là",
     "pt": [
       "naquele tempo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "historia",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en cette occurrence",
     "pt": [
       "neste caso"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "conectores"
     ]
   },
   {
     "fr": "en chien de fusil",
     "pt": [
       "em posição fetal"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "en chœur",
     "pt": [
       "em coro"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "musica_cinema",
+      "arte_cultura",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en connaissance de cause",
     "pt": [
       "com conhecimento de causa"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "direito"
     ]
   },
   {
     "fr": "en conserve",
     "pt": [
       "enlatado"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "comida",
+      "compras",
+      "dia_a_dia"
     ]
   },
   {
@@ -2055,42 +3804,82 @@
       "fora da faixa",
       "fora da norma",
       "fora dos trilhos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en dessous",
     "pt": [
       "embaixo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en diligence",
     "pt": [
       "com diligência"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en direct",
     "pt": [
       "ao vivo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tecnologia",
+      "internet",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en désespoir de cause",
     "pt": [
       "em desespero de causa"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "en d’autres termes",
     "pt": [
       "em outras palavras"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en effet",
     "pt": [
       "de fato"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2098,24 +3887,46 @@
     "pt": [
       "de facto",
       "na verdade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en faveur de",
     "pt": [
       "em prol de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "politica"
     ]
   },
   {
     "fr": "en fin de compte",
     "pt": [
       "no final das contas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en force",
     "pt": [
       "à força"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2123,6 +3934,12 @@
     "pt": [
       "de forma geral",
       "em geral"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -2130,12 +3947,22 @@
     "pt": [
       "em cima",
       "no alto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en jeu",
     "pt": [
       "em jogo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2146,24 +3973,46 @@
       "em linha com",
       "na linha",
       "on-line"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "internet"
     ]
   },
   {
     "fr": "en l’air",
     "pt": [
       "no alto"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en l’occurrence",
     "pt": [
       "neste caso"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "en masse",
     "pt": [
       "em massa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2172,12 +4021,24 @@
       "agora",
       "ao mesmo tempo",
       "por outro lado"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "en nature",
     "pt": [
       "em natura"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "negocios",
+      "dia_a_dia"
     ]
   },
   {
@@ -2185,42 +4046,79 @@
     "pt": [
       "ademais",
       "além disso"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "en personne",
     "pt": [
       "pessoalmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "en pile",
     "pt": [
       "muito, bastante"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en plein air",
     "pt": [
       "ao ar livre"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "natureza",
+      "lazer",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en plein dans le mille",
     "pt": [
       "na mosca"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "en plein jour",
     "pt": [
       "à luz do dia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tempo_clima",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en pratique",
     "pt": [
       "na prática"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2230,24 +4128,46 @@
       "presencial",
       "um diante do outro",
       "uma diante da outra"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en public",
     "pt": [
       "em público"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "en retard",
     "pt": [
       "atrasado"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "rotina",
+      "horas_datas"
     ]
   },
   {
     "fr": "en somme",
     "pt": [
       "em suma"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "academico"
     ]
   },
   {
@@ -2255,18 +4175,35 @@
     "pt": [
       "em seu íntimo",
       "intimamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes",
+      "formal"
     ]
   },
   {
     "fr": "en tapinois",
     "pt": [
       "tapinochar"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "informal",
+      "giria"
     ]
   },
   {
     "fr": "en tous sens",
     "pt": [
       "de qualquer jeito"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -2274,6 +4211,11 @@
     "pt": [
       "enquanto a galinha lambe a orelha",
       "enquanto o diabo esfrega um olho"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
@@ -2281,12 +4223,23 @@
     "pt": [
       "debalde",
       "em vão"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "en écharpe",
     "pt": [
       "de lado"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "aparencia",
+      "roupas"
     ]
   },
   {
@@ -2294,6 +4247,12 @@
     "pt": [
       "ainda",
       "de novo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
@@ -2301,24 +4260,45 @@
     "pt": [
       "ainda bem",
       "por sorte"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "ennuyeusement",
     "pt": [
       "enfadonhamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "ensemble",
     "pt": [
       "junto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "ensuit",
     "pt": [
       "em seguida"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
@@ -2328,6 +4308,12 @@
       "depois",
       "em seguida",
       "logo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
@@ -2336,30 +4322,56 @@
       "absolutamente",
       "completamente",
       "totalmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "entre autres",
     "pt": [
       "entre outros"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "entre guillemets",
     "pt": [
       "entre aspas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "entre la vie et la mort",
     "pt": [
       "entre a vida e a morte"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "entre le cœur et la raison",
     "pt": [
       "entre o coração e a razão"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
@@ -2367,12 +4379,24 @@
     "pt": [
       "entre a cruz e a espada",
       "entre a espada e a parede"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes",
+      "formal"
     ]
   },
   {
     "fr": "entre parenthèses",
     "pt": [
       "incidentalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -2381,18 +4405,36 @@
       "a sós",
       "cara a cara",
       "em particular"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "informal",
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "entre-temps",
     "pt": [
       "entrementes"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "tempo_clima",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "envers et contre tout",
     "pt": [
       "contra tudo e contra todos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes"
     ]
   },
   {
@@ -2401,30 +4443,60 @@
       "aproximadamente",
       "cerca de",
       "perto de"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "erronément",
     "pt": [
       "erroneamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "essentiellement",
     "pt": [
       "essencialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "esthétiquement",
     "pt": [
       "esteticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "arte_cultura",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "et al.",
     "pt": [
       "et al."
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -2434,12 +4506,24 @@
       "e os outros",
       "et cetera",
       "etc."
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "et des poussières",
     "pt": [
       "e uns quebrados"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
@@ -2447,30 +4531,60 @@
     "pt": [
       "menos ainda",
       "muito menos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "et plus si affinités",
     "pt": [
       "e talvez mais"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "et pour cause",
     "pt": [
       "e com razão"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "ethniquement",
     "pt": [
       "etnicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal",
+      "ciencia"
     ]
   },
   {
     "fr": "euphoniquement",
     "pt": [
       "eufónicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "arte_cultura",
+      "academico",
+      "literario"
     ]
   },
   {
@@ -2478,6 +4592,12 @@
     "pt": [
       "com igual mérito",
       "em igualdade de direitos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "direito",
+      "formal",
+      "academico"
     ]
   },
   {
@@ -2485,42 +4605,82 @@
     "pt": [
       "por dever do cargo",
       "por obrigação"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "direito",
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "exactement",
     "pt": [
       "exatamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "excellemment",
     "pt": [
       "excelentemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "excessivement",
     "pt": [
       "excessivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "exclusivement",
     "pt": [
       "exclusivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "explosivement",
     "pt": [
       "explosivamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "natureza",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "expressément",
     "pt": [
       "expressamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -2528,12 +4688,23 @@
     "pt": [
       "de propósito",
       "propositalmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "extraordinairement",
     "pt": [
       "extraordinariamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -2541,102 +4712,198 @@
     "pt": [
       "extremamente",
       "mais"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "fabuleusement",
     "pt": [
       "fabulosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "face à face",
     "pt": [
       "cara a cara"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "facilement",
     "pt": [
       "facilmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "facultativement",
     "pt": [
       "facultativamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "facétieusement",
     "pt": [
       "facetamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "personalidade",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "familialement",
     "pt": [
       "familiarmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "familia",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "familièrement",
     "pt": [
       "familiarmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "familia",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "fanatiquement",
     "pt": [
       "fanaticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "farpaitement",
     "pt": [
       "ferpeitamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "fastidieusement",
     "pt": [
       "fastidiosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "favorablement",
     "pt": [
       "favoravelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "fermement",
     "pt": [
       "firmemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "fertilement",
     "pt": [
       "fertilmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "natureza",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "fervemment",
     "pt": [
       "fervorosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "emocoes",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "festivement",
     "pt": [
       "festivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "lazer",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "filialement",
     "pt": [
       "filialmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "familia",
+      "corporativo",
+      "formal"
     ]
   },
   {
@@ -2646,54 +4913,104 @@
       "em fim",
       "finalmente",
       "por fim"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "financièrement",
     "pt": [
       "financeiramente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "financas",
+      "corporativo",
+      "negocios"
     ]
   },
   {
     "fr": "finement",
     "pt": [
       "finamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "comida",
+      "arte_cultura",
+      "literario"
     ]
   },
   {
     "fr": "fiscalement",
     "pt": [
       "fiscalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "financas",
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "fixement",
     "pt": [
       "fixamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia"
     ]
   },
   {
     "fr": "follement",
     "pt": [
       "enlouquecidamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "fondamentalement",
     "pt": [
       "fundamentalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "formellement",
     "pt": [
       "formalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "negocios"
     ]
   },
   {
     "fr": "fortement",
     "pt": [
       "fortemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
@@ -2701,24 +5018,45 @@
     "pt": [
       "fodido por fodido, truco",
       "o que é um peito quando se está cagado"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "giria",
+      "informal",
+      "ofensivo"
     ]
   },
   {
     "fr": "fragilement",
     "pt": [
       "fragilmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario"
     ]
   },
   {
     "fr": "franc",
     "pt": [
       "francamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "franc de port",
     "pt": [
       "postagem grátis"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "compras",
+      "transporte",
+      "dia_a_dia"
     ]
   },
   {
@@ -2727,6 +5065,11 @@
       "abertamente",
       "francamente",
       "sinceramente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
@@ -2734,12 +5077,22 @@
     "pt": [
       "com porte pago",
       "franqueado"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "transporte",
+      "negocios"
     ]
   },
   {
     "fr": "françaisement",
     "pt": [
       "francesamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -2747,18 +5100,33 @@
     "pt": [
       "frescamente",
       "recentemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "tempo_clima"
     ]
   },
   {
     "fr": "froid",
     "pt": [
       "frio"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "tempo_clima"
     ]
   },
   {
     "fr": "frontalement",
     "pt": [
       "frontalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -2768,138 +5136,254 @@
       "frequentemente",
       "freqüentemente",
       "muitas vezes"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "funestement",
     "pt": [
       "funestamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "furieusement",
     "pt": [
       "furiosamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes"
     ]
   },
   {
     "fr": "futilement",
     "pt": [
       "futilmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "fécondement",
     "pt": [
       "fecundamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "ciencia"
     ]
   },
   {
     "fr": "félinement",
     "pt": [
       "felinamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario"
     ]
   },
   {
     "fr": "fémininement",
     "pt": [
       "femininamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "formal"
     ]
   },
   {
     "fr": "férocement",
     "pt": [
       "ferozmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "personalidade"
     ]
   },
   {
     "fr": "galamment",
     "pt": [
       "galantemente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "gentiment",
     "pt": [
       "gentilmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "personalidade"
     ]
   },
   {
     "fr": "gigantesquement",
     "pt": [
       "gigantescamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "globalement",
     "pt": [
       "globalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "academico"
     ]
   },
   {
     "fr": "glorieusement",
     "pt": [
       "gloriosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "gloutonnement",
     "pt": [
       "glotonamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "comida"
     ]
   },
   {
     "fr": "goutte à goutte",
     "pt": [
       "gota à gota"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "gracieusement",
     "pt": [
       "graciosamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "arte_cultura",
+      "formal"
     ]
   },
   {
     "fr": "gracilement",
     "pt": [
       "gracilmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario"
     ]
   },
   {
     "fr": "grammaticalement",
     "pt": [
       "gramaticalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico"
     ]
   },
   {
     "fr": "grandement",
     "pt": [
       "grandemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "grandiosement",
     "pt": [
       "grandiosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "arte_cultura"
     ]
   },
   {
     "fr": "gravement",
     "pt": [
       "gravemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "saude",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "grièvement",
     "pt": [
       "gravemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "grossièrement",
     "pt": [
       "grosseiramente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -2907,6 +5391,12 @@
     "pt": [
       "aproximadamente",
       "grosso modo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -2916,138 +5406,269 @@
       "nada",
       "pouco",
       "quase nada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "gyroscopiquement",
     "pt": [
       "giroscopicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "tecnologia",
+      "formal"
     ]
   },
   {
     "fr": "généralement",
     "pt": [
       "geralmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "rotina"
     ]
   },
   {
     "fr": "généreusement",
     "pt": [
       "generosamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "génériquement",
     "pt": [
       "genericamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "géologiquement",
     "pt": [
       "geologicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "géométriquement",
     "pt": [
       "geometricamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "géophysiquement",
     "pt": [
       "geofísicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "habilement",
     "pt": [
       "habilmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "habituellement",
     "pt": [
       "habitualmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia",
+      "rotina"
     ]
   },
   {
     "fr": "harmonieusement",
     "pt": [
       "harmoniosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "arte_cultura"
     ]
   },
   {
     "fr": "hebdomadairement",
     "pt": [
       "semanalmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "horas_datas",
+      "rotina"
     ]
   },
   {
     "fr": "herméneutiquement",
     "pt": [
       "hermeneuticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "hermétiquement",
     "pt": [
       "hermeticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "heureusement",
     "pt": [
       "felizmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "hier",
     "pt": [
       "ontem"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "homosexuellement",
     "pt": [
       "homossexualmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "personalidade",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "honnêtement",
     "pt": [
       "honestamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "honorablement",
     "pt": [
       "honradamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "personalidade"
     ]
   },
   {
     "fr": "horizontalement",
     "pt": [
       "horizontalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "formal"
     ]
   },
   {
     "fr": "horresco referens",
     "pt": [
       "tremo só de mencionar"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "horriblement",
     "pt": [
       "horrendamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "hors de prix",
     "pt": [
       "caríssimo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "compras",
+      "financas",
+      "dia_a_dia"
     ]
   },
   {
@@ -3057,48 +5678,92 @@
       "fora da faixa",
       "fora da norma",
       "fora dos trilhos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "humainement",
     "pt": [
       "humanamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "humanitairement",
     "pt": [
       "humanitariamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "humidement",
     "pt": [
       "humidamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "formal"
     ]
   },
   {
     "fr": "hygiéniquement",
     "pt": [
       "higienicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "saude",
+      "ciencia",
+      "formal"
     ]
   },
   {
     "fr": "hypocritement",
     "pt": [
       "hipocritamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "personalidade",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "héroïquement",
     "pt": [
       "heroicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "hétérosexuellement",
     "pt": [
       "heterossexualmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "personalidade",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -3106,30 +5771,58 @@
     "pt": [
       "aqui",
       "cá"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ici et là",
     "pt": [
       "aqui e alí"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "identiquement",
     "pt": [
       "identicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "idiotement",
     "pt": [
       "idiotamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes"
     ]
   },
   {
     "fr": "ignoramment",
     "pt": [
       "ignorantemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -3140,36 +5833,68 @@
       "imediatamente",
       "logo",
       "sem demora"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "informal",
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "illusoirement",
     "pt": [
       "ilusoriamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "immanquablement",
     "pt": [
       "inevitavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "immensément",
     "pt": [
       "imensamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "emocoes"
     ]
   },
   {
     "fr": "imminemment",
     "pt": [
       "iminentemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "immortellement",
     "pt": [
       "imortalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -3180,60 +5905,111 @@
       "imediatamente",
       "logo",
       "sem demora"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "imperméablement",
     "pt": [
       "impermeavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "improprement",
     "pt": [
       "impropriamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "imprécisément",
     "pt": [
       "imprecisamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "imprévisiblement",
     "pt": [
       "imprevisivelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "impérialement",
     "pt": [
       "imperialmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "incorrectement",
     "pt": [
       "incorrectamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "indiscriminément",
     "pt": [
       "indiscriminadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "industriellement",
     "pt": [
       "industrialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "inespérément",
     "pt": [
       "inesperadamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -3241,96 +6017,192 @@
     "pt": [
       "inexactamente",
       "inexatamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "infatigablement",
     "pt": [
       "infatigavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "infiniment",
     "pt": [
       "infinitamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "frequencia",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "inflexiblement",
     "pt": [
       "inflexivelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "personalidade",
+      "corporativo",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "inhabituellement",
     "pt": [
       "inabitualmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "inintentionnellement",
     "pt": [
       "involuntariamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "inquiètement",
     "pt": [
       "inquietamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "insuffisamment",
     "pt": [
       "insuficientemente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "intentionnellement",
     "pt": [
       "intencionalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "interminablement",
     "pt": [
       "interminavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "frequencia"
     ]
   },
   {
     "fr": "internationalement",
     "pt": [
       "internacionalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "gramatica_base"
     ]
   },
   {
     "fr": "intrinsèquement",
     "pt": [
       "intrinsecamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "inutilement",
     "pt": [
       "desnecessariamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "inégalement",
     "pt": [
       "desigualmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "inévitablement",
     "pt": [
       "inevitavelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "islamiquement",
     "pt": [
       "islamicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "religioso",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -3338,12 +6210,24 @@
     "pt": [
       "igualmente",
       "também"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "itérativement",
     "pt": [
       "iterativamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "tecnologia",
+      "academico"
     ]
   },
   {
@@ -3353,6 +6237,12 @@
       "outrora",
       "um dia",
       "uma vez"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "historia"
     ]
   },
   {
@@ -3361,24 +6251,48 @@
       "em tempo algum",
       "jamais",
       "nunca"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jamais de la vie",
     "pt": [
       "nunca na minha vida"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jambes par-dessus tête",
     "pt": [
       "de pernas para o ar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corpo_humano",
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "joliment",
     "pt": [
       "linda mesma"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "aparencia",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
@@ -3386,48 +6300,100 @@
     "pt": [
       "dia a dia",
       "diáriamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "rotina",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusque-là",
     "pt": [
       "até então"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusqu’alors",
     "pt": [
       "até então"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
     "fr": "jusqu’aux larmes",
     "pt": [
       "até as lágrimas"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "jusqu’ici",
     "pt": [
       "até aqui"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusqu’à",
     "pt": [
       "até mesmo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusqu’à nouvel ordre",
     "pt": [
       "até nova ordem"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "jusqu’à preuve du contraire",
     "pt": [
       "até prova em contrário"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -3435,6 +6401,13 @@
     "pt": [
       "até agora",
       "até este momento"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
@@ -3444,18 +6417,37 @@
       "justamente",
       "neste instante",
       "precisamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la plupart du temps",
     "pt": [
       "na maioria das vezes"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la queue entre les jambes",
     "pt": [
       "meter o rabo entre as pernas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "giria",
+      "informal"
     ]
   },
   {
@@ -3463,54 +6455,105 @@
     "pt": [
       "cabisbaixo",
       "de cabeça baixa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la tête en bas",
     "pt": [
       "de cabeça para baixo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la tête haute",
     "pt": [
       "de cabeça erguida"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la tête la première",
     "pt": [
       "de cabeça"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
     "fr": "lato sensu",
     "pt": [
       "em sentido amplo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "le bec dans l’eau",
     "pt": [
       "a ver navios"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "giria",
+      "informal"
     ]
   },
   {
     "fr": "lentement",
     "pt": [
       "devagar"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "les bras ballants",
     "pt": [
       "de mãos abanando"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "les doigts dans le nez",
     "pt": [
       "com uma mão nas costas"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "informal",
+      "giria",
+      "dia_a_dia"
     ]
   },
   {
@@ -3518,12 +6561,23 @@
     "pt": [
       "de mãos abanando",
       "de mãos vazias"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade"
     ]
   },
   {
     "fr": "librement",
     "pt": [
       "livremente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3531,6 +6585,11 @@
     "pt": [
       "literalmente",
       "palavra por palavra"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3538,6 +6597,12 @@
     "pt": [
       "fora",
       "longe"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3546,42 +6611,84 @@
       "longe disso",
       "nem de perto",
       "nem um pouco"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "longtemps",
     "pt": [
       "por muito tempo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "longuement",
     "pt": [
       "longamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "lourdement",
     "pt": [
       "dificilmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "lucrativement",
     "pt": [
       "lucrativamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "negocios",
+      "financas",
+      "corporativo",
+      "gramatica_base"
     ]
   },
   {
     "fr": "ludiquement",
     "pt": [
       "ludicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "lazer",
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "lumineusement",
     "pt": [
       "luminosamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
@@ -3597,6 +6704,12 @@
       "naquele",
       "nesse",
       "nesses"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3607,6 +6720,12 @@
       "lá embaixo",
       "lá fora",
       "lá longe"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3614,6 +6733,12 @@
     "pt": [
       "aí dentro",
       "lá dentro"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3624,24 +6749,47 @@
       "nisto",
       "sobre isso",
       "sobre isto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "l’air de rien",
     "pt": [
       "com quem não quer nada"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "informal"
     ]
   },
   {
     "fr": "l’année où les figues mûriront en janvier",
     "pt": [
       "no dia de são Nunca"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "l’un l’autre",
     "pt": [
       "um ao outro"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -3650,18 +6798,34 @@
       "agora",
       "atualmente",
       "doravante"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "maladivement",
     "pt": [
       "doentiamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "saude",
+      "literario"
     ]
   },
   {
     "fr": "malgré tout",
     "pt": [
       "apesar de tudo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -3670,108 +6834,205 @@
       "desgraçadamente",
       "infelizmente",
       "lamentavelmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "manifestement",
     "pt": [
       "manifestamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "marre",
     "pt": [
       "basta"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "informal",
+      "giria"
     ]
   },
   {
     "fr": "mensuellement",
     "pt": [
       "mensalmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "corporativo",
+      "financas",
+      "horas_datas"
     ]
   },
   {
     "fr": "mine de rien",
     "pt": [
       "pois"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "misanthropiquement",
     "pt": [
       "misantropicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "personalidade",
+      "literario"
     ]
   },
   {
     "fr": "moins",
     "pt": [
       "menos"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "mondialement",
     "pt": [
       "mundialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "moralement",
     "pt": [
       "moralmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "mordicus",
     "pt": [
       "obstinadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "mortellement",
     "pt": [
       "mortalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "moult",
     "pt": [
       "muito"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "mutuellement",
     "pt": [
       "mutuamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "mythologiquement",
     "pt": [
       "mitologicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "arte_cultura",
+      "literario"
     ]
   },
   {
     "fr": "météorologiquement",
     "pt": [
       "meteorologicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "tempo_clima",
+      "literario"
     ]
   },
   {
     "fr": "même",
     "pt": [
       "mesmo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "mûrement",
     "pt": [
       "maduramente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "comida",
+      "literario"
     ]
   },
   {
     "fr": "nasalement",
     "pt": [
       "nasalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario"
     ]
   },
   {
@@ -3780,36 +7041,66 @@
       "compreensivelmente",
       "de certo",
       "naturalmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "neutrement",
     "pt": [
       "neutralmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "ni peu ni prou",
     "pt": [
       "nem nem menos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "ni plus ni moins",
     "pt": [
       "nem mais nem menos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "quantidade"
     ]
   },
   {
     "fr": "noir sur blanc",
     "pt": [
       "preto no branco"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "non",
     "pt": [
       "não"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3817,6 +7108,11 @@
     "pt": [
       "não mais",
       "tampouco"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3824,12 +7120,22 @@
     "pt": [
       "não somente",
       "não só"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "normalement",
     "pt": [
       "normalmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -3837,12 +7143,23 @@
     "pt": [
       "notadamente",
       "notavelmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "nulle part",
     "pt": [
       "lugar algum"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar"
     ]
   },
   {
@@ -3851,12 +7168,23 @@
       "apesar disso",
       "entretanto",
       "não obstante"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "n’importe quand",
     "pt": [
       "a qualquer momento"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "horas_datas"
     ]
   },
   {
@@ -3864,24 +7192,48 @@
     "pt": [
       "objectivamente",
       "objetivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "officiellement",
     "pt": [
       "oficialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "officieusement",
     "pt": [
       "oficiosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "corporativo"
     ]
   },
   {
     "fr": "opulemment",
     "pt": [
       "opulentamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "formal"
     ]
   },
   {
@@ -3890,18 +7242,36 @@
       "geralmente",
       "habitualmente",
       "usualmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "ostensiblement",
     "pt": [
       "ostensivamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "ou pas",
     "pt": [
       "ou então não"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -3910,6 +7280,11 @@
       "bem",
       "sim",
       "é"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -3917,18 +7292,36 @@
     "pt": [
       "abertamente",
       "francamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "où",
     "pt": [
       "onde"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "p. ex.",
     "pt": [
       "p. ex."
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "academico",
+      "formal"
     ]
   },
   {
@@ -3937,12 +7330,22 @@
       "calmamente",
       "serenamente",
       "tranqüilamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "par accroc",
     "pt": [
       "por acaso"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -3950,6 +7353,12 @@
     "pt": [
       "ademais",
       "além do mais"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "academico"
     ]
   },
   {
@@ -3957,6 +7366,11 @@
     "pt": [
       "ao contrário",
       "por outro lado"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -3964,54 +7378,101 @@
     "pt": [
       "de cor",
       "de memória"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "escola"
     ]
   },
   {
     "fr": "par définition",
     "pt": [
       "por definição"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal",
+      "ciencia"
     ]
   },
   {
     "fr": "par endroits",
     "pt": [
       "aqui e ali"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
     "fr": "par erreur",
     "pt": [
       "por engano"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "par exemple",
     "pt": [
       "por exemplo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "par extension",
     "pt": [
       "por extensão"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal",
+      "ciencia"
     ]
   },
   {
     "fr": "par hasard",
     "pt": [
       "por acaso"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "par la grâce de Dieu",
     "pt": [
       "pela graça de Deus"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "religioso",
+      "literario"
     ]
   },
   {
     "fr": "par le menu",
     "pt": [
       "tin tin por tin tin"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -4019,12 +7480,23 @@
     "pt": [
       "antigamente",
       "no passado"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "historia",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "par le temps qui court",
     "pt": [
       "nos dias que correm"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -4032,18 +7504,35 @@
     "pt": [
       "por aí",
       "por là"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "direcoes"
     ]
   },
   {
     "fr": "par là-dessus",
     "pt": [
       "ainda por cima"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "par monts et par vaux",
     "pt": [
       "por terra, mar e ar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -4051,6 +7540,12 @@
     "pt": [
       "por definição",
       "por naturaleza"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal",
+      "ciencia"
     ]
   },
   {
@@ -4058,18 +7553,34 @@
     "pt": [
       "por conseguinte",
       "portanto"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "par terre",
     "pt": [
       "no chão"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "par-dessus le marché",
     "pt": [
       "ainda por cima"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -4077,12 +7588,22 @@
     "pt": [
       "acima de tudo",
       "sobretudo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "paradoxalement",
     "pt": [
       "paradoxalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
@@ -4090,18 +7611,32 @@
     "pt": [
       "idem",
       "igualmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "parfaitement",
     "pt": [
       "perfeitamente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia"
     ]
   },
   {
     "fr": "parfois",
     "pt": [
       "às vezes"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
@@ -4110,6 +7645,11 @@
       "em separado",
       "principalmente",
       "à parte"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -4117,18 +7657,33 @@
     "pt": [
       "em toda a parte",
       "em todo o lugar"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pas",
     "pt": [
       "não"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pas encore",
     "pt": [
       "ainda não"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
@@ -4138,30 +7693,58 @@
       "basta",
       "bastante",
       "chega"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "pendant ce temps",
     "pt": [
       "por enquanto"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "peu",
     "pt": [
       "pouco"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "peu ou prou",
     "pt": [
       "mais ou menos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "informal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "peu s’en faut",
     "pt": [
       "quase"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -4169,6 +7752,12 @@
     "pt": [
       "aos poucos",
       "pouco a pouco"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
@@ -4176,36 +7765,70 @@
     "pt": [
       "pode ser",
       "talvez"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "philosophiquement",
     "pt": [
       "filosoficamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "photographiquement",
     "pt": [
       "fotograficamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal",
+      "ciencia"
     ]
   },
   {
     "fr": "physiquement",
     "pt": [
       "fisicamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "saude",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pire",
     "pt": [
       "pior"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "pleinement",
     "pt": [
       "plenamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -4213,18 +7836,36 @@
     "pt": [
       "mais",
       "o mais"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "plus avant",
     "pt": [
       "mais a fundo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "plus ou moins",
     "pt": [
       "mais ou menos"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
@@ -4233,60 +7874,114 @@
       "em vez de",
       "preferivelmente a",
       "um tanto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pompeusement",
     "pt": [
       "pomposamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "positivement",
     "pt": [
       "positivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "posément",
     "pt": [
       "pausadamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pour ainsi dire",
     "pt": [
       "por assim dizer"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "pour commencer",
     "pt": [
       "para começo de conversa"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pour de bon",
     "pt": [
       "para sempre"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pour la plupart",
     "pt": [
       "na maioria"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pour la première fois",
     "pt": [
       "pela primeira vez"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pour l’amour de Dieu",
     "pt": [
       "pelo amor de Deus"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "informal"
     ]
   },
   {
@@ -4295,6 +7990,13 @@
       "por agora",
       "por enquanto",
       "por ora"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
@@ -4302,12 +8004,24 @@
     "pt": [
       "por nada no mundo",
       "por neste mundo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "informal"
     ]
   },
   {
     "fr": "pour toujours",
     "pt": [
       "para sempre"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "gramatica_base"
     ]
   },
   {
@@ -4315,6 +8029,12 @@
     "pt": [
       "por que",
       "por que causa"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -4324,12 +8044,23 @@
       "entretanto",
       "porém",
       "todavia"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "pratiquement",
     "pt": [
       "pràticamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -4337,6 +8068,12 @@
     "pt": [
       "em primeiro lugar",
       "primeiramente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
@@ -4345,18 +8082,34 @@
       "perto de",
       "por pouco",
       "quase"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "presque partout",
     "pt": [
       "quase em todo o lado"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "presque sûrement",
     "pt": [
       "quase certamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -4365,12 +8118,24 @@
       "em especial",
       "principalmente",
       "sobretudo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "prioritairement",
     "pt": [
       "prioritariamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
@@ -4378,60 +8143,122 @@
     "pt": [
       "por enquanto",
       "temporariamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "probablement",
     "pt": [
       "provavelmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "prochainement",
     "pt": [
       "em breve"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "gramatica_base"
     ]
   },
   {
     "fr": "professionnellement",
     "pt": [
       "profissionalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "profissoes",
+      "formal"
     ]
   },
   {
     "fr": "programmatiquement",
     "pt": [
       "programaticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "tecnologia",
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "promiscuement",
     "pt": [
       "promiscuamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "adulto",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "promiscûment",
     "pt": [
       "promiscuamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "adulto",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "promptement",
     "pt": [
       "prontamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "prophétiquement",
     "pt": [
       "profeticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "religioso",
+      "formal"
     ]
   },
   {
     "fr": "proportion gardée",
     "pt": [
       "guardadas as devidas proporções"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "academico",
+      "literario"
     ]
   },
   {
@@ -4445,12 +8272,25 @@
       "exactamente",
       "exatamente",
       "justamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "prorata temporis",
     "pt": [
       "proporcional ao tempo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "academico",
+      "negocios",
+      "direito"
     ]
   },
   {
@@ -4459,6 +8299,12 @@
       "juntamente",
       "junto",
       "perto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
@@ -4468,24 +8314,47 @@
       "justamente",
       "pontualmente",
       "precisamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "prématurément",
     "pt": [
       "prematuramente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "pseudonymement",
     "pt": [
       "pseudonimamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "psychiatriquement",
     "pt": [
       "psiquiatricamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "saude",
+      "formal",
+      "academico"
     ]
   },
   {
@@ -4494,12 +8363,23 @@
       "aí",
       "depois",
       "então"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "purement et simplement",
     "pt": [
       "pura e simplesmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -4507,30 +8387,60 @@
     "pt": [
       "dificilmente",
       "penosamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
     "fr": "quand",
     "pt": [
       "quando"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base",
+      "horas_datas"
     ]
   },
   {
     "fr": "quand les poules auront des dents",
     "pt": [
       "quando os porcos voarem"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "informal",
+      "giria"
     ]
   },
   {
     "fr": "quand même",
     "pt": [
       "mesmo assim"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "quasi",
     "pt": [
       "quase"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -4538,18 +8448,35 @@
     "pt": [
       "praticamente",
       "quase"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "quatre sous",
     "pt": [
       "de pouco valor"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "financas"
     ]
   },
   {
     "fr": "quatre trente sous pour une piastre",
     "pt": [
       "seis por meia dúzia"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "informal",
+      "giria",
+      "literario"
     ]
   },
   {
@@ -4558,6 +8485,11 @@
       "algures",
       "alhures",
       "por aí"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -4565,6 +8497,12 @@
     "pt": [
       "até certo ponto",
       "um tanto"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "quantidade",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -4572,18 +8510,34 @@
     "pt": [
       "por vezes",
       "às vezes"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "qui sait",
     "pt": [
       "quem sabe"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "quoi qu’il en coûte",
     "pt": [
       "custe o que custar"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -4591,18 +8545,34 @@
     "pt": [
       "dia a dia",
       "diáriamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "rotina",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "qu’on dit",
     "pt": [
       "pelo que dizem"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "radioactivement",
     "pt": [
       "radioactivamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "formal"
     ]
   },
   {
@@ -4611,12 +8581,22 @@
       "depressa",
       "rapidamente",
       "superficialmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "transporte"
     ]
   },
   {
     "fr": "rarement",
     "pt": [
       "raramente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
@@ -4625,24 +8605,46 @@
       "agora",
       "imediatamente",
       "ora"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "frequencia",
+      "literario"
     ]
   },
   {
     "fr": "rationnellement",
     "pt": [
       "racionalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "recta",
     "pt": [
       "pontualmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "frequencia",
+      "literario"
     ]
   },
   {
     "fr": "respectivement",
     "pt": [
       "respectivamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "academico",
+      "formal"
     ]
   },
   {
@@ -4650,18 +8652,34 @@
     "pt": [
       "enquanto a galinha lambe a orelha",
       "enquanto o diabo esfrega um olho"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "conectores",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "rien à voir",
     "pt": [
       "nada a ver"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "rigoureusement",
     "pt": [
       "rigorosamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "academico"
     ]
   },
   {
@@ -4669,30 +8687,57 @@
     "pt": [
       "recentemente",
       "recém"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "tempo_clima",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "récurremment",
     "pt": [
       "recorrentemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "frequencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "réellement",
     "pt": [
       "realmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "régulièrement",
     "pt": [
       "regularmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "réitérément",
     "pt": [
       "reiteradamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "gramatica_base"
     ]
   },
   {
@@ -4700,42 +8745,78 @@
     "pt": [
       "prudentemente",
       "sabiamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sans autre forme de procès",
     "pt": [
       "sem mais delongas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "conectores"
     ]
   },
   {
     "fr": "sans charre",
     "pt": [
       "sério"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "sans exception",
     "pt": [
       "sem exceção"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "sans faille",
     "pt": [
       "sem falta"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "sans faute",
     "pt": [
       "sem falta"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "personalidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "sans l’ombre d’un doute",
     "pt": [
       "sem sombra de dúvida"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -4743,12 +8824,22 @@
     "pt": [
       "para sempre",
       "sem voltar atrás"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "literario"
     ]
   },
   {
     "fr": "schématiquement",
     "pt": [
       "esquematicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
@@ -4756,30 +8847,55 @@
     "pt": [
       "conscientemente",
       "em sã consciência"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "scolairement",
     "pt": [
       "escolarmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "scrupuleusement",
     "pt": [
       "escrupulosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "sens dessus dessous",
     "pt": [
       "de cabeça para baixo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
     "fr": "sens devant derrière",
     "pt": [
       "de trás para frente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
@@ -4787,6 +8903,11 @@
     "pt": [
       "apertadamente",
       "mesquinhamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
@@ -4796,6 +8917,12 @@
       "não … mais que",
       "somente",
       "só"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -4809,6 +8936,11 @@
       "sem dúvida",
       "sim",
       "tão"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
@@ -4816,54 +8948,108 @@
     "pt": [
       "se necessário",
       "se preciso"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base"
     ]
   },
   {
     "fr": "sic",
     "pt": [
       "sic"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "literario",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "simplement",
     "pt": [
       "simplesmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "simultanément",
     "pt": [
       "simultaneamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "corporativo",
+      "academico"
     ]
   },
   {
     "fr": "sincèrement",
     "pt": [
       "sinceramente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "socialement",
     "pt": [
       "socialmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "corporativo",
+      "ciencia"
     ]
   },
   {
     "fr": "socio-économiquement",
     "pt": [
       "socioeconomicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "corporativo",
+      "ciencia",
+      "financas"
     ]
   },
   {
     "fr": "socioéconomiquement",
     "pt": [
       "socioeconomicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "corporativo",
+      "ciencia",
+      "financas"
     ]
   },
   {
     "fr": "soigneusement",
     "pt": [
       "com zelo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -4872,12 +9058,23 @@
       "diga-se de passagem",
       "dito seja de passagem",
       "seja dito de passagem"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "sottement",
     "pt": [
       "estultamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -4885,6 +9082,11 @@
     "pt": [
       "de súbito",
       "subitamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -4894,12 +9096,23 @@
       "de súbito",
       "repentinamente",
       "subitamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sous d’heureux auspices",
     "pt": [
       "sob bons auspícios"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "historia"
     ]
   },
   {
@@ -4907,6 +9120,11 @@
     "pt": [
       "na cama",
       "sem sair da cama"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "casa",
+      "dia_a_dia"
     ]
   },
   {
@@ -4914,12 +9132,24 @@
     "pt": [
       "sob ataque",
       "sob fogo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "corporativo",
+      "formal"
     ]
   },
   {
     "fr": "sous le manteau",
     "pt": [
       "por debaixo dos panos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "negocios"
     ]
   },
   {
@@ -4927,102 +9157,195 @@
     "pt": [
       "despercebido",
       "fora do radar"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sous le soleil",
     "pt": [
       "sob o sol"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "tempo_clima",
+      "natureza",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sous triples clés",
     "pt": [
       "a quatro chaves"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "casa",
+      "formal"
     ]
   },
   {
     "fr": "sous un nouveau jour",
     "pt": [
       "sob uma nova luz"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "literario",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "souvent",
     "pt": [
       "frequentemente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "spirituellement",
     "pt": [
       "espiritualmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "religioso",
+      "literario"
     ]
   },
   {
     "fr": "splendidement",
     "pt": [
       "esplendidamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "arte_cultura"
     ]
   },
   {
     "fr": "spécialement",
     "pt": [
       "especialmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "stablement",
     "pt": [
       "estavelmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "literario"
     ]
   },
   {
     "fr": "statistiquement",
     "pt": [
       "estatisticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "corporativo"
     ]
   },
   {
     "fr": "stoïquement",
     "pt": [
       "estoicamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "stratégiquement",
     "pt": [
       "estrategicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "academico"
     ]
   },
   {
     "fr": "strictement",
     "pt": [
       "estritamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "formal",
+      "corporativo",
+      "gramatica_base"
     ]
   },
   {
     "fr": "stricto sensu",
     "pt": [
       "em sentido restrito"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "direito",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "structurellement",
     "pt": [
       "estruturalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "literario"
     ]
   },
   {
     "fr": "stupidement",
     "pt": [
       "estupidamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "suavement",
     "pt": [
       "suavemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
@@ -5032,18 +9355,33 @@
       "de súbito",
       "repentinamente",
       "subitamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
     "fr": "substantiellement",
     "pt": [
       "substancialmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "academico"
     ]
   },
   {
     "fr": "successivement",
     "pt": [
       "sucessivamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
@@ -5054,6 +9392,11 @@
       "bastante",
       "chega",
       "suficientemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
@@ -5064,24 +9407,45 @@
       "bastante",
       "chega",
       "suficientemente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "superlativement",
     "pt": [
       "superlativamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "academico"
     ]
   },
   {
     "fr": "sur ce terrain",
     "pt": [
       "neste campo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "espaco_lugar",
+      "academico"
     ]
   },
   {
     "fr": "sur la pointe des pieds",
     "pt": [
       "na ponta dos pés"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "personalidade"
     ]
   },
   {
@@ -5090,12 +9454,24 @@
       "imediatamente",
       "na mesma hora",
       "no ato"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "sur le même pied",
     "pt": [
       "no mesmo plano"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -5103,12 +9479,23 @@
     "pt": [
       "de sobreaviso",
       "em estado de alerta"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "sur les talons",
     "pt": [
       "no encalço"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -5116,12 +9503,23 @@
     "pt": [
       "imediatamente",
       "na mesma hora"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "sur son trente et un",
     "pt": [
       "nos trinques"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -5129,24 +9527,47 @@
     "pt": [
       "no tapetão",
       "tapetão"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "politica",
+      "negocios",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "sur toute la ligne",
     "pt": [
       "em toda a linha"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "sur un coup de tête",
     "pt": [
       "por capricho"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "sur un plateau d’argent",
     "pt": [
       "de mão beijada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -5155,6 +9576,12 @@
       "imediatamente",
       "na mesma hora",
       "no ato"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "formal"
     ]
   },
   {
@@ -5163,30 +9590,59 @@
       "em especial",
       "principalmente",
       "sobretudo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "syntactiquement",
     "pt": [
       "sintaticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "syntaxiquement",
     "pt": [
       "sintaticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "synthétiquement",
     "pt": [
       "sinteticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "systématiquement",
     "pt": [
       "sistematicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "corporativo",
+      "formal"
     ]
   },
   {
@@ -5195,6 +9651,12 @@
       "imediatamente",
       "incontinenti",
       "no ato"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -5205,6 +9667,12 @@
       "com certeza",
       "definitivamente",
       "sem dúvida"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
@@ -5214,24 +9682,47 @@
       "bem feito",
       "fazer o quê",
       "paciência"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "informal",
+      "emocoes"
     ]
   },
   {
     "fr": "tant que le cœur me battra",
     "pt": [
       "enquanto meu coração bater"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
     "fr": "tchic et tchac",
     "pt": [
       "e blá blá blá"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "giria",
+      "informal",
+      "literario"
     ]
   },
   {
     "fr": "technologiquement",
     "pt": [
       "tecnologicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "tecnologia",
+      "academico"
     ]
   },
   {
@@ -5244,18 +9735,35 @@
       "deste modo",
       "muito",
       "tão"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "temporellement",
     "pt": [
       "temporalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "tempo_clima",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "tendanciellement",
     "pt": [
       "tendencialmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "academico",
+      "formal"
     ]
   },
   {
@@ -5263,6 +9771,12 @@
     "pt": [
       "absolutamente",
       "totalmente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -5277,12 +9791,24 @@
       "frequentemente",
       "habitualmente",
       "sempre"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "toujours est-il que",
     "pt": [
       "de toda forma"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -5290,18 +9816,35 @@
     "pt": [
       "alternadamente",
       "um depois do outro"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "touristiquement",
     "pt": [
       "turisticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "viagem",
+      "formal"
     ]
   },
   {
     "fr": "tous les trente-six du mois",
     "pt": [
       "dia 30 de fevereiro"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "horas_datas",
+      "literario",
+      "informal"
     ]
   },
   {
@@ -5309,18 +9852,35 @@
     "pt": [
       "no fim das contas",
       "no frigir dos ovos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout cuit dans le bec",
     "pt": [
       "de mão beijada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "informal"
     ]
   },
   {
     "fr": "tout de même",
     "pt": [
       "todavia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -5329,66 +9889,131 @@
       "imediatamente",
       "logo em seguida",
       "na hora"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout droit",
     "pt": [
       "direto"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "direcoes",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout d’abord",
     "pt": [
       "para começar"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "tout d’un coup",
     "pt": [
       "de repente (2)"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout le temps",
     "pt": [
       "o tempo todo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout net",
     "pt": [
       "sem rodeios"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "tout nu",
     "pt": [
       "a pêlo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "corpo_humano",
+      "informal"
     ]
   },
   {
     "fr": "tout platement",
     "pt": [
       "sem rodeios"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "tout seul",
     "pt": [
       "sozinho"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "tout son soûl",
     "pt": [
       "até não poder mais"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "informal"
     ]
   },
   {
     "fr": "tout à coup",
     "pt": [
       "de repente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
@@ -5401,12 +10026,24 @@
       "plenamente",
       "sem dúvida",
       "totalmente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
     "fr": "tout à la fois",
     "pt": [
       "a um só tempo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "tempo_clima",
+      "gramatica_base"
     ]
   },
   {
@@ -5418,12 +10055,24 @@
       "há pouco tempo",
       "logo",
       "logo mais"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "gramatica_base"
     ]
   },
   {
     "fr": "tout ça",
     "pt": [
       "tudo isto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -5436,6 +10085,12 @@
       "plenamente",
       "sem dúvida",
       "totalmente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -5443,48 +10098,94 @@
     "pt": [
       "imediatamente",
       "na mesma hora"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "conectores"
     ]
   },
   {
     "fr": "toutefois",
     "pt": [
       "todavia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "toutes voiles dehors",
     "pt": [
       "a todo pano"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "traditionnellement",
     "pt": [
       "tradicionalmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "historia"
     ]
   },
   {
     "fr": "tribalement",
     "pt": [
       "tribalmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "trigonométriquement",
     "pt": [
       "trigonometricamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
     "fr": "trimestriellement",
     "pt": [
       "trimestralmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "triomphalement",
     "pt": [
       "triunfalmente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -5492,6 +10193,12 @@
     "pt": [
       "triplamente",
       "triplicadamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "academico",
+      "formal"
     ]
   },
   {
@@ -5499,6 +10206,12 @@
     "pt": [
       "demais",
       "muito"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -5506,18 +10219,36 @@
     "pt": [
       "bem demais",
       "muitíssimo bem"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "informal"
     ]
   },
   {
     "fr": "trop tard",
     "pt": [
       "tarde demais"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "horas_datas"
     ]
   },
   {
     "fr": "très",
     "pt": [
       "muito"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -5526,30 +10257,60 @@
       "cedo",
       "em boa hora",
       "em tempo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "rotina"
     ]
   },
   {
     "fr": "tôt ou tard",
     "pt": [
       "mais cedo ou mais tarde"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "conectores"
     ]
   },
   {
     "fr": "un brin",
     "pt": [
       "um tanto"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "literario"
     ]
   },
   {
     "fr": "un jour",
     "pt": [
       "um dia"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "horas_datas",
+      "conectores"
     ]
   },
   {
     "fr": "un peu",
     "pt": [
       "um pouco"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -5557,18 +10318,35 @@
     "pt": [
       "durante um tempo",
       "por algum tempo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "tempo_clima",
+      "conectores"
     ]
   },
   {
     "fr": "unanimement",
     "pt": [
       "unanimemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "politica"
     ]
   },
   {
     "fr": "une fois pour toutes",
     "pt": [
       "de uma vez por todas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "conectores"
     ]
   },
   {
@@ -5576,12 +10354,22 @@
     "pt": [
       "do jeito que der",
       "seja como for"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "valeureusement",
     "pt": [
       "valentemente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -5589,24 +10377,45 @@
     "pt": [
       "reciprocamente",
       "vice versa"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "victorieusement",
     "pt": [
       "vitoriosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "vigilamment",
     "pt": [
       "vigilantemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "vingt-quatre heures sur vingt-quatre",
     "pt": [
       "24 horas por dia"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
@@ -5614,12 +10423,23 @@
     "pt": [
       "cara à cara",
       "perante"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "vite fait",
     "pt": [
       "rapidamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
@@ -5629,24 +10449,48 @@
       "de bom grado",
       "mais",
       "voluntariamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "véhémentement",
     "pt": [
       "veementemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "emocoes",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "vénalement",
     "pt": [
       "venalmente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "politica",
+      "direito"
     ]
   },
   {
     "fr": "véritablement",
     "pt": [
       "verdadeiramente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -5661,6 +10505,12 @@
       "naquele",
       "nesse",
       "nesses"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -5668,18 +10518,35 @@
     "pt": [
       "enquanto a galinha lambe a orelha",
       "enquanto o diabo esfrega um olho"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "informal",
+      "giria",
+      "literario"
     ]
   },
   {
     "fr": "à bas",
     "pt": [
       "abaixo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à bien des égards",
     "pt": [
       "em vários aspectos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "gramatica_base"
     ]
   },
   {
@@ -5687,6 +10554,12 @@
     "pt": [
       "com razão",
       "justificadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "direito",
+      "gramatica_base"
     ]
   },
   {
@@ -5694,30 +10567,59 @@
     "pt": [
       "a muque",
       "com toda a força"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à bout portant",
     "pt": [
       "à queima-roupa"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à bras ouverts",
     "pt": [
       "de braços abertos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à califourchon",
     "pt": [
       "escarranchado"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "à ce moment",
     "pt": [
       "neste momento"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -5725,30 +10627,59 @@
     "pt": [
       "com a ressalva",
       "exceto por isso"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à cet égard",
     "pt": [
       "nesse sentido"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à cloche-pied",
     "pt": [
       "a pé-coxinho"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "à contre-saison",
     "pt": [
       "fora da estação"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "tempo_clima",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à contre-voie",
     "pt": [
       "em contravia"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "transporte",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
@@ -5756,18 +10687,37 @@
     "pt": [
       "a contragosto",
       "de má vontade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à contresens",
     "pt": [
       "na contramão"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "transporte",
+      "direcoes",
+      "cidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à contretemps",
     "pt": [
       "fora de propósito"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "emocoes"
     ]
   },
   {
@@ -5775,36 +10725,71 @@
     "pt": [
       "de cabeça",
       "impetuosamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "à cru",
     "pt": [
       "em pelo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à côté",
     "pt": [
       "ao lado"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "direcoes"
     ]
   },
   {
     "fr": "à dache",
     "pt": [
       "onde o diabo perdeu as botas"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "formal",
+      "literario",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "à demi",
     "pt": [
       "pela metade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à des années-lumière",
     "pt": [
       "a anos-luz de distância"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "espaco_lugar",
+      "literario"
     ]
   },
   {
@@ -5812,30 +10797,56 @@
     "pt": [
       "de propósito",
       "propositadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à deux",
     "pt": [
       "a dois"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à deux pas",
     "pt": [
       "a dois passos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à discrétion",
     "pt": [
       "à vontade"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à droite et à gauche",
     "pt": [
       "para lá e para cá"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "direcoes",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -5844,30 +10855,59 @@
       "em fogo baixo",
       "em fogo brando",
       "em lume brando"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "comida",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à feu et à sang",
     "pt": [
       "a ferro e fogo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "à fonds perdu",
     "pt": [
       "a fundo perdido"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "financas",
+      "negocios",
+      "corporativo"
     ]
   },
   {
     "fr": "à gauche",
     "pt": [
       "à esquerda"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "direcoes",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à grande échelle",
     "pt": [
       "em larga escala"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "ciencia"
     ]
   },
   {
@@ -5875,18 +10915,35 @@
     "pt": [
       "a duras penas",
       "a muito custo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à jeun",
     "pt": [
       "em jejum"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "saude",
+      "comida",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la Saint-Glinglin",
     "pt": [
       "no Dia de São Nunca"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -5894,6 +10951,11 @@
     "pt": [
       "ao acaso",
       "em desordem"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -5901,12 +10963,22 @@
     "pt": [
       "ao léu",
       "ao vento"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à la croque au sel",
     "pt": [
       "cru e temperado só com sal"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "comida",
+      "literario"
     ]
   },
   {
@@ -5914,24 +10986,44 @@
     "pt": [
       "na hora derradeira",
       "no último momento"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "à la dérobée",
     "pt": [
       "à socapa"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à la file indienne",
     "pt": [
       "em fila indiana"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "direcoes"
     ]
   },
   {
     "fr": "à la fin du jour",
     "pt": [
       "no fim das contas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -5939,6 +11031,12 @@
     "pt": [
       "a um só tempo",
       "ao mesmo tempo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "frequencia",
+      "dia_a_dia"
     ]
   },
   {
@@ -5946,12 +11044,21 @@
     "pt": [
       "com grande sacrifício",
       "com muito esforço"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes"
     ]
   },
   {
     "fr": "à la française",
     "pt": [
       "à francesa"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia"
     ]
   },
   {
@@ -5959,36 +11066,66 @@
     "pt": [
       "a facão",
       "à machadada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à la hâte",
     "pt": [
       "às pressas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "à la journée longue",
     "pt": [
       "o dia todo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "tempo_clima",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la ligne",
     "pt": [
       "nova linha"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "transporte",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la louche",
     "pt": [
       "por alto"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à la main",
     "pt": [
       "à mão"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -5996,18 +11133,34 @@
     "pt": [
       "em casa",
       "para casa"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "casa",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la queue leu-leu",
     "pt": [
       "em fila indiana"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "direcoes"
     ]
   },
   {
     "fr": "à la sourdine",
     "pt": [
       "na surdina"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -6015,54 +11168,106 @@
     "pt": [
       "ao gosto do freguês",
       "na cabeça do cliente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "compras",
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "à la veille de",
     "pt": [
       "a ponto de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la vie à la mort",
     "pt": [
       "para sempre"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la vitesse de l’éclair",
     "pt": [
       "rápido como um raio"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "literario"
     ]
   },
   {
     "fr": "à la volette",
     "pt": [
       "avoadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la vérité",
     "pt": [
       "na verdade"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à loisir",
     "pt": [
       "à vontade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "lazer",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’air libre",
     "pt": [
       "ao ar livre"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "natureza",
+      "dia_a_dia",
+      "viagem"
     ]
   },
   {
     "fr": "à l’arrache",
     "pt": [
       "nas coxas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "dia_a_dia"
     ]
   },
   {
@@ -6070,18 +11275,34 @@
     "pt": [
       "em artigo de morte",
       "às portas da morte"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "emocoes"
     ]
   },
   {
     "fr": "à l’avance",
     "pt": [
       "antecipadamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’envi",
     "pt": [
       "à porfia"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
@@ -6094,12 +11315,23 @@
       "por agora",
       "por enquanto",
       "por ora"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’instant",
     "pt": [
       "imediatamente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "horas_datas",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -6108,66 +11340,128 @@
       "antigamente",
       "na época",
       "naquela época"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "horas_datas",
+      "historia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’œil",
     "pt": [
       "de graça"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "compras",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’œil nu",
     "pt": [
       "a olho nu"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "ciencia",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à main armée",
     "pt": [
       "à mão armada"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "direito",
+      "corporativo",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à marche forcée",
     "pt": [
       "a marcha forçada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "corporativo",
+      "literario"
     ]
   },
   {
     "fr": "à mauvais escient",
     "pt": [
       "inadequadamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "saude",
+      "literario"
     ]
   },
   {
     "fr": "à merveille",
     "pt": [
       "perfeitamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "emocoes",
+      "literario"
     ]
   },
   {
     "fr": "à mi-côte",
     "pt": [
       "a meia encosta"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "natureza",
+      "espaco_lugar",
+      "viagem"
     ]
   },
   {
     "fr": "à moitié",
     "pt": [
       "a metade"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à mouchoir que veux-tu",
     "pt": [
       "se debulhar em lágrimas"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "emocoes",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à nouveau",
     "pt": [
       "de novo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "frequencia",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -6175,6 +11469,12 @@
     "pt": [
       "apenas",
       "somente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -6183,6 +11483,12 @@
       "em fogo brando",
       "em fogo lento",
       "em lume brando"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "comida",
+      "dia_a_dia",
+      "casa"
     ]
   },
   {
@@ -6191,30 +11497,58 @@
       "aproximadamente",
       "cerca",
       "quase"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à pied",
     "pt": [
       "a pé"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "transporte",
+      "viagem",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à pieds joints",
     "pt": [
       "de pés juntos"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à pile ou face",
     "pt": [
       "cara ou coroa"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "jogos",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à plat cul",
     "pt": [
       "de bunda no chão"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "corpo_humano"
     ]
   },
   {
@@ -6222,6 +11556,11 @@
     "pt": [
       "da barriga para cima",
       "deitado de costas"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "dia_a_dia"
     ]
   },
   {
@@ -6232,12 +11571,22 @@
       "de bruços",
       "em decúbito ventral",
       "emborcado"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à pleins poumons",
     "pt": [
       "a plenos pulmões"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corpo_humano",
+      "emocoes"
     ]
   },
   {
@@ -6246,12 +11595,23 @@
       "de diversas maneiras",
       "por diversas razões",
       "por muitos motivos"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "à point",
     "pt": [
       "al ponto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "comida",
+      "dia_a_dia"
     ]
   },
   {
@@ -6259,6 +11619,11 @@
     "pt": [
       "ao alcance da mão",
       "à mão de semear"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -6266,48 +11631,95 @@
     "pt": [
       "ao alcance da mão",
       "à mão de semear"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à prix d’or",
     "pt": [
       "a preço de ouro"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "financas",
+      "compras",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à racine nue",
     "pt": [
       "de raiz nua"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à rebours",
     "pt": [
       "ao contrário"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à sa connaissance",
     "pt": [
       "que eu saiba"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à ses frais",
     "pt": [
       "por conta própria"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "financas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à terme",
     "pt": [
       "futuramente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "negocios",
+      "formal"
     ]
   },
   {
     "fr": "à tire-larigot",
     "pt": [
       "à beça"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "literario",
+      "formal",
+      "giria"
     ]
   },
   {
@@ -6316,6 +11728,11 @@
       "a torto e a direito",
       "indiscriminadamente",
       "sem discernimento"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
@@ -6323,24 +11740,44 @@
     "pt": [
       "um após o outro",
       "um por vez"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "à tout bientôt",
     "pt": [
       "até já"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "à tout bout de champ",
     "pt": [
       "a todo instante"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à tout hasard",
     "pt": [
       "em todo caso"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
@@ -6348,54 +11785,97 @@
     "pt": [
       "tudo considerado",
       "tudo somado"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à toute bride",
     "pt": [
       "à rédea solta"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à toutes jambes",
     "pt": [
       "em disparada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à toutes voiles",
     "pt": [
       "a todo o pano"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "à tue-tête",
     "pt": [
       "a plenos pulmões"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "à voix haute",
     "pt": [
       "em voz alta"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à volonté",
     "pt": [
       "à vontade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à vrai dire",
     "pt": [
       "para falar a verdade"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "à vue de nez",
     "pt": [
       "aproximadamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -6404,24 +11884,48 @@
       "a olho",
       "pouco mais ou menos",
       "sem todo o conhecimento de causa"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "çà",
     "pt": [
       "ici"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "espaco_lugar",
+      "gramatica_base"
     ]
   },
   {
     "fr": "écologiquement",
     "pt": [
       "ecologicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "natureza",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "économiquement",
     "pt": [
       "economicamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "negocios",
+      "financas",
+      "corporativo"
     ]
   },
   {
@@ -6429,90 +11933,169 @@
     "pt": [
       "igualmente",
       "também"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "élastiquement",
     "pt": [
       "elasticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "ciencia",
+      "literario"
     ]
   },
   {
     "fr": "électriquement",
     "pt": [
       "electricamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "ciencia",
+      "tecnologia"
     ]
   },
   {
     "fr": "électromagnétiquement",
     "pt": [
       "electromagneticamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "ciencia",
+      "tecnologia"
     ]
   },
   {
     "fr": "éloquemment",
     "pt": [
       "eloquentemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "personalidade"
     ]
   },
   {
     "fr": "élémentairement",
     "pt": [
       "elementarmente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "ciencia"
     ]
   },
   {
     "fr": "éminemment",
     "pt": [
       "eminentemente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "énergiquement",
     "pt": [
       "energicamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "personalidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "érotiquement",
     "pt": [
       "eroticamente"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "adulto",
+      "literario"
     ]
   },
   {
     "fr": "éternellement",
     "pt": [
       "eternamente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "literario",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "éthiquement",
     "pt": [
       "eticamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "academico",
+      "formal",
+      "politica"
     ]
   },
   {
     "fr": "étroitement",
     "pt": [
       "proximamente"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "étymologiquement",
     "pt": [
       "etimologicamente"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "academico",
+      "ciencia"
     ]
   },
   {
     "fr": "éventuellement",
     "pt": [
       "eventualmente"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "évidemment",
     "pt": [
       "evidentemente"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   }
 ]

@@ -3,36 +3,72 @@
     "fr": "Leurs Majestés",
     "pt": [
       "Suas Majestades"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "Madame",
     "pt": [
       "Senhora"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "Mademoiselle",
     "pt": [
       "senhorita"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "Monsieur",
     "pt": [
       "senhor"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "formal",
+      "gramatica_base"
     ]
   },
   {
     "fr": "Sa Majesté",
     "pt": [
       "Sua Majestade"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "Votre Excellence",
     "pt": [
       "Vossa Excelência"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "politica"
     ]
   },
   {
@@ -40,36 +76,72 @@
     "pt": [
       "você",
       "vossa mercê"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "literario",
+      "religioso"
     ]
   },
   {
     "fr": "Votre Majesté",
     "pt": [
       "Sua Majestade"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "formal",
+      "literario",
+      "historia"
     ]
   },
   {
     "fr": "aucun",
     "pt": [
       "nenhum"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ce",
     "pt": [
       "isto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ceci",
     "pt": [
       "isto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "cela",
     "pt": [
       "isso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -77,6 +149,12 @@
     "pt": [
       "aquela",
       "aquele"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -86,18 +164,35 @@
       "estas",
       "este",
       "estes"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "celui-là",
     "pt": [
       "aquele"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "certain",
     "pt": [
       "certo"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -107,6 +202,12 @@
       "cada uma",
       "todas",
       "todos"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "quantidade",
+      "dia_a_dia"
     ]
   },
   {
@@ -114,24 +215,46 @@
     "pt": [
       "cuja",
       "cujo"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "literario"
     ]
   },
   {
     "fr": "d’aucuns",
     "pt": [
       "alguns"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "elle",
     "pt": [
       "ela"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "elles",
     "pt": [
       "elas"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -140,42 +263,78 @@
       "ellu",
       "elu",
       "ile"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "il",
     "pt": [
       "ele"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ils",
     "pt": [
       "eles"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "je",
     "pt": [
       "eu"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la",
     "pt": [
       "a"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "la mienne",
     "pt": [
       "a minha"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "le nôtre",
     "pt": [
       "o nosso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -183,6 +342,11 @@
     "pt": [
       "o qual",
       "qual"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -190,30 +354,56 @@
     "pt": [
       "as",
       "os"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "les deux",
     "pt": [
       "ambos"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "quantidade"
     ]
   },
   {
     "fr": "leur",
     "pt": [
       "lhes"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "lui",
     "pt": [
       "lhe"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "lui-même",
     "pt": [
       "ele mesmo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -221,6 +411,11 @@
     "pt": [
       "me",
       "mim"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -229,12 +424,22 @@
       "eu",
       "me",
       "mim"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "moi-même",
     "pt": [
       "eu mesmo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -242,6 +447,11 @@
     "pt": [
       "a gente",
       "nós"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -249,12 +459,23 @@
     "pt": [
       "o que quer que seja",
       "qualquer coisa"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
     "fr": "on",
     "pt": [
       "a gente"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -262,12 +483,23 @@
     "pt": [
       "alguém",
       "ninguém"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "presque rien",
     "pt": [
       "quase nada"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -277,6 +509,12 @@
       "neca",
       "neca de pitibiribas",
       "patavina"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "dia_a_dia"
     ]
   },
   {
@@ -285,6 +523,11 @@
       "algo",
       "alguma coisa",
       "qualquer coisa"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -295,6 +538,11 @@
       "alguém",
       "varias",
       "varios"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -302,18 +550,34 @@
     "pt": [
       "que",
       "quem"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "qui de droit",
     "pt": [
       "quem de direito"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "formal",
+      "direito",
+      "gramatica_base"
     ]
   },
   {
     "fr": "quiconque",
     "pt": [
       "quem quer que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "formal"
     ]
   },
   {
@@ -323,6 +587,11 @@
       "o quê",
       "qual",
       "que"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -332,12 +601,22 @@
       "nada",
       "ninguém",
       "pouco"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "soi",
     "pt": [
       "si"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -346,12 +625,23 @@
       "te",
       "tu",
       "você"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tous les deux",
     "pt": [
       "ambos"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "quantidade",
+      "gramatica_base"
     ]
   },
   {
@@ -359,18 +649,34 @@
     "pt": [
       "todes",
       "todxs"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "gramatica_base"
     ]
   },
   {
     "fr": "tout",
     "pt": [
       "tudo"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tout le monde",
     "pt": [
       "todo mundo"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -378,6 +684,12 @@
     "pt": [
       "todes",
       "todxs"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "gramatica_base"
     ]
   },
   {
@@ -385,6 +697,12 @@
     "pt": [
       "todes",
       "todxs"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "gramatica_base"
     ]
   },
   {
@@ -392,6 +710,11 @@
     "pt": [
       "tu",
       "você"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -399,12 +722,23 @@
     "pt": [
       "nadica",
       "nadica de nada"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "informal",
+      "giria",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "yel",
     "pt": [
       "elu"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   }
 ]

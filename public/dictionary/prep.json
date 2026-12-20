@@ -7,6 +7,12 @@
       "depois",
       "depois de",
       "por trás de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
@@ -15,12 +21,25 @@
       "no correr de",
       "no correr dos",
       "no decurso de"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "au fil de",
     "pt": [
       "ao longo de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "literario"
     ]
   },
   {
@@ -28,18 +47,37 @@
     "pt": [
       "em vez de",
       "por"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "au moyen de",
     "pt": [
       "por meio de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
     "fr": "au profit de",
     "pt": [
       "em prol de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "negocios"
     ]
   },
   {
@@ -48,6 +86,13 @@
       "em comparação ao",
       "perante a",
       "perto de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar"
     ]
   },
   {
@@ -56,6 +101,13 @@
       "por conta de",
       "à custa de",
       "às custas de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "direito"
     ]
   },
   {
@@ -66,18 +118,38 @@
       "em frente de",
       "em presença de",
       "perante"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "horas_datas"
     ]
   },
   {
     "fr": "avec",
     "pt": [
       "com"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "chez",
     "pt": [
       "em casa de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar"
     ]
   },
   {
@@ -86,6 +158,13 @@
       "levando-se em conta",
       "por causa de",
       "tendo em vista"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "corporativo"
     ]
   },
   {
@@ -93,12 +172,25 @@
     "pt": [
       "conformemente a",
       "em conformidade com"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "direito"
     ]
   },
   {
     "fr": "contre",
     "pt": [
       "contra"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
@@ -110,18 +202,37 @@
       "em",
       "na",
       "no"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar"
     ]
   },
   {
     "fr": "de",
     "pt": [
       "de"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores"
     ]
   },
   {
     "fr": "de la part de",
     "pt": [
       "da parte de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
@@ -129,6 +240,12 @@
     "pt": [
       "por meu lado",
       "por meu turno"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal"
     ]
   },
   {
@@ -136,6 +253,13 @@
     "pt": [
       "devido a",
       "por causa de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -144,6 +268,13 @@
       "a partir de",
       "de",
       "desde"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "dia_a_dia",
+      "gramatica_base",
+      "conectores",
+      "horas_datas"
     ]
   },
   {
@@ -154,12 +285,24 @@
       "depois de",
       "detrás de",
       "por trás de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "dessous",
     "pt": [
       "sob"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
@@ -167,18 +310,36 @@
     "pt": [
       "diante",
       "frente"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "espaco_lugar",
+      "dia_a_dia",
+      "gramatica_base"
     ]
   },
   {
     "fr": "durant",
     "pt": [
       "durante"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "tempo_clima",
+      "horas_datas",
+      "gramatica_base"
     ]
   },
   {
     "fr": "dès",
     "pt": [
       "desde"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "tempo_clima",
+      "horas_datas",
+      "gramatica_base"
     ]
   },
   {
@@ -187,6 +348,12 @@
       "conforme",
       "de acordo com",
       "segundo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -201,6 +368,12 @@
       "em",
       "para",
       "quanto a"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "espaco_lugar"
     ]
   },
   {
@@ -209,6 +382,12 @@
       "no que concerne a",
       "no que diz respeito a",
       "no que tange a"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "corporativo"
     ]
   },
   {
@@ -217,18 +396,35 @@
       "a despeito de",
       "apesar de",
       "no que pese(m)"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "en forme de",
     "pt": [
       "em forma de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "arte_cultura"
     ]
   },
   {
     "fr": "en raison de",
     "pt": [
       "em razão de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "corporativo"
     ]
   },
   {
@@ -236,18 +432,37 @@
     "pt": [
       "em matéria de",
       "em termos de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "corporativo",
+      "academico"
     ]
   },
   {
     "fr": "en vertu de",
     "pt": [
       "em virtude de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "direito",
+      "literario"
     ]
   },
   {
     "fr": "en vue de",
     "pt": [
       "à vista de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "corporativo",
+      "formal"
     ]
   },
   {
@@ -255,6 +470,11 @@
     "pt": [
       "a",
       "para"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "emocoes",
+      "gramatica_base"
     ]
   },
   {
@@ -262,24 +482,47 @@
     "pt": [
       "considerando-se",
       "haja vista"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario",
+      "direito"
     ]
   },
   {
     "fr": "faute de",
     "pt": [
       "por falta de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "grâce à",
     "pt": [
       "graças a"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "histoire de",
     "pt": [
       "com a finalidade de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "informal"
     ]
   },
   {
@@ -288,12 +531,24 @@
       "exceto",
       "fora",
       "salvo"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "literario",
+      "formal"
     ]
   },
   {
     "fr": "hors",
     "pt": [
       "fora"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -302,18 +557,36 @@
       "atrás",
       "faz",
       "há"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusque",
     "pt": [
       "até"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "jusqu’à",
     "pt": [
       "até"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -321,12 +594,24 @@
     "pt": [
       "ao longo de",
       "no decorrer de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "lors de",
     "pt": [
       "durante"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -336,18 +621,39 @@
       "apesar de",
       "malgrado",
       "não obstante"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "nonobstant",
     "pt": [
       "não obstante"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "literario",
+      "direito"
     ]
   },
   {
     "fr": "outre",
     "pt": [
       "além de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -360,6 +666,12 @@
       "por intermédio de",
       "por meio de",
       "à razão de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -368,24 +680,48 @@
       "em comparação a",
       "por causa de",
       "relativo a"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "par-delà",
     "pt": [
       "além"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "literario"
     ]
   },
   {
     "fr": "par-dessus",
     "pt": [
       "por cima"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "parmi",
     "pt": [
       "dentro de"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -393,6 +729,12 @@
     "pt": [
       "durante",
       "enquanto"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -402,6 +744,11 @@
       "para",
       "para que",
       "por"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -409,6 +756,12 @@
     "pt": [
       "de minha parte",
       "por minha parte"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -417,12 +770,24 @@
       "junto de",
       "perto de",
       "próximo de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "quant à",
     "pt": [
       "quanto a"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -430,12 +795,23 @@
     "pt": [
       "com a consequência possível de",
       "sob o risco de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "literario"
     ]
   },
   {
     "fr": "sans",
     "pt": [
       "sem"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -444,6 +820,11 @@
       "conforme",
       "de acordo com",
       "segundo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -453,12 +834,24 @@
       "debaixo de",
       "por baixo de",
       "sob"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sous la houlette de",
     "pt": [
       "sob a batuta de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -467,12 +860,24 @@
       "após",
       "como consequência de",
       "depois de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "corporativo",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "sur",
     "pt": [
       "sobre"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -480,6 +885,11 @@
     "pt": [
       "ao ponto de",
       "prestes a"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -493,18 +903,36 @@
       "próximo de",
       "próximo à",
       "rumo a"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "via",
     "pt": [
       "via"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "transporte",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "y compris",
     "pt": [
       "incluindo"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "quantidade",
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
@@ -529,6 +957,11 @@
       "próximo a",
       "sobre",
       "à razão de"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -536,30 +969,59 @@
     "pt": [
       "em troca de",
       "por causa de"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à côté de",
     "pt": [
       "do lado de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à la merci de",
     "pt": [
       "à mercê"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "à la mémoire de",
     "pt": [
       "em memória de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "à la réserve de",
     "pt": [
       "com exceção de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -567,24 +1029,47 @@
     "pt": [
       "acompanhado de",
       "em seguida de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à l’encontre",
     "pt": [
       "ir de encontro"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "à l’insu de",
     "pt": [
       "sem o conhecimento de"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
     "fr": "à l’égal de",
     "pt": [
       "em pé de igualdade com"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "literario",
+      "formal",
+      "conectores"
     ]
   },
   {
@@ -594,24 +1079,53 @@
       "face a",
       "no que diz respeito a",
       "relativamente a"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "à partir de",
     "pt": [
       "a partir de"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "horas_datas",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à raison de",
     "pt": [
       "a razão de"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "quantidade",
+      "negocios"
     ]
   },
   {
     "fr": "à travers",
     "pt": [
       "através de"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "espaco_lugar",
+      "dia_a_dia"
     ]
   },
   {
@@ -621,6 +1135,13 @@
       "dadas",
       "dado",
       "dados"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "gramatica_base",
+      "conectores",
+      "formal",
+      "academico"
     ]
   }
 ]

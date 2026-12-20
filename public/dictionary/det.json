@@ -5,6 +5,11 @@
       "esse",
       "esta",
       "este"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -12,6 +17,11 @@
     "pt": [
       "esta",
       "este"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -24,6 +34,13 @@
       "mesmo",
       "referida",
       "referido"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "gramatica_base",
+      "formal",
+      "literario",
+      "direito"
     ]
   },
   {
@@ -31,6 +48,11 @@
     "pt": [
       "delas",
       "deles"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -38,6 +60,11 @@
     "pt": [
       "meu",
       "minha"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -45,6 +72,11 @@
     "pt": [
       "meu",
       "minha"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -52,6 +84,11 @@
     "pt": [
       "nossa",
       "nosso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -59,6 +96,11 @@
     "pt": [
       "seu",
       "sua"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -67,6 +109,12 @@
       "seu",
       "teu",
       "vosso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia",
+      "informal"
     ]
   },
   {
@@ -74,6 +122,11 @@
     "pt": [
       "seu",
       "teu"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -81,6 +134,11 @@
     "pt": [
       "seu",
       "vosso"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "gramatica_base",
+      "dia_a_dia"
     ]
   }
 ]

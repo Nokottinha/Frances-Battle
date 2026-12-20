@@ -4,6 +4,12 @@
     "pt": [
       "a fim de",
       "de modo a"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -11,12 +17,24 @@
     "pt": [
       "assim como",
       "bem como"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "au fur et à mesure que",
     "pt": [
       "à medida que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -24,18 +42,37 @@
     "pt": [
       "da mesma forma",
       "do mesmo jeito"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "aussi",
     "pt": [
       "também"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "aussitôt que",
     "pt": [
       "assim que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -44,6 +81,12 @@
       "assim como",
       "na mesma medida que",
       "tanto quanto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -52,6 +95,12 @@
       "conquanto",
       "embora",
       "se bem que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -60,6 +109,13 @@
       "pois que",
       "porque",
       "visto que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -68,18 +124,36 @@
       "pois que",
       "porque",
       "visto que"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comme pour",
     "pt": [
       "como se"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "comme si",
     "pt": [
       "como se"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -87,6 +161,12 @@
     "pt": [
       "por isso",
       "é por isso que"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -98,18 +178,37 @@
       "ou melhor",
       "ou seja",
       "quer dizer"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "dans la mesure où",
     "pt": [
       "na medida em que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "de façon que",
     "pt": [
       "de modo que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -119,6 +218,12 @@
       "da mesma forma que",
       "tal como",
       "tal qual"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -126,6 +231,12 @@
     "pt": [
       "de medo que",
       "para evitar que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -134,6 +245,13 @@
       "de tal forma que",
       "de tal maneira que",
       "de tal modo que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -144,6 +262,13 @@
       "posto que",
       "uma vez que",
       "visto que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -151,12 +276,25 @@
     "pt": [
       "assim que",
       "desde que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "d’autant que",
     "pt": [
       "ainda mais tendo em vista que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -164,12 +302,25 @@
     "pt": [
       "daí",
       "donde"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "encore que",
     "pt": [
       "ainda que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -177,12 +328,24 @@
     "pt": [
       "e",
       "mais"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "et/ou",
     "pt": [
       "e/ou"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -194,12 +357,25 @@
       "não deixa de ser verdade que",
       "não muda o fato",
       "seja como for"
+    ],
+    "cefr": "C2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "jusqu’à ce que",
     "pt": [
       "até que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -207,18 +383,37 @@
     "pt": [
       "depois que",
       "quando"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "mais",
     "pt": [
       "mas"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "malgré que",
     "pt": [
       "embora"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -226,12 +421,24 @@
     "pt": [
       "mesmo que",
       "mesmo se"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "ni",
     "pt": [
       "nem"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -241,12 +448,25 @@
       "entretanto",
       "já que",
       "mas"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "ou",
     "pt": [
       "ou"
+    ],
+    "cefr": "A0",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -254,12 +474,25 @@
     "pt": [
       "por que",
       "porque"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "partant",
     "pt": [
       "portanto"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
@@ -268,6 +501,12 @@
       "ao mesmo tempo que",
       "ao passo que",
       "enquanto"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -275,24 +514,50 @@
     "pt": [
       "contanto que",
       "desde que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario"
     ]
   },
   {
     "fr": "pour ne pas dire",
     "pt": [
       "para não dizer"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal"
     ]
   },
   {
     "fr": "pour peu que",
     "pt": [
       "contanto que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
     "fr": "pour que",
     "pt": [
       "para que"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -301,6 +566,12 @@
       "desde que",
       "oxalá",
       "tomara que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -310,18 +581,38 @@
       "pois que",
       "porque",
       "uma vez que"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "quand",
     "pt": [
       "quando"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia",
+      "frequencia"
     ]
   },
   {
     "fr": "quand bien même",
     "pt": [
       "ainda que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia",
+      "formal"
     ]
   },
   {
@@ -329,18 +620,37 @@
     "pt": [
       "do que",
       "que"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "quoique",
     "pt": [
       "embora"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia",
+      "literario"
     ]
   },
   {
     "fr": "sans que",
     "pt": [
       "sem que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -350,12 +660,24 @@
       "no caso de",
       "se",
       "ão de"
+    ],
+    "cefr": "A1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "si bien que",
     "pt": [
       "tanto que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -363,42 +685,84 @@
     "pt": [
       "se por acaso",
       "se por ventura"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "soit",
     "pt": [
       "seja"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tandis que",
     "pt": [
       "enquanto"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "tant que",
     "pt": [
       "enquanto que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "vu que",
     "pt": [
       "visto que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à condition que",
     "pt": [
       "desde que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à mesure que",
     "pt": [
       "à medida que"
+    ],
+    "cefr": "B2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
@@ -406,24 +770,52 @@
     "pt": [
       "a menos que",
       "a não ser que"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à propos",
     "pt": [
       "a propósito"
+    ],
+    "cefr": "A2",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia"
     ]
   },
   {
     "fr": "à savoir",
     "pt": [
       "a saber"
+    ],
+    "cefr": "B1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "dia_a_dia",
+      "formal",
+      "academico"
     ]
   },
   {
     "fr": "à telle enseigne que",
     "pt": [
       "tanto assim que"
+    ],
+    "cefr": "C1",
+    "categorias": [
+      "conectores",
+      "gramatica_base",
+      "formal",
+      "literario",
+      "academico"
     ]
   }
 ]
