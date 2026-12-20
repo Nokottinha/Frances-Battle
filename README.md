@@ -23,13 +23,12 @@ Este repositório não contém todos os arquivos de dados/áudio completos versi
 
 ## Como rodar
 
-```bash
 npm install
 npm run dev
 
+## Créditos
 
-Créditos
-• Desenvolvido por Myqueias Costa, com apoio de Gemini e Claude.
-• Dados lexicais enriquecidos por kaikki.org.
-• Supervisão e aulas de francês: Profª Bianca (@francescombiancacortez).
-• Infraestrutura: Cloudflare Workers.
+- Desenvolvido por **Myqueias Costa**, com apoio de **Gemini** e **Claude**.
+- Dados lexicais enriquecidos por **kaikki.org**.
+- Supervisão e aulas de francês: **Profª Bianca** (`@francescombiancacortez`).
+- Infraestrutura: **Cloudflare Workers**.
