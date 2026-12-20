@@ -1,16 +1,35 @@
-# React + Vite
+# Bataille de Verbes
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Jogo educacional em React para praticar francês (conjugação verbal, gramática e vocabulário), com modo multiplayer/equipes, sorteio de cartas com efeitos, ranking da turma, painel do moderador, exportação de PDF puro e **Modo Dicionário** baseado em JSONs categorizados.
 
-Currently, two official plugins are available:
+## O que tem no projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Modo Normal (`App.jsx`)**
+  - Até 10 jogadores com avatares aleatórios (evitando repetição inicial) e escolha manual.
+  - Filtros por nível CEFR (`A0`–`B1`), categorias (seleção múltipla), grupo verbal (`1º`, `2º`, `3º grupo`) e filtros especiais (pronominais, casinha / *être*, negativas).
+  - Resposta por múltipla escolha (`10 pts`) ou digitação (`20 pts`), com dica de letra e temporizador opcional.
+  - Mecânica de cartas após acerto/contestação, controle de áudio (música de fundo pausada durante áudios de carta e interrompida ao avançar) e painel do moderador com backup JSON.
+- **Modo Dicionário (`DictionaryMode.jsx`)**
+  - Submodos **Quiz Clássico** (`FR → PT` e `PT → FR`) e **Intruso**.
+  - Filtros por CEFR, classes gramaticais (`noun`, `verb`, `adj`, `adv`, `prep`, `pron`, `conj`, `det`), categorias temáticas e bloqueio de tags sensíveis (`adulto`, `ofensivo`).
+  - Dica contextual com redução de pontos.
+- **Comunidade e Relatórios (`CommunityModals.jsx`)**
+  - Ranking e termômetro de dificuldades integrados via Cloudflare Workers.
+  - Exportação de PDF puro no fim do round (sem biblioteca externa), com ranking, **Correta** entre **Pergunta** e **Status**, **CEFR**, contexto e **Resp. dada** abaixo quando não há acerto.
 
-## React Compiler
+## Observação sobre o repositório
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Este repositório não contém todos os arquivos de dados/áudio completos versionados (como os JSONs lexicais brutos ou áudios locais). Para rodar localmente, garanta a presença de `public/dictionary/*.json`, `public/sounds/*.mp3` e a URL do Worker configurada em `API_URL`.
 
-## Expanding the Oxlint configuration
+## Como rodar
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm install
+npm run dev
+
+
+Créditos
+• Desenvolvido por Myqueias Costa, com apoio de Gemini e Claude.
+• Dados lexicais enriquecidos por kaikki.org.
+• Supervisão e aulas de francês: Profª Bianca (@francescombiancacortez).
+• Infraestrutura: Cloudflare Workers.
