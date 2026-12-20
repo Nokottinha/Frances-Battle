@@ -72,6 +72,12 @@ const shuffle = (arr) => {
   return a;
 };
 
+const pickRandomAvatar = (usedAvatars = []) => {
+  const pool = AVATARS.filter((emoji) => !usedAvatars.includes(emoji));
+  const source = pool.length > 0 ? pool : AVATARS;
+  return source[Math.floor(Math.random() * source.length)];
+};
+
 const stripAccents = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const normalize = (s) => s.trim().toLowerCase().replace(/\s+/g, ' ').replace(/’/g, "'");
 
@@ -91,6 +97,99 @@ const checkAnswer = (given, correct) => {
   if (stripAccents(g) === stripAccents(c)) return 'close';
   return 'incorrect';
 };
+
+const pdfSafeText = (str) =>
+  String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^\x20-\x7E]/g, ' ')
+    .replace(/\\/g, '\\\\')
+    .replace(/\(/g, '\\(')
+    .replace(/\)/g, '\\)');
+
+const buildNormalRoundPdfBlob = ({ entries, ranking, rounds, tenses }) => {
+  const lines = [];
+  const pushLine = (text, x, y, size = 10, bold = false) => {
+    lines.push(`BT /${bold ? 'F2' : 'F1'} ${size} Tf ${x} ${y} Td (${pdfSafeText(text)}) Tj ET`);
+  };
+
+  let y = 785;
+  const nowStr = new Date().toLocaleString('pt-BR');
+  const modeLabel = tenses.length > 0 ? `Normal (${tenses.join(', ')})` : 'Normal (Todas)';
+
+  pushLine('BATAILLE DE VERBES - RESUMO DO ROUND', 40, y, 16, true);
+  y -= 18;
+  pushLine(`Data: ${nowStr} | Modo: ${modeLabel} | Rodadas: ${rounds}`, 40, y, 9, false);
+  y -= 24;
+
+  pushLine('RANKING', 40, y, 12, true);
+  y -= 14;
+  ranking.forEach((t, idx) => {
+    pushLine(`${idx + 1}. ${t.name} - ${t.score} pts`, 48, y, 10, false);
+    y -= 14;
+  });
+
+  y -= 10;
+  pushLine('QUESTOES JOGADAS NO ROUND', 40, y, 12, true);
+  y -= 16;
+  pushLine('Jogador', 40, y, 9, true);
+  pushLine('Pergunta', 135, y, 9, true);
+  pushLine('Correta', 295, y, 9, true);
+  pushLine('Status', 445, y, 9, true);
+  pushLine('CEFR', 520, y, 9, true);
+  y -= 10;
+  lines.push(`40 ${y} m 560 ${y} l S`);
+  y -= 14;
+
+  entries.forEach((item, i) => {
+    if (y < 76) return;
+    const statusLabel = item.result === 'correct' ? 'ACERTOU' : item.result === 'timeout' ? 'TEMPO' : 'ERROU';
+    pushLine(`${i + 1}. ${item.player}`.slice(0, 20), 40, y, 8.5, true);
+    pushLine(String(item.promptWord).slice(0, 28), 135, y, 8.5, false);
+    pushLine(String(item.correctAnswer || '').slice(0, 24), 295, y, 8.5, false);
+    pushLine(statusLabel, 445, y, 8.5, true);
+    pushLine(item.cefr || '-', 520, y, 8.5, false);
+    y -= 11;
+
+    if (item.result !== 'correct') {
+      const given = String(item.givenAnswer || '(sem resposta)').slice(0, 88);
+      pushLine(`Resp. dada: ${given}`, 54, y, 8, false);
+      y -= 10;
+    }
+
+    const ctx = Array.isArray(item.topics) && item.topics.length > 0 ? item.topics.join(', ') : 'sem contexto';
+    pushLine(`Contexto: ${ctx}`.slice(0, 95), 54, y, 7.5, false);
+    y -= 14;
+  });
+
+  const streamContent = lines.join('\n');
+  const objects = [
+    '1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n',
+    '2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n',
+    '3 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>\nendobj\n',
+    `4 0 obj\n<< /Length ${streamContent.length} >>\nstream\n${streamContent}\nendstream\nendobj\n`,
+    '5 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n',
+    '6 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>\nendobj\n',
+  ];
+
+  let pdf = '%PDF-1.4\n';
+  const offsets = [0];
+  for (const obj of objects) {
+    offsets.push(pdf.length);
+    pdf += obj;
+  }
+
+  const xrefStart = pdf.length;
+  pdf += `xref\n0 ${objects.length + 1}\n`;
+  pdf += '0000000000 65535 f \n';
+  for (let i = 1; i < offsets.length; i++) {
+    pdf += `${String(offsets[i]).padStart(10, '0')} 00000 n \n`;
+  }
+  pdf += `trailer\n<< /Size ${objects.length + 1} /Root 1 0 R >>\nstartxref\n${xrefStart}\n%%EOF`;
+
+  return new Blob([pdf], { type: 'application/pdf' });
+};
+
 
 // ==========================================
 // EFEITOS DAS CARTAS (GAMEFICAÇÃO)
@@ -183,7 +282,7 @@ const CreditsFooter = () => (
       Infraestrutura por Cloudflare Workers ⚡
     </p>
     <p className="mt-2 text-xs opacity-60 font-bold">
-      Versão 1.3.2
+      Versão 1.4.0
     </p>
   </div>
 );
@@ -191,7 +290,9 @@ const CreditsFooter = () => (
 export default function App() {
   const [phase, setPhase] = useState('setup');
 
-  const [teamInputs, setTeamInputs] = useState([{ name: 'Jogador 1', avatar: AVATARS[0] }]);
+  const [teamInputs, setTeamInputs] = useState(() => [
+    { name: 'Jogador 1', avatar: pickRandomAvatar() }
+  ]);
   const [openAvatarPicker, setOpenAvatarPicker] = useState(null);
 
   // Modais comunitários
@@ -233,6 +334,7 @@ export default function App() {
   const [isMuted, setIsMuted] = useState(false);
   const [currentCardAudio, setCurrentCardAudio] = useState(null);
 
+  const [playedQuestions, setPlayedQuestions] = useState([]);
   const [rankingSaved, setRankingSaved] = useState(false);
   const [savingRanking, setSavingRanking] = useState(false);
 
@@ -269,6 +371,30 @@ export default function App() {
 
   useEffect(() => { fetchQuestions(); }, []);
 
+  const recordPlayedQuestion = (q, team, result, givenAnswer = '') => {
+    if (!q) return;
+    const topics = [
+      q.tense,
+      q.verbGroup,
+      q.isPronominal && 'pronominal',
+      q.isMaisonEtre && 'casinha etre',
+      q.isNegative && 'negativa'
+    ].filter(Boolean);
+
+    setPlayedQuestions((prev) => [
+      ...prev,
+      {
+        player: team?.name || 'Jogador',
+        promptWord: q.sentence,
+        givenAnswer: givenAnswer || '(sem resposta)',
+        correctAnswer: q.correctAnswer,
+        result,
+        cefr: q.cefr || '-',
+        topics,
+      },
+    ]);
+  };
+
   // Temporizador
   useEffect(() => {
     if (phase === 'playing' && !feedback && timeLimit > 0 && question) {
@@ -289,6 +415,7 @@ export default function App() {
   const handleTimeOut = () => {
     tipAudio.pause(); tipAudio.currentTime = 0;
     playSound('wrong_answer.mp3');
+    recordPlayedQuestion(question, teams[turnIndex], 'timeout', '(tempo esgotado)');
     setFeedback({ result: 'timeout', baseEarned: 0, givenAnswer: '' });
   };
 
@@ -333,7 +460,6 @@ export default function App() {
     onlyNegative
   ]);
 
-
   const hasActiveFilters =
     selectedCefr !== 'Todos' ||
     selectedTenses.length > 0 ||
@@ -361,7 +487,15 @@ export default function App() {
   // LOGICA DE JOGO
   const updateTeamInput = (index, value) => setTeamInputs((prev) => prev.map((t, i) => (i === index ? { ...t, name: value } : t)));
   const updateTeamAvatar = (index, emoji) => { setTeamInputs((prev) => prev.map((t, i) => (i === index ? { ...t, avatar: emoji } : t))); setOpenAvatarPicker(null); };
-  const addTeamInput = () => { if (teamInputs.length < MAX_TEAMS) setTeamInputs((prev) => [...prev, { name: `Jogador ${prev.length + 1}`, avatar: AVATARS[prev.length % AVATARS.length] }]); };
+  const addTeamInput = () => {
+    if (teamInputs.length < MAX_TEAMS) {
+      const usedAvatars = teamInputs.map((t) => t.avatar);
+      setTeamInputs((prev) => [
+        ...prev,
+        { name: `Jogador ${prev.length + 1}`, avatar: pickRandomAvatar(usedAvatars) }
+      ]);
+    }
+  };
   const removeTeamInput = (index) => { if (teamInputs.length > MIN_TEAMS) { setTeamInputs((prev) => prev.filter((_, i) => i !== index)); if (openAvatarPicker === index) setOpenAvatarPicker(null); } };
 
   const pickRandomQuestion = (currentUsed = usedQuestions) => {
@@ -410,6 +544,7 @@ export default function App() {
     setTeams(validTeams.map((t) => ({ name: t.name.trim(), avatar: t.avatar, score: 0, buff: 1.0 })));
     setTurnsDone(0);
     setUsedQuestions([]);
+    setPlayedQuestions([]);
     setRankingSaved(false);
     setPhase('playing');
     setOpenAvatarPicker(null);
@@ -420,6 +555,7 @@ export default function App() {
   const resetGame = () => {
     bgm.pause(); bgm.currentTime = 0; tipAudio.pause(); tipAudio.currentTime = 0;
     setPhase('setup'); setTeams([]); setTurnsDone(0); setUsedQuestions([]);
+    setPlayedQuestions([]);
     setQuestion(null); setFeedback(null); setAnswer(''); setRankingSaved(false);
   };
 
@@ -457,6 +593,7 @@ export default function App() {
       playSound('wrong_answer.mp3');
     }
 
+    recordPlayedQuestion(question, teams[turnIndex], result === 'incorrect' ? 'incorrect' : 'correct', given);
     setFeedback({ result, baseEarned, givenAnswer: given });
 
     if (baseEarned > 0) {
@@ -468,6 +605,11 @@ export default function App() {
     if (!feedback) return;
     playSound('right_answer.mp3');
     const baseEarned = basePointsForCurrentFormat();
+    setPlayedQuestions((prev) =>
+      prev.length
+        ? prev.map((item, i) => (i === prev.length - 1 ? { ...item, result: 'correct' } : item))
+        : prev
+    );
     setFeedback({ ...feedback, result: 'correct', baseEarned, contested: true });
     generateCards();
   };
@@ -658,6 +800,24 @@ export default function App() {
   const topScore = ranking[0]?.score ?? 0;
   const winners = ranking.filter((t) => t.score === topScore);
 
+  const handleDownloadNormalPdf = () => {
+    const blob = buildNormalRoundPdfBlob({
+      entries: playedQuestions,
+      ranking,
+      rounds,
+      tenses: selectedTenses,
+    });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const stamp = new Date().toISOString().slice(0, 10);
+    a.href = url;
+    a.download = `bataille-round-${stamp}.pdf`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
   const GlobalControls = () => (
     <div className="fixed top-4 right-4 flex gap-3 z-50">
       {phase === 'setup' && (
@@ -738,7 +898,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Termômetro das dificuldades votadas pelos alunos */}
               <AdminDifficultiesSummary apiUrl={API_URL} />
 
               <form onSubmit={handleSaveQuestion} className="space-y-6">
@@ -967,7 +1126,6 @@ export default function App() {
             {isLoadingDB ? 'Sincronizando questões do servidor...' : 'Aprenda francês brincando! 🥐✨'}
           </p>
 
-          {/* Atalhos da Turma: Ranking e Maiores Dificuldades */}
           <div className="grid grid-cols-2 gap-3 mb-6">
             <button
               type="button"
@@ -986,7 +1144,6 @@ export default function App() {
           </div>
 
           <div className="space-y-5">
-            {/* Jogadores */}
             <div className="bg-yellow-50/80 p-4 rounded-3xl border-2 border-yellow-200 shadow-sm">
               <p className="text-sm font-bold text-yellow-700 mb-3 ml-2">Jogadores ({teamInputs.length}/{MAX_TEAMS})</p>
               <div className="space-y-3 max-h-48 overflow-y-auto pr-2">
@@ -1019,7 +1176,6 @@ export default function App() {
               )}
             </div>
 
-            {/* Rodadas e Formato */}
             <div className="bg-blue-50/80 p-4 rounded-3xl border-2 border-blue-200 shadow-sm space-y-4">
               <div>
                 <p className="text-sm font-bold text-blue-700 mb-2 ml-2">
@@ -1055,7 +1211,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Novos Filtros Inteligentes */}
             <div className="bg-green-50/80 p-4 rounded-3xl border-2 border-green-200 shadow-sm space-y-3">
               <div className="flex items-center justify-between px-1">
                 <p className="text-sm font-bold text-green-800 flex items-center gap-1.5">
@@ -1078,7 +1233,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Nível CEFR */}
               <div>
                 <p className="text-xs font-bold text-green-700 mb-1.5 ml-1">Nível do Aluno</p>
                 <div className="grid grid-cols-5 gap-1.5">
@@ -1099,7 +1253,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Categoria (seleção múltipla) */}
               <div className="relative" onClick={(e) => e.stopPropagation()}>
                 <div className="flex items-center justify-between mb-1.5 ml-1">
                   <p className="text-xs font-bold text-green-700">Categoria</p>
@@ -1191,7 +1344,6 @@ export default function App() {
                 )}
               </div>
 
-              {/* Grupo Verbal */}
               <div>
                 <p className="text-xs font-bold text-green-700 mb-1.5 ml-1">Grupo de Verbos</p>
                 <div className="grid grid-cols-4 gap-1.5">
@@ -1212,7 +1364,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Chips Especiais */}
               <div>
                 <p className="text-xs font-bold text-green-700 mb-1.5 ml-1">Filtros Especiais</p>
                 <div className="flex flex-wrap gap-2">
@@ -1253,7 +1404,6 @@ export default function App() {
               </div>
             </div>
 
-            {/* Contra o Relógio */}
             <div className="bg-orange-50/80 p-4 rounded-3xl border-2 border-orange-200 shadow-sm">
               <p className="text-sm font-bold text-orange-700 mb-3 ml-2 flex items-center gap-2"><Clock className="w-4 h-4" /> Contra o Relógio</p>
               <div className="grid grid-cols-4 gap-2">
@@ -1329,6 +1479,14 @@ export default function App() {
           </div>
 
           <div className="flex flex-col gap-3">
+            <button
+              onClick={handleDownloadNormalPdf}
+              disabled={playedQuestions.length === 0}
+              className="w-full font-bold py-3.5 rounded-3xl shadow-md transition flex items-center justify-center gap-2 text-base bg-indigo-600 hover:bg-indigo-700 text-white disabled:opacity-50"
+            >
+              <Download className="w-5 h-5" />
+              Baixar PDF do Round ({playedQuestions.length})
+            </button>
             <button
               onClick={handleSaveRanking}
               disabled={rankingSaved || savingRanking}

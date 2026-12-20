@@ -143,31 +143,40 @@ function buildRoundPdfBlob({ entries, ranking, rounds, subMode, direction }) {
   pushLine('PALAVRAS JOGADAS NO ROUND', 40, y, 12, true);
   y -= 16;
   pushLine('Jogador', 40, y, 9, true);
-  pushLine('Pergunta', 145, y, 9, true);
-  pushLine('Resposta Correta', 305, y, 9, true);
-  pushLine('Status', 455, y, 9, true);
-  pushLine('CEFR', 525, y, 9, true);
+  pushLine('Pergunta', 135, y, 9, true);
+  pushLine('Correta', 295, y, 9, true);
+  pushLine('Status', 445, y, 9, true);
+  pushLine('CEFR', 520, y, 9, true);
   y -= 10;
   lines.push(`40 ${y} m 560 ${y} l S`);
   y -= 14;
 
   entries.forEach((item, i) => {
-    if (y < 68) return;
+    if (y < 76) return;
     const statusLabel =
       item.result === 'correct' ? 'ACERTOU' : item.result === 'timeout' ? 'TEMPO' : 'ERROU';
-    pushLine(`${i + 1}. ${item.player}`.slice(0, 22), 40, y, 8.5, false);
-    pushLine(String(item.promptWord).slice(0, 28), 145, y, 8.5, false);
-    pushLine(String(item.correctAnswer).slice(0, 26), 305, y, 8.5, false);
-    pushLine(statusLabel, 455, y, 8.5, true);
-    pushLine(item.cefr || '-', 525, y, 8.5, false);
-    y -= 12;
+    pushLine(`${i + 1}. ${item.player}`.slice(0, 20), 40, y, 8.5, true);
+    pushLine(String(item.promptWord).slice(0, 28), 135, y, 8.5, false);
+    pushLine(String(item.correctAnswer || '').slice(0, 24), 295, y, 8.5, false);
+    pushLine(statusLabel, 445, y, 8.5, true);
+    pushLine(item.cefr || '-', 520, y, 8.5, false);
+    y -= 11;
+
+    if (item.result !== 'correct') {
+      const given =
+        item.result === 'timeout'
+          ? '(tempo esgotado)'
+          : String(item.chosenOption || '(sem resposta)').slice(0, 88);
+      pushLine(`Resp. dada: ${given}`, 54, y, 8, false);
+      y -= 10;
+    }
 
     const topicsText =
       Array.isArray(item.topics) && item.topics.length > 0
         ? item.topics.filter((t) => !BLOCKED_TOPICS.has(t)).slice(0, 4).map(formatTopic).join(', ') || 'sem contexto'
         : 'sem contexto';
     pushLine(`Contexto: ${topicsText}`.slice(0, 95), 54, y, 7.5, false);
-    y -= 15;
+    y -= 14;
   });
 
   const streamContent = lines.join('\n');
